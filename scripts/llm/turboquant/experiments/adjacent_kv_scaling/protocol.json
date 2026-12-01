@@ -1,0 +1,16 @@
+{
+  "models": {
+    "qwen3_4b": {"k8_counts": [8, 9, 10], "anchor": "early_09"},
+    "qwen3_8b": {"k8_counts": [16, 17, 18], "anchor": "early_18"}
+  },
+  "context_length": 1024,
+  "prior_manifest_sha256": "db726e9ff1b32bc182e48dfc1e3c6cd6d92cb0f4edc833e768d794cff3b90810",
+  "source_experiment": "relative_kv_20261124",
+  "calibration": "One W4A16 FP16-KV reference pass per calibration window with model-specific local attention replay for K4/V2, K4/V4, K8/V2, K8/V4. Pool squared differences in FP64 and divide by pooled squared reference energy plus 1e-12 separately at each layer.",
+  "allocation": "For each quota k use k Structured K8 keys and 36-2k Lloyd-Max V4 values. All other layers use K4 and V2. Compare prefix Early and DP minimizing the sum of four-state relative errors at those quotas.",
+  "capacity_bytes": 38928384,
+  "data": "Use the same eight calibration windows and eight validation windows as the adjacent 1.7B study; verify model tokenizer on original articles and frozen offsets.",
+  "evaluation": "Teacher-forced full-model offline W4A16 replay. Each distinct deployment on all eight validation windows (8184 next-token targets). Reuse only scores with identical model, evaluator, configuration and token identity. An exact Early/DP mask alias may share measurements within a model.",
+  "selection": "Rank per model by unrounded pooled token NLL, then prefer its Early anchor on an exact tie, then lexical plan ID. PPL is the exponential of the pooled mean NLL.",
+  "scope": "Validation selection; fixed codec settings, existing weights, pre-recalibration FP16 reference, dense rotations, FP16 scale and current KV."
+}

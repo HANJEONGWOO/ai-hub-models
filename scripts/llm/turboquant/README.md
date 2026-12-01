@@ -10,6 +10,12 @@ Developer tools for the opt-in TurboQuant KV-cache codec in
 and current results are in
 [`tutorials/llm/turboquant_design.md`](../../../tutorials/llm/turboquant_design.md).
 
+## Qwen3-4B and 8B adjacent K/V budgets (2026-11-24)
+
+The [model-scaling study](experiments/adjacent_kv_scaling/README.md) compares
+Early and DP placement on the same WikiText-2 windows as the 1.7B experiment,
+with model-specific calibration and a fixed KV footprint within each model.
+
 ## Qwen3-1.7B adjacent K/V budgets (2026-11-24)
 
 The [six-plan validation comparison](experiments/adjacent_kv/README.md)
