@@ -2,3 +2,5 @@
 !quota_plans.csv
 !comparison.csv
 !document_nll.csv
+!attention_by_depth/layers.csv
+!attention_by_depth/groups.csv
