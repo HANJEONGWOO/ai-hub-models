@@ -1,0 +1,23 @@
+{
+  "early": "H1_M2",
+  "full_winner": "H1_M3",
+  "local_best": "H1_M2",
+  "restricted_winner": "H1_M2",
+  "scorer_sha256": "a8e6e13343bec229fa9106537947072063d90bb47ce45cf33558b28c33a4a518",
+  "test_sha256": "688912415562bf0b6c35572f9f1662d9f8899058e76d3a90def6c68338b1ac85",
+  "validation_ranking": [
+    "H1_M3",
+    "H1_M2",
+    "H1_M4",
+    "H3_M1",
+    "H4_M1",
+    "H2_M3",
+    "H3_M2",
+    "H2_M1",
+    "H4_M2",
+    "H3_M4",
+    "H4_M3",
+    "H2_M4"
+  ],
+  "validation_sha256": "f2b66cb4d4b1b73c1af0ca91d5b31d76eae1df8f87c00507e25688d236c65ce1"
+}

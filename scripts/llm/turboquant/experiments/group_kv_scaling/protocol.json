@@ -1,0 +1,18 @@
+{
+  "models": ["qwen3_4b", "qwen3_8b"],
+  "context_length": 1024,
+  "num_layers": 36,
+  "group_size": 9,
+  "group_states": [[8,4], [4,4], [4,2], [4,2]],
+  "early": "H1_M2",
+  "precision": "Existing W4A16 replay with Dense QR, current-token compression, FP16 effective scales, two-region structured K8 arithmetic, Lloyd-Max K4/V4/V2, and tile 256.",
+  "calibration_score_sha256": {
+    "qwen3_4b": "64c180a4d25f8fea5791f88ad593901471904eed333f16ff5d2a99e2ec92e2b5",
+    "qwen3_8b": "862a6861b2667a76edd02c8af468c965e12ff2270fa722d582cc8bd0b6448cc6"
+  },
+  "allocation": "G1 is layers 0-8, G2 9-17, G3 18-26, G4 27-35. Enumerate all 12 distinct allocations of one high K8/V4, one middle K4/V4 and two low K4/V2 groups. Hx_My refers to 1-based high and middle groups. Each candidate must have 9 K8 and 18 V4 layers and 38928384 allocated KV bytes including FP16 scales at CL1024.",
+  "calibration": "Use archived, byte-verified per-model sums over eight common WikiText calibration documents. For each layer and state divide the sum of squared local attention-output differences by the sum of FP16-KV output energies plus 1e-12. The local allocation score is the mean of these 36 layer ratios. Locally estimated scores for masks hold layer inputs at the FP16-KV reference trajectory.",
+  "validation": "Use the eight matching archived 1024-token validation inputs. Evaluate all 12 masks on each model's same full-model offline W4A16 teacher-forced scorer with 1023 targets per document. Reuse only verified records matching the model, evaluator, runtime, tokens, and deployment mask.",
+  "selection": "Freeze both the lowest validation mean token NLL of the 12 configurations and the lowest validation NLL among Early and the local calibration minimum. Mean token NLL is the sum of losses divided by the total targets; PPL is exp(mean token NLL). All exact ties favor Early then lexical candidate ID.",
+  "test": "Freeze a common, fresh eight-document WikiText held-out set before scoring. After both selections for a model are frozen, test Early and both winners on identical inputs, evaluating each distinct mask only once. Do not change candidates or rerank using test."
+}
