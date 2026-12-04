@@ -1,0 +1,27 @@
+{
+  "model": "qwen3_1_7b",
+  "weights": "original W4A16",
+  "context_length": 1024,
+  "group_size": 7,
+  "num_groups": 4,
+  "formats": "Existing Structured K8 arithmetic and Lloyd-Max K4/V4/V2 codecs with the original rotation, effective scales and current-token policy.",
+  "allocated_cache_bytes": 30277632,
+  "group_scores_sha256": "77e3dbfe6f725df70443029debdb084c38e61500bb73d5ead77c9e10176952e8",
+  "prior_relative_scores_sha256": "f8d5334ff79c4322a6c9e859c1e8bc5d9a607b37441780d89e0bfdd9c5cb91c3",
+  "prior_manifest_sha256": "db726e9ff1b32bc182e48dfc1e3c6cd6d92cb0f4edc833e768d794cff3b90810",
+  "group_states": {
+    "K5/V3": [[8, 4], [4, 4], [4, 2], [4, 2]],
+    "K6/V2": [[8, 2], [8, 2], [4, 2], [4, 2]]
+  },
+  "local_selection": "Enumerate all 12 and 6 unique permutations respectively. Minimize the mean of the four equal-layer-weighted relative squared attention output errors on the archived eight calibration documents. Break an exact local tie by lexicographic group states (K bits, V bits) in increasing depth.",
+  "candidates": ["A", "B", "C"],
+  "group_masks": {
+    "A": [[8, 4], [4, 4], [4, 2], [4, 2]],
+    "B": [[8, 4], [4, 2], [4, 2], [4, 4]],
+    "C": [[8, 2], [8, 2], [4, 2], [4, 2]]
+  },
+  "validation": "The eight original relative_kv_20261124 validation documents, CL1024, 1023 scored next tokens each. Score A, B and C with the same offline W4A16 evaluator. Historical score reuse requires matching evaluator and model source identity, runtime, plan hash, token hash and verifiable raw-score record.",
+  "selection": "Pool per-document NLL sums divided by scored tokens. Calculate PPL as exp(pooled mean NLL). Freeze the candidate with the lowest unrounded pooled validation NLL; exact tie priority is A, B, C.",
+  "test": "Eight new WikiText documents disjoint from the calibration, validation and previously evaluated documents. Freeze the test manifest before validation scoring. After freezing the validation decision, score A and the winner on the same test documents, deduplicating equal masks.",
+  "report": "Record NLL/PPL, document-level results, actual allocated cache bytes, source and config hashes, new forward counts and elapsed time."
+}

@@ -1,0 +1,32 @@
+{
+  "config_hash": "47a050d4c0849404e6b2e8dc4a07d0b6d19b0c20b2b15d26b91b85cc3c1f3f4d",
+  "evaluation_sha256": "63b9d908e6e35f19f6f1248083f1427ce0912c1929ecb6836384e9f8980a67d8",
+  "k8_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "plan_id": "A",
+  "test_result_sha256": "92c07dc74a398652047d1811a4b01783807425468a37646496b1971b666fd81e",
+  "v4_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "validation_result_sha256": "1ee6e066f68778d2414555f1bd960ce73dbe157a6bc16ecd436e6e430feb03fd"
+}
