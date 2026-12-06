@@ -1,0 +1,16 @@
+{
+  "model": "qwen3_1_7b",
+  "context_length": 1024,
+  "calibration_study": "relative_kv_20261124",
+  "calibration_manifest_sha256": "db726e9ff1b32bc182e48dfc1e3c6cd6d92cb0f4edc833e768d794cff3b90810",
+  "relative_scores_sha256": "f8d5334ff79c4322a6c9e859c1e8bc5d9a607b37441780d89e0bfdd9c5cb91c3",
+  "evaluation_study": "group_kv_budget_20261202",
+  "evaluation_manifest_sha256": "71525891042a8d2e34c512cb6d12ea90715b0c1ef0c241447e36a64fa6534921",
+  "early_config_sha256": "47a050d4c0849404e6b2e8dc4a07d0b6d19b0c20b2b15d26b91b85cc3c1f3f4d",
+  "ranking": "Rank layers by decreasing GPU K4/V2 local Attention SSE divided by FP16-KV reference output energy, pooled over eight calibration windows with epsilon 1e-12. An exact tie favors the lower 0-based layer ID.",
+  "tiers": {"high": [8, 4], "medium": [4, 4], "low": [4, 2]},
+  "ranked_policy": "Ranks 1 to 7 receive high precision, 8 to 14 medium and 15 to 28 low.",
+  "early_policy": "Layers 0 to 6 receive high precision, 7 to 13 medium and 14 to 27 low.",
+  "codec": "W4A16, two-region structured K8, Lloyd-Max K4/V2/V4, original dense rotations, FP16 effective scales and current-token quantization.",
+  "evaluation": "Freeze both policies from calibration before scoring. Evaluate both with the matched CUDA W4A16 model, original eight validation and eight previously used held-out documents. Pool document NLL sums over 8184 targets per split and exponentiate for PPL. Keep one result per document and mask. The previously used test set is disjoint from calibration and validation and already observed for Early."
+}
