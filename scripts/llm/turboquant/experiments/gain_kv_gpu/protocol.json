@@ -1,0 +1,55 @@
+{
+  "context_length": 1024,
+  "precision_tiers": {
+    "low": [
+      4,
+      2
+    ],
+    "medium": [
+      4,
+      4
+    ],
+    "high": [
+      8,
+      4
+    ]
+  },
+  "model_order": [
+    "qwen3_1_7b",
+    "qwen3_4b",
+    "qwen3_8b"
+  ],
+  "codec": "Original W4A16, Structured PU-K8, Lloyd-Max K4/V4/V2, dense rotations, FP16 effective scales, current-token quantization.",
+  "calibration_data_study": "relative_kv_20261124",
+  "calibration_manifest_sha256": "db726e9ff1b32bc182e48dfc1e3c6cd6d92cb0f4edc833e768d794cff3b90810",
+  "metric": "For each layer and precision, pool squared attention-output errors over the eight calibration documents and divide by the sum of FP16-KV reference output energy plus 1e-12. Each layer has equal weight.",
+  "quotas": "High and medium each receive one quarter of all layers, low receives one half. Mean K5/V3 at CL1024. Use only the three precision tiers.",
+  "early": "High to the first quarter, medium to the second quarter, low to the remaining half.",
+  "ranked": "Sort layers by decreasing low-state relative error, exact ties by increasing layer ID. Assign high to the first quarter and medium to the second quarter.",
+  "dp": "Minimize the sum of per-layer relative errors with the exact fixed quotas. Equivalently maximize the sum of low-to-medium gains on medium and high layers, plus medium-to-high gains on high layers. Exact cost ties use the lexicographically smallest sequence of (K,V) pairs in depth order.",
+  "evaluation": "Freeze the three masks from calibration only. Evaluate all on the same pre-existing eight validation and eight previously evaluated test documents per model. Pool each split over 8184 next-token targets to compute NLL and exp(NLL). These test documents are disjoint from calibration and validation but have been used in previous studies.",
+  "models": {
+    "qwen3_1_7b": {
+      "calibration_score_study": "relative_kv_20261124",
+      "relative_scores_sha256": "f8d5334ff79c4322a6c9e859c1e8bc5d9a607b37441780d89e0bfdd9c5cb91c3",
+      "evaluation_study": "group_kv_budget_20261202",
+      "evaluation_manifest_sha256": "71525891042a8d2e34c512cb6d12ea90715b0c1ef0c241447e36a64fa6534921",
+      "early_config_sha256": "47a050d4c0849404e6b2e8dc4a07d0b6d19b0c20b2b15d26b91b85cc3c1f3f4d",
+      "ranked_config_sha256": "5ba696d92721dcf084c5320495f827e42803ee8cca8bf06ea710158f7ce8eb16"
+    },
+    "qwen3_4b": {
+      "calibration_score_study": "adjacent_kv_scaling_20261124/qwen3_4b",
+      "relative_scores_sha256": "64c180a4d25f8fea5791f88ad593901471904eed333f16ff5d2a99e2ec92e2b5",
+      "evaluation_study": "group_kv_scaling_20261204/qwen3_4b",
+      "evaluation_manifest_sha256": "dd602a2599eb29f8b4970deef6f56b8087dcd40aaec9a686ba1bb304a71f10a9",
+      "early_config_sha256": "99af9689135e0f40a1a27518508b71b6dd273d9170ab9723992f801095a098fd"
+    },
+    "qwen3_8b": {
+      "calibration_score_study": "adjacent_kv_scaling_20261124/qwen3_8b",
+      "relative_scores_sha256": "862a6861b2667a76edd02c8af468c965e12ff2270fa722d582cc8bd0b6448cc6",
+      "evaluation_study": "group_kv_scaling_20261204/qwen3_8b",
+      "evaluation_manifest_sha256": "c732dd7587470de578056fd355f8dc169b552201315b3206c6e8972bccfa2553",
+      "early_config_sha256": "99af9689135e0f40a1a27518508b71b6dd273d9170ab9723992f801095a098fd"
+    }
+  }
+}

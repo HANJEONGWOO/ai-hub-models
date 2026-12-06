@@ -1,0 +1,24 @@
+{
+  "cohort_source": "/mnt/d/ai-hub-models/binaries/turboquant/group_kv_budget_20261202",
+  "data_manifest_sha256": "71525891042a8d2e34c512cb6d12ea90715b0c1ef0c241447e36a64fa6534921",
+  "evaluation_script_sha256": "6347ea6369ef5f41757fd16e54a75168920f09228cd4330c3f48822fd33cf3c9",
+  "identity_sha256": "ed9afdbc5f146972e5fc286404133b1185c910f836574077ce7c39ad6bf5b266",
+  "model_id": "qwen3_1_7b",
+  "model_scorer_sha256": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+  "plans_sha256": "b651febf952f9897b97f8d4798993e0fea03e4c6de4fb20dfc7cb2f7394c65ed",
+  "runtime": {
+    "codec_sources_sha256": {
+      "qai_hub_models.models.templates.llm.turboquant.constants": "9df5ed87e38a8020b4d66a3e81128c01dd97b665fc5b4f96c342dfdbe4223460",
+      "qai_hub_models.models.templates.llm.turboquant.reference": "d25d667b64e04ec4ba87adb7438122a3c1385a4ab543699b6aaf825fbb41fb87",
+      "qai_hub_models.models.templates.llm.turboquant.structured_k8": "6e679696e64df6245e1ef0355e76f929c07611f87c9164064b92a41eda78a44f"
+    },
+    "cuda": "12.8",
+    "data_manifest_sha256": "db726e9ff1b32bc182e48dfc1e3c6cd6d92cb0f4edc833e768d794cff3b90810",
+    "device": "NVIDIA GeForce RTX 3090",
+    "previous_w4a16_identity_sha256": "0c9482b00798ec6167a033c75c7d1bb958e684a4725356395be1713b2dd703b7",
+    "prior_document_nll_sha256": "a16427cb6c623a7e47ef4b13c3eca87912920e4602a50d093984a8859e843132",
+    "prior_evaluation_sha256": "cf5dfcaf8d5218e5884d760f0a884778eef12bb3e0b61aafe6e79fb40978458a",
+    "scorer_sha256": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+    "torch": "2.10.0+cu128"
+  }
+}
