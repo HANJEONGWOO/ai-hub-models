@@ -22,6 +22,11 @@ from verify_kv_boundary import INT8_TYPES, WIDE_TYPES, parse_dlcinfo, walk_back
 from qai_hub_models.models.templates.llm.turboquant.config import Rotation, get_profile
 from qai_hub_models.models.templates.llm.turboquant.reference import make_rotation
 
+NATIVE_DECODER_TYPES = {f"Decode{bits}" for bits in range(2, 9)} | {
+    "Decode8Structured",
+    "Decode8Uniform",
+}
+
 
 def rotation_only_change(left: onnx.GraphProto, right: onnx.GraphProto) -> bool:
     """Compare all source graph structure/weights except audited rotation constants."""
@@ -341,7 +346,8 @@ def verify_graph(bundle: Path, name: str) -> dict[str, Any]:
             "k8_layers": [i for i, pair in enumerate(plan["bits"]) if pair[0] == 8],
             "config": config,
         }
-        if plan and plan["policy"] in ("attention_mse", "nll_allocation")
+        if plan
+        and plan["policy"] in ("attention_mse", "nll_allocation", "joint_kv_allocation")
         else None,
     )
     if current.config_hash() != conversion["config_hash"]:
@@ -402,7 +408,7 @@ def verify_graph(bundle: Path, name: str) -> dict[str, Any]:
         "new_tokens": layers[0]["new_tokens"],
         "max_rotated_intermediate_bytes": max(sizes, default=0),
         "native_decoder_ops": sum(
-            op.op_type in {f"Decode{b}" for b in range(2, 9)} for op in info.ops
+            op.op_type in NATIVE_DECODER_TYPES for op in info.ops
         ),
         "rotation": config["rotation"],
         "quantize_current_kv": conversion.get("quantize_current_kv", False),

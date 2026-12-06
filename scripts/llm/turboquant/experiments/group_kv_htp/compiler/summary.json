@@ -1,0 +1,58 @@
+{
+  "complete": true,
+  "models": {
+    "qwen3_1_7b": {
+      "total_masks": 12,
+      "gpu_winner": "H1_M2",
+      "gpu_candidates": 2,
+      "unique_transformer_parts": 21,
+      "compiled_parts": 20,
+      "reused_transformer_parts": 1,
+      "embedding_reused": 1,
+      "first_start_utc": "2026-12-04T05:41:12.330000+00:00",
+      "last_finish_utc": "2026-12-04T07:50:21.782033+00:00",
+      "elapsed_span_s": 7749.452032804489,
+      "active_union_s": 7749.452032804489,
+      "worker_wall_sum_s": 37595.12141633034
+    },
+    "qwen3_4b": {
+      "total_masks": 12,
+      "gpu_winner": "H1_M2",
+      "gpu_candidates": 12,
+      "unique_transformer_parts": 21,
+      "compiled_parts": 20,
+      "reused_transformer_parts": 1,
+      "embedding_reused": 1,
+      "first_start_utc": "2026-12-04T06:05:52.480000+00:00",
+      "last_finish_utc": "2026-12-04T11:44:13.789437+00:00",
+      "elapsed_span_s": 20301.309436798096,
+      "active_union_s": 20298.49575328827,
+      "worker_wall_sum_s": 75457.90506672859
+    },
+    "qwen3_8b": {
+      "total_masks": 12,
+      "gpu_winner": "H1_M3",
+      "gpu_candidates": 12,
+      "unique_transformer_parts": 12,
+      "compiled_parts": 6,
+      "reused_transformer_parts": 6,
+      "embedding_reused": 1,
+      "first_start_utc": "2026-12-04T06:02:15.230000+00:00",
+      "last_finish_utc": "2026-12-04T11:26:08.919018+00:00",
+      "elapsed_span_s": 19433.689017772675,
+      "active_union_s": 18416.348553180695,
+      "worker_wall_sum_s": 22857.84087252617
+    }
+  },
+  "all_models": {
+    "first_start_utc": "2026-12-04T05:41:12.330000+00:00",
+    "last_finish_utc": "2026-12-04T11:44:13.789437+00:00",
+    "elapsed_span_s": 21781.459436893463,
+    "active_union_s": 21781.459436893463,
+    "worker_wall_sum_s": 135910.8673555851
+  },
+  "ready_bundles": 36,
+  "first_compile_to_last_published_bundle_s": 21785.77024269104,
+  "extra_attempts": 0,
+  "interpretation": "Per-mask intervals describe its actual constituent compiles within the shared multi-model queue. A dedicated single-bundle run was not timed. Worker-wall sums measure aggregate converter occupation, not CPU time. Reused archived contexts contribute zero new compiler calls. Input validation, cache-equivalence checks, device staging, GPU selection and on-device inference are outside per-part compiler timings. Unassigned wall includes graph surgery, DLC/CTX inspection and process overhead. If extra attempts are reported, component timings cover successful attempts; elapsed campaign span includes overlaps and intervening gaps."
+}

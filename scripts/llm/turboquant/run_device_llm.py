@@ -93,6 +93,10 @@ def push_if_changed(args: argparse.Namespace, local: Path, remote: str) -> bool:
     ).split()
     if remote_hash and remote_hash[0] == sha256_file(local):
         return False
+    # A study may reference an archived, hash-matched device file via a symlink.
+    # Never upload through such a link if its source changed or disappeared.
+    if remote in getattr(args, "read_only_files", ()):
+        raise ValueError(f"Read-only device artifact changed: {remote}")
     adb(args, "push", windows_path(local), remote)
     return True
 

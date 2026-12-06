@@ -1,0 +1,11 @@
+{
+  "models": ["qwen3_1_7b", "qwen3_4b", "qwen3_8b"],
+  "backend": "Galaxy S26 Ultra SM8850; Qualcomm HTP; QAIRT 2.48.0.260626",
+  "context_length": 1024,
+  "early": "H1_M2",
+  "placement": "Split the layers in order into four equally sized groups. H=K8/V4 (structured K8 arithmetic), M=K4/V4, other two groups=K4/V2 (Lloyd-Max K4/V4/V2). All 12 ordered choices of distinct H and M. Use existing W4A16 checkpoints, dense rotations, norm correction, effective scales and Tile256.",
+  "quality": "Teacher-force the same eight validation windows for all 12 configurations, reset at document boundaries. Each has 1023 targets. Normalize pooled NLL by 8184; report exp(mean NLL). Freeze lowest HTP validation NLL (exact ties favor Early then lexical ID) before scoring the matched test documents of Early, HTP winner and previously evaluated GPU winner, deduplicated. The 1.7B GPU study evaluated only two K5/V3 group configurations.",
+  "speed": "One uninstrumented prefill of 897 plus 128 generated tokens per mask at CL1024. Preserve the original first-token/decode accounting, log TTFT ms, prefill and decode tokens/s, allocated KV bytes and runtime I/O bytes; record run order, device conditions and input hash. No statistical latency superiority claim from a single run.",
+  "attention": "Measure same-input local causal Attention outputs for FP16-KV and K8/V4, K8/V2, K4/V4, K4/V2 with W4A16, using the matched eight calibration windows. Report input provenance, measurement site before output projection, realized sampling and hardware verification. Pool squared errors and reference energy per layer, average layers equally within each group. Local error of a mask is computed from its constituent states; label estimates and partial coverage explicitly. Retain device outputs or per-case sufficient statistics and reproducible hashes.",
+  "comparison": "Compare hardware and GPU scores only for identical model, mask, token IDs, targets and codec. Export per-document NLL, single-run generation metrics, attention plots and coverage."
+}

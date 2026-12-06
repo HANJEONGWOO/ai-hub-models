@@ -1,0 +1,4 @@
+model,layers,calibration_windows,queries_per_window,htp_lowest_local_error_plan,htp_lowest_error_pct,early_error_pct,gpu_lowest_local_error_plan,max_abs_gpu_htp_diff_pp_across_four_states_and_layers
+qwen3_1_7b,28,8,1024,H1_M4,5.943530554718677,6.203700672974875,H1_M4,0.11477502813841767
+qwen3_4b,36,8,1024,H1_M4,4.755424649832301,4.774600705075346,H1_M4,0.07816370442373355
+qwen3_8b,36,8,1024,H1_M2,4.828353062159819,4.828353062159819,H1_M2,0.27414764525804003
