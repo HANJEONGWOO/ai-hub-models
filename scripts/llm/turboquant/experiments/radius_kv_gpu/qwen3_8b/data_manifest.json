@@ -1,0 +1,216 @@
+{
+  "dataset": "Salesforce/wikitext/wikitext-2-raw-v1",
+  "model_id": "qwen3_8b",
+  "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "shared_data_manifest_sha256": "2663448e392d747f429c4d217b1a40bcfb43ec646817731b4b10ad9d82656c2f",
+  "source_evaluation_manifest_sha256": "c732dd7587470de578056fd355f8dc169b552201315b3206c6e8972bccfa2553",
+  "tokenizer": {
+    "checkpoint": "/home/hjw/.qaihm/qai-hub-models/models/qwen3_8b/v5/qwen3_8b_w4a16",
+    "files_sha256": {
+      "added_tokens.json": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680",
+      "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+      "special_tokens_map.json": "a36726f7fe394c1324021cac4a9ee3ad6c4f6285c0d98721f9b0b95888ec9905",
+      "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "tokenizer_config.json": "09bcf8816bf906edb9dfa5dd9dcd0e25ec2e2ed1da2d33622618bf3f03e27d2d",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  },
+  "windows": {
+    "test": [
+      {
+        "canonical_title": "2nd battalion 9th marines",
+        "document_sha256": "41356e2a9803866ab219d7fee911c79bed5590234225d8d22bdb6dd312b75639",
+        "document_tokens": 4457,
+        "file": "test_00.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= 2nd Battalion 9th Marines =",
+        "tokens": 1024,
+        "tokens_sha256": "ba3be543eb6525f764fa9a9bd8f417593a10c8abd40bbb5547a2a9ff3dd2ab30"
+      },
+      {
+        "canonical_title": "the fox , the wolf and the husbandman",
+        "document_sha256": "290c3b6454cb43059b544100d2e49cf04a2020ae119395ebe4ad5da7909631da",
+        "document_tokens": 1621,
+        "file": "test_01.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= The Fox , the Wolf and the Husbandman =",
+        "tokens": 1024,
+        "tokens_sha256": "405e65b3bb928e530035d82a50f6ee3552ffa773c0be7bfc3ad5d6a1b1060b06"
+      },
+      {
+        "canonical_title": "type 94 nambu pistol",
+        "document_sha256": "a48a27500e2d8f2fcdc39abd56c6c767ce682655a406492c59260516ce26ab3d",
+        "document_tokens": 1795,
+        "file": "test_02.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Type 94 Nambu pistol =",
+        "tokens": 1024,
+        "tokens_sha256": "97177de2e9e2d518e93d1f9dd946207da46b2ce79257b9455f2e4af0ee888cb6"
+      },
+      {
+        "canonical_title": "species ( film )",
+        "document_sha256": "60ba96ce628e2cd31e38c9d872c1914bfc3a0149c3440a1278367754ceee7e40",
+        "document_tokens": 4808,
+        "file": "test_03.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Species ( film ) =",
+        "tokens": 1024,
+        "tokens_sha256": "b034bd508362a9e3af8d3b01cfad8087636926a5d93df2d67aca848f868d2491"
+      },
+      {
+        "canonical_title": "greens ledge light",
+        "document_sha256": "2c68229abf66d98cdb40402d9e3eb76f761022ff8f6c4eafcc9cc29c1ec4cc26",
+        "document_tokens": 1322,
+        "file": "test_04.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Greens Ledge Light =",
+        "tokens": 1024,
+        "tokens_sha256": "cce2e4baa7972e896d74b51587c3629e35baa3322a01114f7ecb125a7baf0527"
+      },
+      {
+        "canonical_title": "christine hakim",
+        "document_sha256": "43ce2ee8fe194b61490450dd8df30782e5963752d76ee8f8f39486d8e7700c59",
+        "document_tokens": 2651,
+        "file": "test_05.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Christine Hakim =",
+        "tokens": 1024,
+        "tokens_sha256": "19d54fbbf490ad38259471b2de84b89950f2bc4acf441f738f264984184706a9"
+      },
+      {
+        "canonical_title": "2011 \u2013 12 columbus blue jackets season",
+        "document_sha256": "8df9ac2184d94eb653ae562cf498988a48173074dd8534d5d83ee3b6ca395a63",
+        "document_tokens": 3941,
+        "file": "test_06.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= 2011 \u2013 12 Columbus Blue Jackets season =",
+        "tokens": 1024,
+        "tokens_sha256": "479a5ecf93b269247748b1a0ba36137b7cbbebd91b9d429c3c1300ae272d0ca3"
+      },
+      {
+        "canonical_title": "ed barrow",
+        "document_sha256": "8a4080e1d2dd77cbacc9339c6000d09ca642e0d2af258d5ea2ad6bc5dda55105",
+        "document_tokens": 3470,
+        "file": "test_07.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Ed Barrow =",
+        "tokens": 1024,
+        "tokens_sha256": "de28480b74b89276f0cf0dd1ff17e716b22ca333043c56fbc37819bacbad0e86"
+      }
+    ],
+    "validation": [
+      {
+        "canonical_title": "sholay",
+        "document_sha256": "fe9a648f2384a029055a0ac2ff1b3b6473743dcf77e3c319739345dc28bf7920",
+        "document_tokens": 8148,
+        "file": "validation_00.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Sholay =",
+        "tokens": 1024,
+        "tokens_sha256": "79a1eee137867a3edb2ab40190417ef24e9451337a1baa73935189d5ea1f05e4"
+      },
+      {
+        "canonical_title": "florida state road 878",
+        "document_sha256": "fbe5b1f46790d65e7610a7a05bad68969501740dbbd1116e4f989cdcfa2a53e5",
+        "document_tokens": 1637,
+        "file": "validation_01.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Florida State Road 878 =",
+        "tokens": 1024,
+        "tokens_sha256": "7b47b5d850e2c42f18d7fd183369ec28771f9f8365a0f61ba307d8224bfe953c"
+      },
+      {
+        "canonical_title": "sang pencerah",
+        "document_sha256": "0ab94f74da54838e14915656598f82e8b87811db73e0cae8f7b16d433123a1b5",
+        "document_tokens": 1965,
+        "file": "validation_02.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Sang Pencerah =",
+        "tokens": 1024,
+        "tokens_sha256": "5e316176f19c82d29c9f5bff3fa9e744257b756007a5931dc4daf2d7f872839e"
+      },
+      {
+        "canonical_title": "\u00e6lfric of abingdon",
+        "document_sha256": "8edb9de4dee528fb902e6bf2331f063e9d1deac3d528caa2c087b030fc9d6547",
+        "document_tokens": 1181,
+        "file": "validation_03.bin",
+        "official_split": "train",
+        "offset": 157,
+        "scored_tokens": 1023,
+        "title": "= \u00c6lfric of Abingdon =",
+        "tokens": 1024,
+        "tokens_sha256": "44e6e2e6fb10429cd13ad0d70318ac84321a792a4505e194961f9f9038bb1398"
+      },
+      {
+        "canonical_title": "van morrison : too late to stop now",
+        "document_sha256": "ff77d3c962f7de93c6e3a31c2445a4a55dc78b5dfe6e57334a7ae3c840729f23",
+        "document_tokens": 2612,
+        "file": "validation_04.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Van Morrison : Too Late to Stop Now =",
+        "tokens": 1024,
+        "tokens_sha256": "f97cf977f9ad6ed65476a306b0e96429985c90d683f3e233a3442c7e94addf7a"
+      },
+      {
+        "canonical_title": "ace attorney",
+        "document_sha256": "602cd58062d50e447dcfeb6e3dbf49ffb9cdcf65fc002779f6b9c28fb21725fa",
+        "document_tokens": 4753,
+        "file": "validation_05.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Ace Attorney =",
+        "tokens": 1024,
+        "tokens_sha256": "8cf5b1ae1e147499d4300330398119d26ede40eec80f0ca3c78d9695fa74e0d8"
+      },
+      {
+        "canonical_title": "transportation in omaha",
+        "document_sha256": "6e3f433b312e588b690b450d55f7c105695e0013dcbc2921871b05bfa75531cf",
+        "document_tokens": 5860,
+        "file": "validation_06.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Transportation in Omaha =",
+        "tokens": 1024,
+        "tokens_sha256": "198f3add57717dcef3545faf15e7b2d51098f77beb8fb0ff36ced505a703f482"
+      },
+      {
+        "canonical_title": "baltimore mayoral election , 1999",
+        "document_sha256": "d0838ef155e5316f7e8c22f4bf4f74b0a24e49b772e9f7dc23c180ca49de51c0",
+        "document_tokens": 3696,
+        "file": "validation_07.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Baltimore mayoral election , 1999 =",
+        "tokens": 1024,
+        "tokens_sha256": "e355452746bfc84037b819883d798931eaf1413428c9902451d6b3c6e8fb3dbf"
+      }
+    ]
+  }
+}

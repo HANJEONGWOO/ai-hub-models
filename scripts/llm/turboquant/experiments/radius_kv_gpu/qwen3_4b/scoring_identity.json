@@ -1,0 +1,42 @@
+{
+  "evaluation_script_sha256": "29f517cb3e2caaa05a4e66b7074d7258fed5fa9bfe8c7ba9ee9b552f99c6df5e",
+  "identity_sha256": "038287095ecfa87326e5a1db43d93ce3321bee3366fc5b7d7374c7c4cfc7c5f5",
+  "model_id": "qwen3_4b",
+  "model_scorer_sha256": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+  "plans_sha256": "e5a1c0cffff0893b4c157ce8e5d9db2ffec58f411a2aa7e0ecd337a56a8f0748",
+  "protocol_sha256": "d3a1d2cbc5b6e4712b40ef1937285a48c9e05219f65f91ffa516bb71198db860",
+  "runtime": {
+    "codec_sha256": {
+      "qai_hub_models.models.templates.llm.turboquant.constants": "9df5ed87e38a8020b4d66a3e81128c01dd97b665fc5b4f96c342dfdbe4223460",
+      "qai_hub_models.models.templates.llm.turboquant.reference": "d25d667b64e04ec4ba87adb7438122a3c1385a4ab543699b6aaf825fbb41fb87",
+      "qai_hub_models.models.templates.llm.turboquant.structured_k8": "6e679696e64df6245e1ef0355e76f929c07611f87c9164064b92a41eda78a44f"
+    },
+    "cuda": "12.8",
+    "data_identity_sha256": "c2d1913c31be27dd3358370e1d89bfca3aaa63ba7d361a01b8d1a025ffa1bd68",
+    "data_manifest_sha256": "db726e9ff1b32bc182e48dfc1e3c6cd6d92cb0f4edc833e768d794cff3b90810",
+    "device": "NVIDIA GeForce RTX 3090",
+    "evaluation_code_sha256": "59d3024a028b25152aae71d62a4a4df48866e841f39363ccbfae9162f995cd31",
+    "historical_scorer_sha256": "f8d99e483780a204e15f5d7b3e4f766ca9f634155db1940516963e2391960095",
+    "historical_weights_inventory_sha256": "593436e0125a0eabe12fb8efb34e0a189efa4d7ea802ad7cfe573ab9cda70fc4",
+    "model_id": "qwen3_4b",
+    "plans_sha256": "4a905d504ed4924ff0d9be64baafbe80711b3a91161129ce58b1b31d7b3c03f3",
+    "protocol_sha256": "400f7db6bbdde3155dea4a7e8999eaa33fd0858369c3752841689ece736f4623",
+    "relative_scores_sha256": "64c180a4d25f8fea5791f88ad593901471904eed333f16ff5d2a99e2ec92e2b5",
+    "rope_sha256": "c327377167590ee8f937914b75d77d462bca7ec4d7a52654b0132c5c5d72fa84",
+    "torch": "2.10.0+cu128",
+    "w4a16_scorer_sha256": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+    "weights_manifest_sha256": "b50b8b5e9a0d68db3ee67de7b5f1b90a94b774d0f6a4c99cc7e984b5a9f357e6"
+  },
+  "source_document_scores_sha256": "8e3b1d89f00bb3a527bce22bb801098933ae53181b90a533ca7ccc2f540efc1f",
+  "source_evaluation_sha256": "e244b2c9fad1054a8601ef807f3398abf072e29248aae8e132cd1a01378c2bb0",
+  "validation_token_hashes": [
+    "79a1eee137867a3edb2ab40190417ef24e9451337a1baa73935189d5ea1f05e4",
+    "7b47b5d850e2c42f18d7fd183369ec28771f9f8365a0f61ba307d8224bfe953c",
+    "5e316176f19c82d29c9f5bff3fa9e744257b756007a5931dc4daf2d7f872839e",
+    "44e6e2e6fb10429cd13ad0d70318ac84321a792a4505e194961f9f9038bb1398",
+    "f97cf977f9ad6ed65476a306b0e96429985c90d683f3e233a3442c7e94addf7a",
+    "8cf5b1ae1e147499d4300330398119d26ede40eec80f0ca3c78d9695fa74e0d8",
+    "198f3add57717dcef3545faf15e7b2d51098f77beb8fb0ff36ced505a703f482",
+    "e355452746bfc84037b819883d798931eaf1413428c9902451d6b3c6e8fb3dbf"
+  ]
+}

@@ -1,0 +1,2488 @@
+{
+  "fixed": {
+    "allocated_cache_bytes": 38928384,
+    "bits": [
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "changed_layers": [],
+    "config": {
+      "bit_order": "msb_first",
+      "block_size": 128,
+      "format": "qaihm-turboquant-kv",
+      "format_version": 2,
+      "key": {
+        "bits": 4,
+        "codebook_sha256": "2260ac9861ecc11872763ac359673e54e76be620463948dfaa105f97c1a07740",
+        "kind": "polar",
+        "rotation_f32_sha256": "7e76eadbc9e5aec69be63829c8068ca5618b203ee09d3eaf4918ee6be9e0d016",
+        "seed": 42
+      },
+      "layer_plan": {
+        "average_payload_bits": 8.0,
+        "bits": [
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "codebook_sha256": {
+          "2": "88258c1b2f4f5053aed4482e59c0ad6d35d9e081130d9829cdc6540b055c7b9a",
+          "4": "2260ac9861ecc11872763ac359673e54e76be620463948dfaa105f97c1a07740",
+          "8": "c407f658ea5293ea6ba13c741534cf813d3f9ee363f8020479caa387fbcd4181"
+        },
+        "packing": "msb_first;8bit=uint8_index",
+        "policy": "joint_kv_allocation"
+      },
+      "norm_correction": true,
+      "norm_dtype": "float16",
+      "norm_representation": "effective_scale",
+      "profile": "mixed_pu_k8_lm_k4_v2_v4_allocation",
+      "qjl": false,
+      "reference_commit": "ba52ad107d1fdd02bc9be8fd85308226b75c905b",
+      "rotation": "dense_qr",
+      "scalar_indexing": "lloyd_tree_except_structured_k8_arithmetic",
+      "structured_k8": {
+        "centroid": "FP16(FP16(local*step[r])+offset[r]); symmetric signed LUT",
+        "codebook_sha256": "c407f658ea5293ea6ba13c741534cf813d3f9ee363f8020479caa387fbcd4181",
+        "coefficient_hex": [
+          "0x1.d400000000000p-11",
+          "0x1.0080000000000p-9",
+          "0x1.03c0000000000p-3",
+          "0x1.ed00000000000p-9"
+        ],
+        "distribution": "N(0,1/128)",
+        "index": "j=64*r+clip(floor((abs(y)-offset[r])/step[r]+0.5),0,63); y>=0?128+j:127-j",
+        "negative_fields": "region/local complemented to retain ascending LUT ABI",
+        "optimizer": "nine fixed initializations; analytic Gaussian scalar MSE; no real-data tuning",
+        "quantizer": "structured_k8_two_region_v1",
+        "region_boundary": 0.125518798828125
+      },
+      "value": {
+        "bits": 2,
+        "codebook_sha256": "88258c1b2f4f5053aed4482e59c0ad6d35d9e081130d9829cdc6540b055c7b9a",
+        "kind": "polar",
+        "rotation_f32_sha256": "a89dbff3a12d727d4b9decbc82e1e81490165fde94a1efc12f649bf11b054309",
+        "seed": 542
+      }
+    },
+    "config_hash": "d094aab059b826b94695bae8b77f5402f416248a0fdc1f6f1ee7fc77a44e5e63",
+    "delta": 0,
+    "high_layers": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      8,
+      10,
+      11,
+      30
+    ],
+    "k8_layers": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      8,
+      10,
+      11,
+      30
+    ],
+    "key_average_bits": 5.0,
+    "local_error_pct": 4.277245626765106,
+    "low_layers": [
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      32,
+      33,
+      34
+    ],
+    "medium_layers": [
+      2,
+      3,
+      7,
+      9,
+      12,
+      14,
+      25,
+      31,
+      35
+    ],
+    "model_id": "qwen3_4b",
+    "moves": [],
+    "norm_bytes": 1179648,
+    "num_layers": 36,
+    "packed_payload_bytes": 37748736,
+    "plan_id": "fixed",
+    "policy": "joint_kv_allocation",
+    "profile": "mixed_pu_k8_lm_k4_v2_v4_allocation",
+    "tiers": [
+      "high",
+      "high",
+      "medium",
+      "medium",
+      "high",
+      "high",
+      "high",
+      "medium",
+      "high",
+      "medium",
+      "high",
+      "high",
+      "medium",
+      "low",
+      "medium",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "medium",
+      "low",
+      "low",
+      "low",
+      "low",
+      "high",
+      "medium",
+      "low",
+      "low",
+      "low",
+      "medium"
+    ],
+    "v4_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      25,
+      30,
+      31,
+      35
+    ],
+    "value_average_bits": 3.0
+  },
+  "m1": {
+    "allocated_cache_bytes": 38928384,
+    "bits": [
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "changed_layers": [
+      6,
+      26,
+      32
+    ],
+    "config": {
+      "bit_order": "msb_first",
+      "block_size": 128,
+      "format": "qaihm-turboquant-kv",
+      "format_version": 2,
+      "key": {
+        "bits": 4,
+        "codebook_sha256": "2260ac9861ecc11872763ac359673e54e76be620463948dfaa105f97c1a07740",
+        "kind": "polar",
+        "rotation_f32_sha256": "7e76eadbc9e5aec69be63829c8068ca5618b203ee09d3eaf4918ee6be9e0d016",
+        "seed": 42
+      },
+      "layer_plan": {
+        "average_payload_bits": 8.0,
+        "bits": [
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "codebook_sha256": {
+          "2": "88258c1b2f4f5053aed4482e59c0ad6d35d9e081130d9829cdc6540b055c7b9a",
+          "4": "2260ac9861ecc11872763ac359673e54e76be620463948dfaa105f97c1a07740",
+          "8": "c407f658ea5293ea6ba13c741534cf813d3f9ee363f8020479caa387fbcd4181"
+        },
+        "packing": "msb_first;8bit=uint8_index",
+        "policy": "joint_kv_allocation"
+      },
+      "norm_correction": true,
+      "norm_dtype": "float16",
+      "norm_representation": "effective_scale",
+      "profile": "mixed_pu_k8_lm_k4_v2_v4_allocation",
+      "qjl": false,
+      "reference_commit": "ba52ad107d1fdd02bc9be8fd85308226b75c905b",
+      "rotation": "dense_qr",
+      "scalar_indexing": "lloyd_tree_except_structured_k8_arithmetic",
+      "structured_k8": {
+        "centroid": "FP16(FP16(local*step[r])+offset[r]); symmetric signed LUT",
+        "codebook_sha256": "c407f658ea5293ea6ba13c741534cf813d3f9ee363f8020479caa387fbcd4181",
+        "coefficient_hex": [
+          "0x1.d400000000000p-11",
+          "0x1.0080000000000p-9",
+          "0x1.03c0000000000p-3",
+          "0x1.ed00000000000p-9"
+        ],
+        "distribution": "N(0,1/128)",
+        "index": "j=64*r+clip(floor((abs(y)-offset[r])/step[r]+0.5),0,63); y>=0?128+j:127-j",
+        "negative_fields": "region/local complemented to retain ascending LUT ABI",
+        "optimizer": "nine fixed initializations; analytic Gaussian scalar MSE; no real-data tuning",
+        "quantizer": "structured_k8_two_region_v1",
+        "region_boundary": 0.125518798828125
+      },
+      "value": {
+        "bits": 2,
+        "codebook_sha256": "88258c1b2f4f5053aed4482e59c0ad6d35d9e081130d9829cdc6540b055c7b9a",
+        "kind": "polar",
+        "rotation_f32_sha256": "a89dbff3a12d727d4b9decbc82e1e81490165fde94a1efc12f649bf11b054309",
+        "seed": 542
+      }
+    },
+    "config_hash": "8a5d7213e1c4ef78bfb3cbc9b84e84aaacaf68508a4c1213a63489bffedb5c94",
+    "delta": -1,
+    "high_layers": [
+      0,
+      1,
+      4,
+      5,
+      8,
+      10,
+      11,
+      30
+    ],
+    "k8_layers": [
+      0,
+      1,
+      4,
+      5,
+      8,
+      10,
+      11,
+      30
+    ],
+    "key_average_bits": 4.888888888888889,
+    "local_error_pct": 4.05166599186423,
+    "low_layers": [
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      27,
+      28,
+      29,
+      33,
+      34
+    ],
+    "medium_layers": [
+      2,
+      3,
+      6,
+      7,
+      9,
+      12,
+      14,
+      25,
+      26,
+      31,
+      32,
+      35
+    ],
+    "model_id": "qwen3_4b",
+    "moves": [
+      {
+        "from": "high",
+        "layer": 6,
+        "to": "medium"
+      },
+      {
+        "from": "low",
+        "layer": 26,
+        "to": "medium"
+      },
+      {
+        "from": "low",
+        "layer": 32,
+        "to": "medium"
+      }
+    ],
+    "norm_bytes": 1179648,
+    "num_layers": 36,
+    "packed_payload_bytes": 37748736,
+    "plan_id": "m1",
+    "policy": "joint_kv_allocation",
+    "profile": "mixed_pu_k8_lm_k4_v2_v4_allocation",
+    "tiers": [
+      "high",
+      "high",
+      "medium",
+      "medium",
+      "high",
+      "high",
+      "medium",
+      "medium",
+      "high",
+      "medium",
+      "high",
+      "high",
+      "medium",
+      "low",
+      "medium",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "medium",
+      "medium",
+      "low",
+      "low",
+      "low",
+      "high",
+      "medium",
+      "medium",
+      "low",
+      "low",
+      "medium"
+    ],
+    "v4_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      25,
+      26,
+      30,
+      31,
+      32,
+      35
+    ],
+    "value_average_bits": 3.111111111111111
+  },
+  "m2": {
+    "allocated_cache_bytes": 38928384,
+    "bits": [
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "changed_layers": [
+      1,
+      6,
+      26,
+      28,
+      29,
+      32
+    ],
+    "config": {
+      "bit_order": "msb_first",
+      "block_size": 128,
+      "format": "qaihm-turboquant-kv",
+      "format_version": 2,
+      "key": {
+        "bits": 4,
+        "codebook_sha256": "2260ac9861ecc11872763ac359673e54e76be620463948dfaa105f97c1a07740",
+        "kind": "polar",
+        "rotation_f32_sha256": "7e76eadbc9e5aec69be63829c8068ca5618b203ee09d3eaf4918ee6be9e0d016",
+        "seed": 42
+      },
+      "layer_plan": {
+        "average_payload_bits": 8.0,
+        "bits": [
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "codebook_sha256": {
+          "2": "88258c1b2f4f5053aed4482e59c0ad6d35d9e081130d9829cdc6540b055c7b9a",
+          "4": "2260ac9861ecc11872763ac359673e54e76be620463948dfaa105f97c1a07740",
+          "8": "c407f658ea5293ea6ba13c741534cf813d3f9ee363f8020479caa387fbcd4181"
+        },
+        "packing": "msb_first;8bit=uint8_index",
+        "policy": "joint_kv_allocation"
+      },
+      "norm_correction": true,
+      "norm_dtype": "float16",
+      "norm_representation": "effective_scale",
+      "profile": "mixed_pu_k8_lm_k4_v2_v4_allocation",
+      "qjl": false,
+      "reference_commit": "ba52ad107d1fdd02bc9be8fd85308226b75c905b",
+      "rotation": "dense_qr",
+      "scalar_indexing": "lloyd_tree_except_structured_k8_arithmetic",
+      "structured_k8": {
+        "centroid": "FP16(FP16(local*step[r])+offset[r]); symmetric signed LUT",
+        "codebook_sha256": "c407f658ea5293ea6ba13c741534cf813d3f9ee363f8020479caa387fbcd4181",
+        "coefficient_hex": [
+          "0x1.d400000000000p-11",
+          "0x1.0080000000000p-9",
+          "0x1.03c0000000000p-3",
+          "0x1.ed00000000000p-9"
+        ],
+        "distribution": "N(0,1/128)",
+        "index": "j=64*r+clip(floor((abs(y)-offset[r])/step[r]+0.5),0,63); y>=0?128+j:127-j",
+        "negative_fields": "region/local complemented to retain ascending LUT ABI",
+        "optimizer": "nine fixed initializations; analytic Gaussian scalar MSE; no real-data tuning",
+        "quantizer": "structured_k8_two_region_v1",
+        "region_boundary": 0.125518798828125
+      },
+      "value": {
+        "bits": 2,
+        "codebook_sha256": "88258c1b2f4f5053aed4482e59c0ad6d35d9e081130d9829cdc6540b055c7b9a",
+        "kind": "polar",
+        "rotation_f32_sha256": "a89dbff3a12d727d4b9decbc82e1e81490165fde94a1efc12f649bf11b054309",
+        "seed": 542
+      }
+    },
+    "config_hash": "1de54a304a05ab29d2c68bc5c7b83dc22786bc2308fb890524763a8799df6461",
+    "delta": -2,
+    "high_layers": [
+      0,
+      4,
+      5,
+      8,
+      10,
+      11,
+      30
+    ],
+    "k8_layers": [
+      0,
+      4,
+      5,
+      8,
+      10,
+      11,
+      30
+    ],
+    "key_average_bits": 4.777777777777778,
+    "local_error_pct": 3.840520081082095,
+    "low_layers": [
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      27,
+      33,
+      34
+    ],
+    "medium_layers": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      9,
+      12,
+      14,
+      25,
+      26,
+      28,
+      29,
+      31,
+      32,
+      35
+    ],
+    "model_id": "qwen3_4b",
+    "moves": [
+      {
+        "from": "high",
+        "layer": 1,
+        "to": "medium"
+      },
+      {
+        "from": "high",
+        "layer": 6,
+        "to": "medium"
+      },
+      {
+        "from": "low",
+        "layer": 26,
+        "to": "medium"
+      },
+      {
+        "from": "low",
+        "layer": 28,
+        "to": "medium"
+      },
+      {
+        "from": "low",
+        "layer": 29,
+        "to": "medium"
+      },
+      {
+        "from": "low",
+        "layer": 32,
+        "to": "medium"
+      }
+    ],
+    "norm_bytes": 1179648,
+    "num_layers": 36,
+    "packed_payload_bytes": 37748736,
+    "plan_id": "m2",
+    "policy": "joint_kv_allocation",
+    "profile": "mixed_pu_k8_lm_k4_v2_v4_allocation",
+    "tiers": [
+      "high",
+      "medium",
+      "medium",
+      "medium",
+      "high",
+      "high",
+      "medium",
+      "medium",
+      "high",
+      "medium",
+      "high",
+      "high",
+      "medium",
+      "low",
+      "medium",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "medium",
+      "medium",
+      "low",
+      "medium",
+      "medium",
+      "high",
+      "medium",
+      "medium",
+      "low",
+      "low",
+      "medium"
+    ],
+    "v4_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      25,
+      26,
+      28,
+      29,
+      30,
+      31,
+      32,
+      35
+    ],
+    "value_average_bits": 3.2222222222222223
+  },
+  "p1": {
+    "allocated_cache_bytes": 38928384,
+    "bits": [
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        8,
+        4
+      ]
+    ],
+    "changed_layers": [
+      14,
+      31,
+      35
+    ],
+    "config": {
+      "bit_order": "msb_first",
+      "block_size": 128,
+      "format": "qaihm-turboquant-kv",
+      "format_version": 2,
+      "key": {
+        "bits": 4,
+        "codebook_sha256": "2260ac9861ecc11872763ac359673e54e76be620463948dfaa105f97c1a07740",
+        "kind": "polar",
+        "rotation_f32_sha256": "7e76eadbc9e5aec69be63829c8068ca5618b203ee09d3eaf4918ee6be9e0d016",
+        "seed": 42
+      },
+      "layer_plan": {
+        "average_payload_bits": 8.0,
+        "bits": [
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            8,
+            4
+          ]
+        ],
+        "codebook_sha256": {
+          "2": "88258c1b2f4f5053aed4482e59c0ad6d35d9e081130d9829cdc6540b055c7b9a",
+          "4": "2260ac9861ecc11872763ac359673e54e76be620463948dfaa105f97c1a07740",
+          "8": "c407f658ea5293ea6ba13c741534cf813d3f9ee363f8020479caa387fbcd4181"
+        },
+        "packing": "msb_first;8bit=uint8_index",
+        "policy": "joint_kv_allocation"
+      },
+      "norm_correction": true,
+      "norm_dtype": "float16",
+      "norm_representation": "effective_scale",
+      "profile": "mixed_pu_k8_lm_k4_v2_v4_allocation",
+      "qjl": false,
+      "reference_commit": "ba52ad107d1fdd02bc9be8fd85308226b75c905b",
+      "rotation": "dense_qr",
+      "scalar_indexing": "lloyd_tree_except_structured_k8_arithmetic",
+      "structured_k8": {
+        "centroid": "FP16(FP16(local*step[r])+offset[r]); symmetric signed LUT",
+        "codebook_sha256": "c407f658ea5293ea6ba13c741534cf813d3f9ee363f8020479caa387fbcd4181",
+        "coefficient_hex": [
+          "0x1.d400000000000p-11",
+          "0x1.0080000000000p-9",
+          "0x1.03c0000000000p-3",
+          "0x1.ed00000000000p-9"
+        ],
+        "distribution": "N(0,1/128)",
+        "index": "j=64*r+clip(floor((abs(y)-offset[r])/step[r]+0.5),0,63); y>=0?128+j:127-j",
+        "negative_fields": "region/local complemented to retain ascending LUT ABI",
+        "optimizer": "nine fixed initializations; analytic Gaussian scalar MSE; no real-data tuning",
+        "quantizer": "structured_k8_two_region_v1",
+        "region_boundary": 0.125518798828125
+      },
+      "value": {
+        "bits": 2,
+        "codebook_sha256": "88258c1b2f4f5053aed4482e59c0ad6d35d9e081130d9829cdc6540b055c7b9a",
+        "kind": "polar",
+        "rotation_f32_sha256": "a89dbff3a12d727d4b9decbc82e1e81490165fde94a1efc12f649bf11b054309",
+        "seed": 542
+      }
+    },
+    "config_hash": "33a5ff11d000751901abe4402da87b222ca8fcae3aebacb77a13eab242c8a72e",
+    "delta": 1,
+    "high_layers": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      8,
+      10,
+      11,
+      30,
+      35
+    ],
+    "k8_layers": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      8,
+      10,
+      11,
+      30,
+      35
+    ],
+    "key_average_bits": 5.111111111111111,
+    "local_error_pct": 4.521982632648513,
+    "low_layers": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      31,
+      32,
+      33,
+      34
+    ],
+    "medium_layers": [
+      2,
+      3,
+      7,
+      9,
+      12,
+      25
+    ],
+    "model_id": "qwen3_4b",
+    "moves": [
+      {
+        "from": "medium",
+        "layer": 14,
+        "to": "low"
+      },
+      {
+        "from": "medium",
+        "layer": 31,
+        "to": "low"
+      },
+      {
+        "from": "medium",
+        "layer": 35,
+        "to": "high"
+      }
+    ],
+    "norm_bytes": 1179648,
+    "num_layers": 36,
+    "packed_payload_bytes": 37748736,
+    "plan_id": "p1",
+    "policy": "joint_kv_allocation",
+    "profile": "mixed_pu_k8_lm_k4_v2_v4_allocation",
+    "tiers": [
+      "high",
+      "high",
+      "medium",
+      "medium",
+      "high",
+      "high",
+      "high",
+      "medium",
+      "high",
+      "medium",
+      "high",
+      "high",
+      "medium",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "medium",
+      "low",
+      "low",
+      "low",
+      "low",
+      "high",
+      "low",
+      "low",
+      "low",
+      "low",
+      "high"
+    ],
+    "v4_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      25,
+      30,
+      35
+    ],
+    "value_average_bits": 2.888888888888889
+  },
+  "p2": {
+    "allocated_cache_bytes": 38928384,
+    "bits": [
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        8,
+        4
+      ]
+    ],
+    "changed_layers": [
+      9,
+      12,
+      14,
+      25,
+      31,
+      35
+    ],
+    "config": {
+      "bit_order": "msb_first",
+      "block_size": 128,
+      "format": "qaihm-turboquant-kv",
+      "format_version": 2,
+      "key": {
+        "bits": 4,
+        "codebook_sha256": "2260ac9861ecc11872763ac359673e54e76be620463948dfaa105f97c1a07740",
+        "kind": "polar",
+        "rotation_f32_sha256": "7e76eadbc9e5aec69be63829c8068ca5618b203ee09d3eaf4918ee6be9e0d016",
+        "seed": 42
+      },
+      "layer_plan": {
+        "average_payload_bits": 8.0,
+        "bits": [
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            8,
+            4
+          ]
+        ],
+        "codebook_sha256": {
+          "2": "88258c1b2f4f5053aed4482e59c0ad6d35d9e081130d9829cdc6540b055c7b9a",
+          "4": "2260ac9861ecc11872763ac359673e54e76be620463948dfaa105f97c1a07740",
+          "8": "c407f658ea5293ea6ba13c741534cf813d3f9ee363f8020479caa387fbcd4181"
+        },
+        "packing": "msb_first;8bit=uint8_index",
+        "policy": "joint_kv_allocation"
+      },
+      "norm_correction": true,
+      "norm_dtype": "float16",
+      "norm_representation": "effective_scale",
+      "profile": "mixed_pu_k8_lm_k4_v2_v4_allocation",
+      "qjl": false,
+      "reference_commit": "ba52ad107d1fdd02bc9be8fd85308226b75c905b",
+      "rotation": "dense_qr",
+      "scalar_indexing": "lloyd_tree_except_structured_k8_arithmetic",
+      "structured_k8": {
+        "centroid": "FP16(FP16(local*step[r])+offset[r]); symmetric signed LUT",
+        "codebook_sha256": "c407f658ea5293ea6ba13c741534cf813d3f9ee363f8020479caa387fbcd4181",
+        "coefficient_hex": [
+          "0x1.d400000000000p-11",
+          "0x1.0080000000000p-9",
+          "0x1.03c0000000000p-3",
+          "0x1.ed00000000000p-9"
+        ],
+        "distribution": "N(0,1/128)",
+        "index": "j=64*r+clip(floor((abs(y)-offset[r])/step[r]+0.5),0,63); y>=0?128+j:127-j",
+        "negative_fields": "region/local complemented to retain ascending LUT ABI",
+        "optimizer": "nine fixed initializations; analytic Gaussian scalar MSE; no real-data tuning",
+        "quantizer": "structured_k8_two_region_v1",
+        "region_boundary": 0.125518798828125
+      },
+      "value": {
+        "bits": 2,
+        "codebook_sha256": "88258c1b2f4f5053aed4482e59c0ad6d35d9e081130d9829cdc6540b055c7b9a",
+        "kind": "polar",
+        "rotation_f32_sha256": "a89dbff3a12d727d4b9decbc82e1e81490165fde94a1efc12f649bf11b054309",
+        "seed": 542
+      }
+    },
+    "config_hash": "144c3358ca81079e7feff0687b58a2e65f3dc834aa87ab850efcc7e061253c43",
+    "delta": 2,
+    "high_layers": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      8,
+      10,
+      11,
+      25,
+      30,
+      35
+    ],
+    "k8_layers": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      8,
+      10,
+      11,
+      25,
+      30,
+      35
+    ],
+    "key_average_bits": 5.222222222222222,
+    "local_error_pct": 4.790510415882953,
+    "low_layers": [
+      9,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      31,
+      32,
+      33,
+      34
+    ],
+    "medium_layers": [
+      2,
+      3,
+      7
+    ],
+    "model_id": "qwen3_4b",
+    "moves": [
+      {
+        "from": "medium",
+        "layer": 9,
+        "to": "low"
+      },
+      {
+        "from": "medium",
+        "layer": 12,
+        "to": "low"
+      },
+      {
+        "from": "medium",
+        "layer": 14,
+        "to": "low"
+      },
+      {
+        "from": "medium",
+        "layer": 25,
+        "to": "high"
+      },
+      {
+        "from": "medium",
+        "layer": 31,
+        "to": "low"
+      },
+      {
+        "from": "medium",
+        "layer": 35,
+        "to": "high"
+      }
+    ],
+    "norm_bytes": 1179648,
+    "num_layers": 36,
+    "packed_payload_bytes": 37748736,
+    "plan_id": "p2",
+    "policy": "joint_kv_allocation",
+    "profile": "mixed_pu_k8_lm_k4_v2_v4_allocation",
+    "tiers": [
+      "high",
+      "high",
+      "medium",
+      "medium",
+      "high",
+      "high",
+      "high",
+      "medium",
+      "high",
+      "low",
+      "high",
+      "high",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "low",
+      "high",
+      "low",
+      "low",
+      "low",
+      "low",
+      "high",
+      "low",
+      "low",
+      "low",
+      "low",
+      "high"
+    ],
+    "v4_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      25,
+      30,
+      35
+    ],
+    "value_average_bits": 2.7777777777777777
+  }
+}

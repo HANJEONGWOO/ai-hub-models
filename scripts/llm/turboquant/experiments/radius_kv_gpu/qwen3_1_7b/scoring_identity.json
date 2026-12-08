@@ -1,0 +1,35 @@
+{
+  "evaluation_script_sha256": "29f517cb3e2caaa05a4e66b7074d7258fed5fa9bfe8c7ba9ee9b552f99c6df5e",
+  "identity_sha256": "7bdfb448000082720b6f81fb964d63470ddb15a873dec2eca63750ffc486105c",
+  "model_id": "qwen3_1_7b",
+  "model_scorer_sha256": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+  "plans_sha256": "b272d9a26b9112750e758498d1607d0b3d50a21132a15dd54ca18531493b066f",
+  "protocol_sha256": "d3a1d2cbc5b6e4712b40ef1937285a48c9e05219f65f91ffa516bb71198db860",
+  "runtime": {
+    "codec_sources_sha256": {
+      "qai_hub_models.models.templates.llm.turboquant.constants": "9df5ed87e38a8020b4d66a3e81128c01dd97b665fc5b4f96c342dfdbe4223460",
+      "qai_hub_models.models.templates.llm.turboquant.reference": "d25d667b64e04ec4ba87adb7438122a3c1385a4ab543699b6aaf825fbb41fb87",
+      "qai_hub_models.models.templates.llm.turboquant.structured_k8": "6e679696e64df6245e1ef0355e76f929c07611f87c9164064b92a41eda78a44f"
+    },
+    "cuda": "12.8",
+    "data_manifest_sha256": "db726e9ff1b32bc182e48dfc1e3c6cd6d92cb0f4edc833e768d794cff3b90810",
+    "device": "NVIDIA GeForce RTX 3090",
+    "previous_w4a16_identity_sha256": "0c9482b00798ec6167a033c75c7d1bb958e684a4725356395be1713b2dd703b7",
+    "prior_document_nll_sha256": "a16427cb6c623a7e47ef4b13c3eca87912920e4602a50d093984a8859e843132",
+    "prior_evaluation_sha256": "cf5dfcaf8d5218e5884d760f0a884778eef12bb3e0b61aafe6e79fb40978458a",
+    "scorer_sha256": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+    "torch": "2.10.0+cu128"
+  },
+  "source_document_scores_sha256": "e00deeab3a54cf0b67233faf428f0c4e0c8ac8b29b75e73646477b8667145641",
+  "source_evaluation_sha256": "95877b0ae53e4cf44aab274f7212588d8f4333d2a6d0a7963da1d4396721a6f2",
+  "validation_token_hashes": [
+    "79a1eee137867a3edb2ab40190417ef24e9451337a1baa73935189d5ea1f05e4",
+    "7b47b5d850e2c42f18d7fd183369ec28771f9f8365a0f61ba307d8224bfe953c",
+    "5e316176f19c82d29c9f5bff3fa9e744257b756007a5931dc4daf2d7f872839e",
+    "44e6e2e6fb10429cd13ad0d70318ac84321a792a4505e194961f9f9038bb1398",
+    "f97cf977f9ad6ed65476a306b0e96429985c90d683f3e233a3442c7e94addf7a",
+    "8cf5b1ae1e147499d4300330398119d26ede40eec80f0ca3c78d9695fa74e0d8",
+    "198f3add57717dcef3545faf15e7b2d51098f77beb8fb0ff36ced505a703f482",
+    "e355452746bfc84037b819883d798931eaf1413428c9902451d6b3c6e8fb3dbf"
+  ]
+}

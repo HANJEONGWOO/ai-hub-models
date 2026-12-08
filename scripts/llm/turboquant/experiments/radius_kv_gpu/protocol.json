@@ -1,0 +1,36 @@
+{
+  "budget": "Mean K+V=8. Delta from Fixed counts gives H=q+delta, M=q-3*delta, L=2*q+2*delta, where q=layers/4.",
+  "calibration_scores_sha256": {
+    "qwen3_1_7b": "f8d5334ff79c4322a6c9e859c1e8bc5d9a607b37441780d89e0bfdd9c5cb91c3",
+    "qwen3_4b": "64c180a4d25f8fea5791f88ad593901471904eed333f16ff5d2a99e2ec92e2b5",
+    "qwen3_8b": "862a6861b2667a76edd02c8af468c965e12ff2270fa722d582cc8bd0b6448cc6"
+  },
+  "context_length": 1024,
+  "deltas": {
+    "fixed": 0,
+    "m1": -1,
+    "m2": -2,
+    "p1": 1,
+    "p2": 2
+  },
+  "moves": "Within each candidate exactly 3*abs(delta) layers change. Positive: M to H and two M to L per step; negative: H to M and two L to M per step. Other layers retain Fixed precision.",
+  "objective": "Minimize sum of frozen FP16-KV-relative per-layer squared attention output errors at full source precision among all allowed simultaneous edits. Lexicographic (K,V) sequence breaks equal costs.",
+  "selection": "Score 5 masks on the same previous 8 validation documents. Freeze the lowest pooled token NLL. In exact ties prefer Fixed, then smaller absolute delta, then smaller signed delta.",
+  "source_calibration_manifest_sha256": "db726e9ff1b32bc182e48dfc1e3c6cd6d92cb0f4edc833e768d794cff3b90810",
+  "source_plan_id": "dp",
+  "source_plans_sha256": {
+    "qwen3_1_7b": "b651febf952f9897b97f8d4798993e0fea03e4c6de4fb20dfc7cb2f7394c65ed",
+    "qwen3_4b": "f41956bd11c4fcb0dd8a426aa38715c138fb474c744f4d8f4cd8419fe4554d97",
+    "qwen3_8b": "7762cd0c4c58d7d6eeba490c0a6212640e63e4f76b1b187b2b04ced73cbed135"
+  },
+  "source_protocol_sha256": "aeb1ec0ab983c4ffd8359d7756380fbfc1a8cdb367eae31b5806470fc735319a",
+  "source_study": "gain_kv_20261206",
+  "test": "Eight fresh documents excluded from calibration, selection and prior experiments. Score the frozen winner and Fixed reference only; deduplicate identical masks.",
+  "validation_tiebreak_order": [
+    "fixed",
+    "m1",
+    "p1",
+    "m2",
+    "p2"
+  ]
+}
