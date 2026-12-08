@@ -1,0 +1,65 @@
+{
+  "candidates": [
+    {
+      "high": 0,
+      "local_error_pct": 8.4391399263171,
+      "low": 0,
+      "medium": 28
+    },
+    {
+      "high": 1,
+      "local_error_pct": 7.277903170812807,
+      "low": 2,
+      "medium": 25
+    },
+    {
+      "high": 2,
+      "local_error_pct": 6.7898702289332675,
+      "low": 4,
+      "medium": 22
+    },
+    {
+      "high": 3,
+      "local_error_pct": 6.414870692641303,
+      "low": 6,
+      "medium": 19
+    },
+    {
+      "high": 4,
+      "local_error_pct": 6.081936483852063,
+      "low": 8,
+      "medium": 16
+    },
+    {
+      "high": 5,
+      "local_error_pct": 5.824724945657501,
+      "low": 10,
+      "medium": 13
+    },
+    {
+      "high": 6,
+      "local_error_pct": 5.702930772738699,
+      "low": 12,
+      "medium": 10
+    },
+    {
+      "high": 7,
+      "local_error_pct": 5.657824733320122,
+      "low": 14,
+      "medium": 7
+    },
+    {
+      "high": 8,
+      "local_error_pct": 5.718910034129893,
+      "low": 16,
+      "medium": 4
+    },
+    {
+      "high": 9,
+      "local_error_pct": 5.86766235042258,
+      "low": 18,
+      "medium": 1
+    }
+  ],
+  "criterion": "minimum local_error_pct"
+}

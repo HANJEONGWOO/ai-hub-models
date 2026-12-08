@@ -1,0 +1,47 @@
+{
+  "budget": "Only H=K8/V4, M=K4/V4 and L=K4/V2. Average K+V exactly 8. For each H=0..floor(N/3), M=N-3H and L=2H.",
+  "context_length": 1024,
+  "evaluation": "All masks selected without validation/test scores. Replay all methods on the previous GPU evaluation windows and aggregate 8184 next-token targets per split.",
+  "plans": {
+    "early": "Original Early",
+    "fixed": "Original fixed DP",
+    "flexible": "Minimum calibration sum of relative attention output errors over all counts and locations"
+  },
+  "source_calibration_manifest_sha256": "db726e9ff1b32bc182e48dfc1e3c6cd6d92cb0f4edc833e768d794cff3b90810",
+  "source_document_splits": [
+    "validation",
+    "test"
+  ],
+  "source_models": {
+    "qwen3_1_7b": {
+      "calibration_score_study": "relative_kv_20261124",
+      "early_config_sha256": "47a050d4c0849404e6b2e8dc4a07d0b6d19b0c20b2b15d26b91b85cc3c1f3f4d",
+      "evaluation_manifest_sha256": "71525891042a8d2e34c512cb6d12ea90715b0c1ef0c241447e36a64fa6534921",
+      "evaluation_study": "group_kv_budget_20261202",
+      "ranked_config_sha256": "5ba696d92721dcf084c5320495f827e42803ee8cca8bf06ea710158f7ce8eb16",
+      "relative_scores_sha256": "f8d5334ff79c4322a6c9e859c1e8bc5d9a607b37441780d89e0bfdd9c5cb91c3"
+    },
+    "qwen3_4b": {
+      "calibration_score_study": "adjacent_kv_scaling_20261124/qwen3_4b",
+      "early_config_sha256": "99af9689135e0f40a1a27518508b71b6dd273d9170ab9723992f801095a098fd",
+      "evaluation_manifest_sha256": "dd602a2599eb29f8b4970deef6f56b8087dcd40aaec9a686ba1bb304a71f10a9",
+      "evaluation_study": "group_kv_scaling_20261204/qwen3_4b",
+      "relative_scores_sha256": "64c180a4d25f8fea5791f88ad593901471904eed333f16ff5d2a99e2ec92e2b5"
+    },
+    "qwen3_8b": {
+      "calibration_score_study": "adjacent_kv_scaling_20261124/qwen3_8b",
+      "early_config_sha256": "99af9689135e0f40a1a27518508b71b6dd273d9170ab9723992f801095a098fd",
+      "evaluation_manifest_sha256": "c732dd7587470de578056fd355f8dc169b552201315b3206c6e8972bccfa2553",
+      "evaluation_study": "group_kv_scaling_20261204/qwen3_8b",
+      "relative_scores_sha256": "862a6861b2667a76edd02c8af468c965e12ff2270fa722d582cc8bd0b6448cc6"
+    }
+  },
+  "source_plans_sha256": {
+    "qwen3_1_7b": "b651febf952f9897b97f8d4798993e0fea03e4c6de4fb20dfc7cb2f7394c65ed",
+    "qwen3_4b": "f41956bd11c4fcb0dd8a426aa38715c138fb474c744f4d8f4cd8419fe4554d97",
+    "qwen3_8b": "7762cd0c4c58d7d6eeba490c0a6212640e63e4f76b1b187b2b04ced73cbed135"
+  },
+  "source_protocol_sha256": "aeb1ec0ab983c4ffd8359d7756380fbfc1a8cdb367eae31b5806470fc735319a",
+  "source_study": "gain_kv_20261206",
+  "tie_rule": "Fixed quotas use the original DP lexicographic pair-order rule. Across quotas prefer smaller H for identical aggregate cost."
+}

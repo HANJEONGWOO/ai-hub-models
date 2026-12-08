@@ -1,0 +1,32 @@
+{
+  "data_manifest_sha256": "c732dd7587470de578056fd355f8dc169b552201315b3206c6e8972bccfa2553",
+  "evaluation_script_sha256": "bcc84509ea699de89e92e4a7b2d488a5df70a3d92067c3be13e3b94534b9f1c3",
+  "identity_sha256": "00e8a471b307627107606d8a7bf7fe39f74f66b2cea442d24514c6101d418cf6",
+  "model_id": "qwen3_8b",
+  "model_scorer_sha256": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+  "plans_sha256": "a2131804e5746654c73a5385cf19c47b333cf79490c95e76b2048c11bf1d84cb",
+  "runtime": {
+    "codec_sha256": {
+      "qai_hub_models.models.templates.llm.turboquant.constants": "9df5ed87e38a8020b4d66a3e81128c01dd97b665fc5b4f96c342dfdbe4223460",
+      "qai_hub_models.models.templates.llm.turboquant.reference": "d25d667b64e04ec4ba87adb7438122a3c1385a4ab543699b6aaf825fbb41fb87",
+      "qai_hub_models.models.templates.llm.turboquant.structured_k8": "6e679696e64df6245e1ef0355e76f929c07611f87c9164064b92a41eda78a44f"
+    },
+    "cuda": "12.8",
+    "data_identity_sha256": "d840031bf113e15364130518c5adbfb8a4555a62f01b5cf4123c7a5c17fb6a69",
+    "data_manifest_sha256": "db726e9ff1b32bc182e48dfc1e3c6cd6d92cb0f4edc833e768d794cff3b90810",
+    "device": "NVIDIA GeForce RTX 3090",
+    "evaluation_code_sha256": "59d3024a028b25152aae71d62a4a4df48866e841f39363ccbfae9162f995cd31",
+    "historical_scorer_sha256": "8fc490bd7aac65d36de513b9b0b2a39621fb905f56f0fc4913edd9a8557a7913",
+    "historical_weights_inventory_sha256": "593436e0125a0eabe12fb8efb34e0a189efa4d7ea802ad7cfe573ab9cda70fc4",
+    "model_id": "qwen3_8b",
+    "plans_sha256": "18d6aa6c757973c3a600de6faec03e9b946622973287c092beed1b0f733730d3",
+    "protocol_sha256": "a59a910679a739e7efadab7e364f5f54a49f015afad862b4213d86475a001088",
+    "relative_scores_sha256": "862a6861b2667a76edd02c8af468c965e12ff2270fa722d582cc8bd0b6448cc6",
+    "rope_sha256": "c327377167590ee8f937914b75d77d462bca7ec4d7a52654b0132c5c5d72fa84",
+    "torch": "2.10.0+cu128",
+    "w4a16_scorer_sha256": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+    "weights_manifest_sha256": "e92dca25135008f26060f439584712206820b7d109a3c06c6c0154da0822ba15"
+  },
+  "source_document_scores_sha256": "9975f89bde5f662462904f8a3a2684bee5c362fe6239b2ed98fe13e85b9f4632",
+  "source_evaluation_sha256": "b77ed520ceebc0a6e531ee5ea44d63d72590876a5397e8100b2d33c4bd214f7b"
+}
