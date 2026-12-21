@@ -17,6 +17,7 @@ import numpy as np
 import onnx
 import onnxruntime as ort
 import pytest
+import torch
 from onnx import TensorProto
 
 from qai_hub_models.models.templates.llm.turboquant.cache import TurboQuantKVCache
@@ -41,6 +42,95 @@ from qai_hub_models.test.test_models.test_turboquant_tiled_attention import (
 )
 
 CONFIG = get_profile("baseline_fp16_kv_fp16_attn")
+
+
+def test_llama_post_qk_div_preserves_both_calibrated_boundaries() -> None:
+    model, enc = attention_part(3)
+    graph = model.graph
+    graph.initializer.append(
+        onnx.numpy_helper.from_array(np.array(np.sqrt(D), dtype=np.float32), "sqrt_d")
+    )
+    grid = {e["name"]: e for e in enc["activation_encodings"]}
+    nodes = []
+    for node in graph.node:
+        nodes.append(node)
+        if node.op_type == "MatMul" and node.output[0].endswith("_qk"):
+            raw = node.output[0]
+            nodes.append(onnx.helper.make_node("Div", [raw, "sqrt_d"], [raw + "_div"]))
+            enc["activation_encodings"].append({**grid[raw], "name": raw + "_div"})
+        elif node.op_type == "Add" and node.input[0].endswith("_qk"):
+            node.input[0] += "_div"
+    del graph.node[:]
+    graph.node.extend(nodes)
+    original = apply_kv_profile(model, enc, CONFIG, 3, CONTEXT)
+    with pytest.raises(ValueError, match="Add consumer"):
+        use_fp16_kv_attention(original, CONFIG)
+    result = use_fp16_kv_attention(original, CONFIG, allow_score_divisor=True)
+    onnx.checker.check_model(result.model, full_check=True)
+    inferred = onnx.shape_inference.infer_shapes(result.model)
+    producers = {name: n for n in inferred.graph.node for name in n.output}
+    types = {v.name: v.type.tensor_type.elem_type for v in inferred.graph.value_info}
+    calibrated = {r["name"] for r in result.encodings["activation_encodings"]}
+    for edit in result.fp16_attention:
+        raw = edit["qk"]["boundary"]
+        assert producers[raw].op_type == "Cast"
+        assert producers[raw + "_div"].op_type == "Div"
+        assert producers[raw + "_div"].input[0] == raw
+        assert {raw, raw + "_div"} <= calibrated
+        for kind in ("qk", "av"):
+            op = producers[edit[kind]["output"]]
+            assert op.op_type == "MatMul"
+            assert all(types[t] == TensorProto.FLOAT16 for t in [*op.input, *op.output])
+
+
+@pytest.mark.parametrize("heads", [24, 32])
+def test_llama_replay_forwards_reference_with_correct_gqa(
+    heads: int, monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
+    """A two-token oracle distinguishes reversed GQA, missing Div and swapped grids."""
+    monkeypatch.syspath_prepend(
+        str(Path(__file__).resolve().parents[4] / "scripts/llm/turboquant")
+    )
+    llama = importlib.import_module("llama_kv_attention")
+    # Deliberately coarse/different grids expose double scaling and a skipped raw-QK grid.
+    grids = [
+        {"bw": 16, "dtype": "INT", "scale": [step], "offset": [offset]}
+        for step, offset in (
+            (0.25, -32768),
+            (0.0625, -32768),
+            (0.0625, -32768),
+            (1 / 65535, 0),
+        )
+    ]
+    macro = llama.LlamaAttention(
+        0,
+        [],
+        [str(i) for i in range(heads)],
+        [grids] * heads,
+        "cpu",
+        divisor=2.0,
+        mask_min=-50.0,
+        graph=tmp_path / "unused.onnx",
+    )
+    # Stub the four quantized candidates only; upstream replay must forward the FP16 control.
+    monkeypatch.setattr(
+        macro, "local_av", lambda *_: dict.fromkeys(llama.OPTIONS, torch.tensor(0.0))
+    )
+    q = torch.zeros((heads, 1, 1024, 128))
+    key = torch.zeros((8, 1, 128, 1024))
+    value = torch.zeros((8, 1, 1024, 128))
+    q[:, 0, 1, 0] = 1
+    key[:, 0, 0, 0] = (torch.arange(8) + 0.361).half().float()
+    value[:, 0, 0, 0] = torch.arange(8) + 1
+    got = torch.cat(macro([*q.split(1), key, value], set()), dim=0)
+    for head in range(heads):
+        kv = head // (heads // 8)
+        # QK at token 1 is [kv+0.361, 0], rounded on the raw grid to
+        # [kv+0.25, 0]. After division both scores lie on the second grid.
+        p = 1 / (1 + np.exp(-(kv + 0.25) / 2))
+        prob = np.float16(np.round(p * 65535) / 65535)
+        assert got[head, 0, 0, 0].item() == kv + 1
+        assert got[head, 0, 1, 0].item() == float(np.float16(float(prob) * (kv + 1)))
 
 
 @pytest.mark.parametrize("seq", [1, 3])

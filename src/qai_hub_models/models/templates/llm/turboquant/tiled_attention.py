@@ -102,6 +102,8 @@ def _heads(
     layer: int,
     count: int,
     cache_sources: dict[str, str] | None = None,
+    *,
+    allow_score_divisor: bool = False,
 ) -> list[_Head]:
     paths = {p.kind: p for p in result.paths if p.layer == layer}
     concats: dict[str, dict[int, onnx.NodeProto]] = {}
@@ -140,7 +142,30 @@ def _heads(
         for qk in consumers:
             if qk.op_type != "MatMul" or qk.input[1] != key_input:
                 raise ValueError(f"Unsupported QK consumer: {qk.name}.")
-            add = _only_consumer(index, qk.output[0], "Add")
+            score_name = qk.output[0]
+            score_users = index.consumers.get(score_name, [])
+            # Some Llama exports keep the calibrated division after the QK
+            # product. The FP16 control only replaces the two MatMuls and can
+            # preserve this original division and its independent output grid.
+            if (
+                allow_score_divisor
+                and len(score_users) == 1
+                and score_users[0].op_type == "Div"
+            ):
+                scale = score_users[0]
+                if (
+                    len(scale.input) != 2
+                    or scale.input[0] != score_name
+                    or key_scale is not None
+                ):
+                    raise ValueError(f"Unsupported score divisor at {score_name}")
+                divisor = _constant(result.model, index, scale.input[1])
+                if divisor.size != 1 or not np.all(
+                    np.isfinite(divisor) & (divisor > 0)
+                ):
+                    raise ValueError(f"Expected a positive scalar at {score_name}")
+                score_name = scale.output[0]
+            add = _only_consumer(index, score_name, "Add")
             softmax = _only_consumer(index, add.output[0], "Softmax")
             if _attribute(softmax, "axis") not in (-1, 3):
                 raise ValueError("Attention softmax must reduce the context axis.")

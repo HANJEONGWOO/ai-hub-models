@@ -1,0 +1,40 @@
+{
+  "identity": "419daceed56d0af696f3656340e67f5f4d5db8eafcc637945ca2ddd060e9c28e",
+  "layers": {
+    "0": {
+      "backend": "ONNX Runtime CPU, graph operators with AIMET activation grids",
+      "layer": 0,
+      "max_abs": 0.00048828125,
+      "max_abs_graph_reference": 0.56787109375,
+      "max_abs_limit": 0.0031357421875000003,
+      "observed_elements": 3145728,
+      "passed": true,
+      "relative_frobenius": 0.0004955173500253604,
+      "relative_frobenius_limit": 0.001
+    },
+    "14": {
+      "backend": "ONNX Runtime CPU, graph operators with AIMET activation grids",
+      "layer": 14,
+      "max_abs": 0.001953125,
+      "max_abs_graph_reference": 1.90234375,
+      "max_abs_limit": 0.0058046875,
+      "observed_elements": 3145728,
+      "passed": true,
+      "relative_frobenius": 0.0005927069728671234,
+      "relative_frobenius_limit": 0.001
+    },
+    "27": {
+      "backend": "ONNX Runtime CPU, graph operators with AIMET activation grids",
+      "layer": 27,
+      "max_abs": 0.00390625,
+      "max_abs_graph_reference": 5.54296875,
+      "max_abs_limit": 0.0130859375,
+      "observed_elements": 3145728,
+      "passed": true,
+      "relative_frobenius": 0.0005391472819056384,
+      "relative_frobenius_limit": 0.001
+    }
+  },
+  "model_id": "llama_v3_2_3b_instruct",
+  "tokens_sha256": "5bf050e2eb35863ee6658b49072126285cda5b8d4d4cca91885c8faba27d685f"
+}

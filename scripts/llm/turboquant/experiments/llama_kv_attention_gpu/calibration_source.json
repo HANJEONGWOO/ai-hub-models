@@ -1,0 +1,95 @@
+{
+  "dataset": "Salesforce/wikitext/wikitext-2-raw-v1",
+  "parquet_sha256": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+  "qwen_tokenizer_files_sha256": {
+    "tokenizer.json": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506",
+    "tokenizer_config.json": "722d97a50579316752da8bb9adcd2a041043553ce7537b1eadb413293e774c33"
+  },
+  "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "source_manifest_sha256": "db726e9ff1b32bc182e48dfc1e3c6cd6d92cb0f4edc833e768d794cff3b90810",
+  "source_study": "relative_kv_20261124",
+  "windows": {
+    "calibration": [
+      {
+        "document_sha256": "c71975ad41a7ef166d7da6e9b1c3cc77a63bf6091572f5ffac1b9ddabfe1971d",
+        "file": "calibration_00.bin",
+        "official_split": "train",
+        "qwen_token_offset": 256,
+        "qwen_tokens_sha256": "7c678f92116bd2f2c6438ae371a1b9a318f9dfc8fa2f017cc68ca38c15424fe9",
+        "source_char_start": 1105,
+        "source_utf8_byte_start": 1105,
+        "title": "= Rocky Mountain Horse ="
+      },
+      {
+        "document_sha256": "922ea9fbb607e5c5408b1898c589d9b868df0d68802cfe4bcc6c854cd7179291",
+        "file": "calibration_01.bin",
+        "official_split": "train",
+        "qwen_token_offset": 256,
+        "qwen_tokens_sha256": "d15a2428e78df63f16102e08c469851395eeb0ff011fb66cdb32a25159ed2e97",
+        "source_char_start": 1095,
+        "source_utf8_byte_start": 1096,
+        "title": "= U2 concert in Sarajevo ="
+      },
+      {
+        "document_sha256": "687f272d13f9eab33047460b7f6231d44e833995481e42ebd008ff12b664dcd3",
+        "file": "calibration_02.bin",
+        "official_split": "train",
+        "qwen_token_offset": 256,
+        "qwen_tokens_sha256": "3bf61d0b0a8309d886be0aabcdb599da872f0eb9e73fc3bde2a43e9869e39f84",
+        "source_char_start": 1057,
+        "source_utf8_byte_start": 1059,
+        "title": "= Art Ross ="
+      },
+      {
+        "document_sha256": "4d8f2be4d276ff70b88fd63bbb3c3ecef65b89388286669f4c7743978e8f090d",
+        "file": "calibration_03.bin",
+        "official_split": "train",
+        "qwen_token_offset": 256,
+        "qwen_tokens_sha256": "033d9eea1619bf4e35d3f1a8619b7ee75b72ac36ee8999f4182edc1d2b603b65",
+        "source_char_start": 1084,
+        "source_utf8_byte_start": 1086,
+        "title": "= Hoyt Wilhelm ="
+      },
+      {
+        "document_sha256": "b8b418aae2ff1b494379eada8b4a4f89ec638fd7b2aa8cdbbb1427684110fc27",
+        "file": "calibration_04.bin",
+        "official_split": "train",
+        "qwen_token_offset": 256,
+        "qwen_tokens_sha256": "b6f702855f52fb08e3eabba42efb806f1bb8ba035cfe8907bef783e96fc55171",
+        "source_char_start": 1143,
+        "source_utf8_byte_start": 1147,
+        "title": "= Edward Creutz ="
+      },
+      {
+        "document_sha256": "cceb3c1664dba99626d320f0c048ac94e70c69eab496d095482db954fccccda5",
+        "file": "calibration_05.bin",
+        "official_split": "train",
+        "qwen_token_offset": 256,
+        "qwen_tokens_sha256": "29f6ac18c3ee841242890a912d150a527d3cbd0ae00cfa7bfabcf9f7c389372a",
+        "source_char_start": 1169,
+        "source_utf8_byte_start": 1169,
+        "title": "= Brandon Minor ="
+      },
+      {
+        "document_sha256": "c5c913f6bfeece79c6b448311f9afbe023d498d75dcb09512ddb328fed39bb09",
+        "file": "calibration_06.bin",
+        "official_split": "train",
+        "qwen_token_offset": 256,
+        "qwen_tokens_sha256": "441d6fcc3c142490c2b0af87554c8f70648ab8047decff29c02baa54f76989d1",
+        "source_char_start": 1118,
+        "source_utf8_byte_start": 1118,
+        "title": "= Boy @-@ Scoutz ' n the Hood ="
+      },
+      {
+        "document_sha256": "e9f28d68ec65155080437d7f2c7b2de9204be9b2ff314407ef4b18b3f1e79172",
+        "file": "calibration_07.bin",
+        "official_split": "train",
+        "qwen_token_offset": 50,
+        "qwen_tokens_sha256": "bb70a2b4111defc1b6f38f602e52bbd114fcb25c08e3c98d53f9798f4ec6b974",
+        "source_char_start": 251,
+        "source_utf8_byte_start": 251,
+        "title": "= Residence of the United States Ambassador to the United Nations ="
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "architecture": {
+    "head_dim": 128,
+    "hidden_size": 3072,
+    "model_type": "llama",
+    "num_attention_heads": 24,
+    "num_hidden_layers": 28,
+    "num_key_value_heads": 8,
+    "vocab_size": 128256
+  },
+  "chunk": 128,
+  "context": 1024,
+  "cuda": "12.8",
+  "data_manifest_sha256": "646cfe97bdd35fff31d629d3bc58524015b661690a4ee29df5a914afc1126de7",
+  "device": "NVIDIA GeForce RTX 3090",
+  "epsilon": 1e-12,
+  "fp16_codec_constants_sha256": {
+    "lm2_boundaries": "4d230c408206568b47cfecadfd38b0af6dd107a4b5a2c991b21b251d8ac70593",
+    "lm2_centroids": "752db8646e0507628bcf24c65fae11d4c8a72d3b53a26d110d27b09996a99fbc",
+    "lm2_norm_centroids": "afd2bed0a97bfc6ec013c21e2080bc48037056ee0468ca2f72a60c6dfbdfa810",
+    "lm4_boundaries": "015c8edfcaa61e6c570f2366fd9f66753d398924c064805b22deefa69c7c32e5",
+    "lm4_centroids": "e487a4405f34e130ac5c4b0d7a896d641f678e5bfab166ba197de0cd8f792abf",
+    "lm4_norm_centroids": "523dd2ed00aa642eb458efea75206be681f979fe31669fe6d2f0971aae26db06",
+    "rotation_42": "608615edec00fe70b67723893ba672bc11cf722f650a3f5c10df84656f81c0b3",
+    "rotation_542": "380a8c4462697a0d96a272f05ffd7a83f4306b7127ed7df1afe8a7238fda1fc7"
+  },
+  "k_seed": 42,
+  "model_id": "llama_v3_2_3b_instruct",
+  "rope_sha256": "e85083069e5306d84da3ec8add0ec05483041153e05deeb76c04caa821ef693b",
+  "scripts_sha256": {
+    "allocation_offline_model.py": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+    "fp16_attention.py": "87514a1d5a7ca8a094e657b612f82697ea8793e62ed9aff29fe7e5a45fba9c21",
+    "graph_surgery.py": "d7f3d5e526884ef9c3ed18ee19693042d2e94252c53412456b73baf7f8740fb4",
+    "llama_kv_attention.py": "e4c425be259624ffd9bd6ec61ed5b39a0d98914fa2dc7e1c05305f5880692a06",
+    "llama_kv_parity.py": "9db8344ee53e8402303744443c948f5b75c217cc39939cc92684b037fe964d84",
+    "local_kv_attention_scores.py": "05a3408116cb7e338f0fab607b4161b36310ebea87950edbe5971bb84f597752",
+    "relative_kv_attention.py": "0e0dcc62b266c896da358adb1114f421177ea3f660c94bac564fe1dad9f9ceeb",
+    "structured_k8.py": "6e679696e64df6245e1ef0355e76f929c07611f87c9164064b92a41eda78a44f",
+    "tiled_attention.py": "c385bb9a748a31eba3728b6171b670472f8c9c790f66de4d46e86f1e6e636afc"
+  },
+  "split_manifest_sha256": "73a50841c9be11e575f329cb11285ca8ca9072d193af9cf14473984c1cb9cb69",
+  "states": [
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      8,
+      4
+    ]
+  ],
+  "structured_k8": {
+    "centroid": "FP16(FP16(local*step[r])+offset[r]); symmetric signed LUT",
+    "codebook_sha256": "c407f658ea5293ea6ba13c741534cf813d3f9ee363f8020479caa387fbcd4181",
+    "coefficient_hex": [
+      "0x1.d400000000000p-11",
+      "0x1.0080000000000p-9",
+      "0x1.03c0000000000p-3",
+      "0x1.ed00000000000p-9"
+    ],
+    "distribution": "N(0,1/128)",
+    "index": "j=64*r+clip(floor((abs(y)-offset[r])/step[r]+0.5),0,63); y>=0?128+j:127-j",
+    "negative_fields": "region/local complemented to retain ascending LUT ABI",
+    "optimizer": "nine fixed initializations; analytic Gaussian scalar MSE; no real-data tuning",
+    "quantizer": "structured_k8_two_region_v1",
+    "region_boundary": 0.125518798828125
+  },
+  "tile": 256,
+  "torch": "2.10.0+cu128",
+  "transformers": "4.45.0",
+  "v_seed": 542
+}

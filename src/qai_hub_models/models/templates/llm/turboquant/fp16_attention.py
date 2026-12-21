@@ -32,7 +32,10 @@ from qai_hub_models.models.templates.llm.turboquant.tiled_attention import (
 
 
 def use_fp16_kv_attention(
-    result: SurgeryResult, config: TurboQuantConfig
+    result: SurgeryResult,
+    config: TurboQuantConfig,
+    *,
+    allow_score_divisor: bool = False,
 ) -> SurgeryResult:
     """Apply once, after KV tap surgery; reject unsupported attention patterns."""
     if not config.fp16_attention or result.fp16_attention or result.codec_io:
@@ -49,7 +52,14 @@ def use_fp16_kv_attention(
     for layer in sorted({p.layer for p in result.paths}):
         sources = {kind: f"past_{kind}_{layer}_in" for kind in ("key", "value")}
         count = inputs[sources["key"]].type.tensor_type.shape.dim[0].dim_value
-        heads = _heads(result, index, layer, count, sources)
+        heads = _heads(
+            result,
+            index,
+            layer,
+            count,
+            sources,
+            allow_score_divisor=allow_score_divisor,
+        )
         for kind in ("key", "value"):
             source, present = sources[kind], f"past_{kind}_{layer}_out"
             inputs[source].type.tensor_type.elem_type = TensorProto.FLOAT16
