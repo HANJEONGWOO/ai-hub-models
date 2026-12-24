@@ -1,0 +1,22 @@
+{
+  "base_revision": "ff297b02eaf4a7ad6246d1c92fae2cdf93a57731",
+  "prior_report": "../gain_kv_gpu",
+  "model_order": ["qwen3_1_7b", "qwen3_4b", "qwen3_8b"],
+  "backend": "W4A16 CUDA offline graph replay",
+  "context_length": 1024,
+  "scored_tokens_per_document": 1023,
+  "documents_per_split": {"calibration": 8, "validation": 8, "test": 8},
+  "data_policy": "Reuse archived windows for within-model paired comparisons. Test was previously examined. No model or mask selection using validation or test losses.",
+  "precision_tiers": {"low": [4, 2], "medium": [4, 4], "high": [8, 4]},
+  "kv_head_fractions": {"low": 0.5, "medium": 0.25, "high": 0.25},
+  "codec": "PU-K8 and Lloyd-Max K4, V2 and V4. Dense QR seeds 42/542, norm correction, effective FP16 scales, compressed current KV, tile 256.",
+  "allocation": "One static precision per (layer, KV head), shared by its GQA queries. Pool FP16-KV output energy and squared error across the eight calibration documents before normalization. Solve a linear assignment over all heads and check its cost by dynamic programming.",
+  "primary": "head",
+  "control": "head_weighted",
+  "reference": "fixed",
+  "secondary_reference": "early",
+  "head": "Divide each head's SSE by that head's reference energy + 1e-12.",
+  "head_weighted": "Divide each head's SSE by its layer's reference energy + 1e-12, preserving the previous layer objective.",
+  "metric": "Token-pooled teacher-forced NLL in nats and exp(NLL). Negative differences favor the candidate. Paired document percentile bootstrap for delta NLL, 20000 resamples, NumPy default_rng seed 42.",
+  "memory": "CL1024 unpadded packed capacity and one FP16 scale per K or V vector. No device runtime, buffer, padding or allocator measurement."
+}

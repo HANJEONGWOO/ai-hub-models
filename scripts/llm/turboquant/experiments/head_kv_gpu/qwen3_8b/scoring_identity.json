@@ -1,0 +1,38 @@
+{
+  "calibration_sha256": "bba71c2baa92f657d1e2348fe1a4060350b06da37f376f8871f7a46033b9f7a5",
+  "data_manifest_sha256": "c732dd7587470de578056fd355f8dc169b552201315b3206c6e8972bccfa2553",
+  "head_scores_sha256": "eff60cc65c9912b27f1bc309dd6610b3e3be3462582a103fddd7264a27335f2b",
+  "model_id": "qwen3_8b",
+  "plans_sha256": "c9b1a678ee80046ccbffd25f100e0e20093bfe988f654a77c77b6ec2b9e2ee66",
+  "runtime": {
+    "codec_sha256": {
+      "qai_hub_models.models.templates.llm.turboquant.constants": "9df5ed87e38a8020b4d66a3e81128c01dd97b665fc5b4f96c342dfdbe4223460",
+      "qai_hub_models.models.templates.llm.turboquant.reference": "d25d667b64e04ec4ba87adb7438122a3c1385a4ab543699b6aaf825fbb41fb87",
+      "qai_hub_models.models.templates.llm.turboquant.structured_k8": "6e679696e64df6245e1ef0355e76f929c07611f87c9164064b92a41eda78a44f"
+    },
+    "cuda": "12.8",
+    "data_identity_sha256": "d840031bf113e15364130518c5adbfb8a4555a62f01b5cf4123c7a5c17fb6a69",
+    "data_manifest_sha256": "db726e9ff1b32bc182e48dfc1e3c6cd6d92cb0f4edc833e768d794cff3b90810",
+    "device": "NVIDIA GeForce RTX 3090",
+    "evaluation_code_sha256": "59d3024a028b25152aae71d62a4a4df48866e841f39363ccbfae9162f995cd31",
+    "historical_scorer_sha256": "8fc490bd7aac65d36de513b9b0b2a39621fb905f56f0fc4913edd9a8557a7913",
+    "historical_weights_inventory_sha256": "593436e0125a0eabe12fb8efb34e0a189efa4d7ea802ad7cfe573ab9cda70fc4",
+    "model_id": "qwen3_8b",
+    "plans_sha256": "18d6aa6c757973c3a600de6faec03e9b946622973287c092beed1b0f733730d3",
+    "protocol_sha256": "a59a910679a739e7efadab7e364f5f54a49f015afad862b4213d86475a001088",
+    "relative_scores_sha256": "862a6861b2667a76edd02c8af468c965e12ff2270fa722d582cc8bd0b6448cc6",
+    "rope_sha256": "c327377167590ee8f937914b75d77d462bca7ec4d7a52654b0132c5c5d72fa84",
+    "torch": "2.10.0+cu128",
+    "w4a16_scorer_sha256": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+    "weights_manifest_sha256": "e92dca25135008f26060f439584712206820b7d109a3c06c6c0154da0822ba15"
+  },
+  "scorer_sha256": {
+    "allocation_offline_model.py": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+    "head_kv_compare.py": "bdcad7e32b4b0a6ee09d86c3b017bc3c05953ba9976ecf59ad6670ae5a8eea29",
+    "head_kv_evaluate.py": "4f789dfa4f3bd090ebb3d5185f4a9c2291de1e8c1638655d0883f0f3ed770a3e",
+    "head_kv_replay.py": "93f8c333ba5fa953d21d98cae1e6a5d928b41112a5d6ff9f163b784149b3ccb3",
+    "local_kv_attention_scores.py": "05a3408116cb7e338f0fab607b4161b36310ebea87950edbe5971bb84f597752"
+  },
+  "source_document_nll_sha256": "9975f89bde5f662462904f8a3a2684bee5c362fe6239b2ed98fe13e85b9f4632",
+  "source_evaluation_sha256": "b77ed520ceebc0a6e531ee5ea44d63d72590876a5397e8100b2d33c4bd214f7b"
+}

@@ -1,0 +1,17 @@
+{
+  "baseline_sha256": "7bd58bf51d8cffcc1181d4a681e9ce250e448fccaca1ad2a1348231d282874a5",
+  "canonical_max_abs": {
+    "0": 0.0,
+    "18": 0.0,
+    "35": 0.0
+  },
+  "elapsed_s": 8.53984501794912,
+  "evaluation": "5797907516567a4cc18cf39a5b58ff558ff26529c664f4da38f3c2cbc8557cbb",
+  "file": "validation_00.bin",
+  "mean_nll": 2.6751529253049355,
+  "nll_sum": 2736.681442586949,
+  "plan": "bb2b31671db2845ebdfbc26dddd6bfec630c5d83959ef79f87f854088c4bd25e",
+  "scored_tokens": 1023,
+  "stage": "validation",
+  "tokens_sha256": "79a1eee137867a3edb2ab40190417ef24e9451337a1baa73935189d5ea1f05e4"
+}

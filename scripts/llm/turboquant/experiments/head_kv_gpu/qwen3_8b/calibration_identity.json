@@ -1,0 +1,33 @@
+{
+  "calibration_manifest_sha256": "db726e9ff1b32bc182e48dfc1e3c6cd6d92cb0f4edc833e768d794cff3b90810",
+  "cl": 1024,
+  "cuda": "12.8",
+  "device": "NVIDIA GeForce RTX 3090",
+  "gqa_group_size": 4,
+  "model_id": "qwen3_8b",
+  "scripts": {
+    "allocation_offline_model.py": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+    "head_kv_calibrate.py": "4554fcc0a6e858b8e77621ca84393badb65fdf4484a38d9ffabb5944fed7c06d",
+    "head_kv_plans.py": "b629a1363348952bf83d92102b42b9e3f7eddd430feb442a50065fa3a81095f0",
+    "local_kv_attention_scores.py": "05a3408116cb7e338f0fab607b4161b36310ebea87950edbe5971bb84f597752",
+    "relative_kv_attention.py": "0e0dcc62b266c896da358adb1114f421177ea3f660c94bac564fe1dad9f9ceeb",
+    "scaling_kv_attention.py": "e95968374648b579edbad921656f6f3929f565e812f552859f0f53031ea31c40"
+  },
+  "source_plans_sha256": "7762cd0c4c58d7d6eeba490c0a6212640e63e4f76b1b187b2b04ced73cbed135",
+  "source_scores_sha256": "862a6861b2667a76edd02c8af468c965e12ff2270fa722d582cc8bd0b6448cc6",
+  "states": [
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      8,
+      4
+    ]
+  ],
+  "torch": "2.10.0+cu128"
+}
