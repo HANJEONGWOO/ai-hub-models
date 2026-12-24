@@ -65,7 +65,7 @@ def test_invalid_allocations(layers: object) -> None:
         structured_allocation_plan(layers)
 
 
-@pytest.mark.parametrize("layers", [28, 36])
+@pytest.mark.parametrize("layers", [28, 32, 36])
 def test_joint_allocation_resolves_pu_keys_and_lm_values(layers: int) -> None:
     bits = [[8, 4], [4, 2], [4, 4], [4, 2]] * (layers // 4)
     plan = mixed_kv_allocation_plan(bits)
@@ -83,13 +83,17 @@ def test_joint_allocation_resolves_pu_keys_and_lm_values(layers: int) -> None:
     with pytest.raises(ValueError, match="layer count"):
         config.validate_for_model(layers + 1, 1, 128)
     with pytest.raises(ValueError, match="mismatch"):
-        get_profile(MIXED_KV_ALLOCATION_PROFILE, layer_plan={**plan, "bits": bits[::-1]})
+        get_profile(
+            MIXED_KV_ALLOCATION_PROFILE, layer_plan={**plan, "bits": bits[::-1]}
+        )
 
 
 @pytest.mark.parametrize(
     "bits",
     [
         [[4, 4]] * 27,
+        [[4, 4]] * 31,
+        [[4, 4]] * 33,
         [[8, 2]] * 36,
         [[6, 2]] * 28,
         [[4, 4.0]] * 28,
@@ -98,7 +102,7 @@ def test_joint_allocation_resolves_pu_keys_and_lm_values(layers: int) -> None:
     ],
 )
 def test_joint_allocation_rejects_invalid_widths_and_budgets(bits: object) -> None:
-    with pytest.raises(ValueError):
+    with pytest.raises(ValueError, match="allocation"):
         mixed_kv_allocation_plan(bits)
 
 

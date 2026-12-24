@@ -638,8 +638,10 @@ _MIXED_KV_ALLOCATION_BASE = replace(
 
 def mixed_kv_allocation_plan(bits: object) -> dict[str, Any]:
     """Freeze absolute-layer PU-K8/LM-K4 and LM-V2/V4 widths."""
-    if not isinstance(bits, (list, tuple)) or len(bits) not in (28, 36):
-        raise ValueError("Joint K/V allocation requires 28 or 36 ordered layer pairs.")
+    if not isinstance(bits, (list, tuple)) or len(bits) not in (28, 32, 36):
+        raise ValueError(
+            "Joint K/V allocation requires 28, 32 or 36 ordered layer pairs."
+        )
     for pair in bits:
         if (
             not isinstance(pair, (list, tuple))

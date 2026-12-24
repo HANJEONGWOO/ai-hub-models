@@ -34,8 +34,18 @@ DELTAS = {"m2": -2, "m1": -1, "fixed": 0, "p1": 1, "p2": 2}
 LOW, MEDIUM, HIGH = (4, 2), (4, 4), (8, 4)
 
 
-def make_plans(model: str, fixed: dict, costs: list[list[float]], length: int) -> dict:
-    n, _, _, heads, dim = QWEN_SHAPES[model]
+def make_plans(
+    model: str,
+    fixed: dict,
+    costs: list[list[float]],
+    length: int,
+    *,
+    kv_shape: tuple[int, int, int] | None = None,
+) -> dict:
+    if kv_shape is None:
+        n, _, _, heads, dim = QWEN_SHAPES[model]
+    else:
+        n, heads, dim = kv_shape
     start = [tuple(pair) for pair in fixed["bits"]]
     q = n // 4
     if Counter(start) != {HIGH: q, MEDIUM: q, LOW: 2 * q}:

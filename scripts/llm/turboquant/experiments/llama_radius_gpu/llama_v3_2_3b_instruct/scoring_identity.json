@@ -1,0 +1,37 @@
+{
+  "calibration_identity_sha256": "419daceed56d0af696f3656340e67f5f4d5db8eafcc637945ca2ddd060e9c28e",
+  "code_sha256": {
+    "llama_radius_evaluate.py": "9ff67fbaa2423be046fdc29fbd5e4bd597ff33782a6995e5b06eb19533a4b756",
+    "llama_radius_model.py": "9b8f3dac369140a2145f11fdb03f768d610bb6c70e52818501f899e9465b0077"
+  },
+  "data_manifest_sha256": "3a0746876c59f5c0d412ae5fd19b11de12864165d0de2aff9ef778c35573d06f",
+  "model_id": "llama_v3_2_3b_instruct",
+  "plans_sha256": "26b1512593b2c22c8b6874b4f75a9053a0a14fbce470e811421d2fcd1a2d21f7",
+  "protocol": {
+    "candidates": {
+      "fixed": 0,
+      "minus1": -1,
+      "minus2": -2,
+      "plus1": 1,
+      "plus2": 2
+    },
+    "context": 1024,
+    "controls": [
+      "early",
+      "k4v4"
+    ],
+    "loss": "mean next-token NLL over 8 x 1023 targets per mask and split",
+    "selection": "minimum validation NLL among five, ties by |delta| then delta. Controls excluded.",
+    "splits": [
+      "validation",
+      "test"
+    ],
+    "test": "All masks once. The validation choice is frozen before any test inference."
+  },
+  "runtime": {
+    "cuda": "12.8",
+    "device": "NVIDIA GeForce RTX 3090",
+    "torch": "2.10.0+cu128",
+    "transformers": "4.45.0"
+  }
+}
