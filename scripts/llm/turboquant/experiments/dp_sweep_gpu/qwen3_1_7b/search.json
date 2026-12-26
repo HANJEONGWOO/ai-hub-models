@@ -1,0 +1,149 @@
+{
+  "binary": {
+    "count": 5,
+    "delta_ppl_pct": 0.2081178965769677,
+    "exhaustive_winner": "h09",
+    "hit": false,
+    "mean_nll": 2.807908987918367,
+    "regret_nll": 0.0020790163128845407,
+    "rounds": [
+      [
+        "h04",
+        "h05"
+      ],
+      [
+        "h07",
+        "h08"
+      ],
+      [
+        "h06"
+      ]
+    ],
+    "visited": [
+      "h04",
+      "h05",
+      "h07",
+      "h08",
+      "h06"
+    ],
+    "winner": "h06"
+  },
+  "coarse_to_fine": {
+    "count": 5,
+    "delta_ppl_pct": 0.0,
+    "exhaustive_winner": "h09",
+    "hit": true,
+    "mean_nll": 2.8058299716054824,
+    "regret_nll": 0.0,
+    "rounds": [
+      [
+        "h00",
+        "h05",
+        "h09"
+      ],
+      [
+        "h07"
+      ],
+      [
+        "h08"
+      ]
+    ],
+    "visited": [
+      "h00",
+      "h05",
+      "h09",
+      "h07",
+      "h08"
+    ],
+    "winner": "h09"
+  },
+  "exhaustive": {
+    "count": 10,
+    "delta_ppl_pct": 0.0,
+    "exhaustive_winner": "h09",
+    "hit": true,
+    "mean_nll": 2.8058299716054824,
+    "regret_nll": 0.0,
+    "rounds": [
+      [
+        "h00",
+        "h01",
+        "h02",
+        "h03",
+        "h04",
+        "h05",
+        "h06",
+        "h07",
+        "h08",
+        "h09"
+      ]
+    ],
+    "visited": [
+      "h00",
+      "h01",
+      "h02",
+      "h03",
+      "h04",
+      "h05",
+      "h06",
+      "h07",
+      "h08",
+      "h09"
+    ],
+    "winner": "h09"
+  },
+  "local": {
+    "count": 4,
+    "delta_ppl_pct": 0.0,
+    "exhaustive_winner": "h09",
+    "hit": true,
+    "mean_nll": 2.8058299716054824,
+    "regret_nll": 0.0,
+    "rounds": [
+      [
+        "h00",
+        "h05",
+        "h09"
+      ],
+      [
+        "h08"
+      ]
+    ],
+    "visited": [
+      "h00",
+      "h05",
+      "h09",
+      "h08"
+    ],
+    "winner": "h09"
+  },
+  "two_best": {
+    "count": 6,
+    "delta_ppl_pct": 0.0,
+    "exhaustive_winner": "h09",
+    "hit": true,
+    "mean_nll": 2.8058299716054824,
+    "regret_nll": 0.0,
+    "rounds": [
+      [
+        "h00",
+        "h05",
+        "h09"
+      ],
+      [
+        "h08",
+        "h04",
+        "h06"
+      ]
+    ],
+    "visited": [
+      "h00",
+      "h05",
+      "h09",
+      "h08",
+      "h04",
+      "h06"
+    ],
+    "winner": "h09"
+  }
+}

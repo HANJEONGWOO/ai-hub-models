@@ -1,7 +1,7 @@
 {
   "data_manifest_sha256": "dd602a2599eb29f8b4970deef6f56b8087dcd40aaec9a686ba1bb304a71f10a9",
   "evaluation_script_sha256": "bcc84509ea699de89e92e4a7b2d488a5df70a3d92067c3be13e3b94534b9f1c3",
-  "identity_sha256": "e244b2c9fad1054a8601ef807f3398abf072e29248aae8e132cd1a01378c2bb0",
+  "identity_sha256": "1a905f79d2b79a4c2e8b7325caf0358da0af03feb2a00f23eb14a362af413654",
   "model_id": "qwen3_4b",
   "model_scorer_sha256": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
   "plans_sha256": "14d17213825e2771735c476b57185b6434bac39b6554d88d21c9433b9fa5a8e9",
@@ -27,6 +27,6 @@
     "w4a16_scorer_sha256": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
     "weights_manifest_sha256": "b50b8b5e9a0d68db3ee67de7b5f1b90a94b774d0f6a4c99cc7e984b5a9f357e6"
   },
-  "source_document_scores_sha256": "b641ca286176b49a8d604fda4a922b55d99b8e25d2877e9572d0c0f01e45d947",
-  "source_evaluation_sha256": "5b4a8335a17a3d28d2fde73528f33837654af88fc3866e274378b0d21036355b"
+  "source_document_scores_sha256": "c08cbf6a9901069043dafadab6e0da14c36fb614d1bbb502e57a16188d108274",
+  "source_evaluation_sha256": "6bbc49d55c414c8723174feb7d0028294083bf53386f5c483a891fade7a856e7"
 }

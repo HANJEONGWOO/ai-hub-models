@@ -24,11 +24,11 @@ from qai_hub_models.models.templates.llm.turboquant.config import (
 
 REPORT = PRIOR_REPORT.parent / "flexible_gain_kv_gpu"
 SOURCE = "gain_kv_20261206"
-PRIOR_PROTOCOL_HASH = "aeb1ec0ab983c4ffd8359d7756380fbfc1a8cdb367eae31b5806470fc735319a"
+PRIOR_PROTOCOL_HASH = "bb7e298c6447f922b29f7f1b94c4349a461154911faa6e3f6fb18cd82e95d1ec"
 PRIOR_PLAN_HASHES = {
-    "qwen3_1_7b": "b651febf952f9897b97f8d4798993e0fea03e4c6de4fb20dfc7cb2f7394c65ed",
-    "qwen3_4b": "f41956bd11c4fcb0dd8a426aa38715c138fb474c744f4d8f4cd8419fe4554d97",
-    "qwen3_8b": "7762cd0c4c58d7d6eeba490c0a6212640e63e4f76b1b187b2b04ced73cbed135",
+    "qwen3_1_7b": "de2608f6315dff1aba7a6c60fe959c3140cb6600a048df140b2a8a70cbd475cf",
+    "qwen3_4b": "af1c4ac1bc06c8e29b32551177cdb0d54ffb466bd6730a637ba49e6fd7f81f44",
+    "qwen3_8b": "addc99ea21f68e67538b3a5b7518dc2b8ed62d29073e2c56f08f75d2ebcfaa90",
 }
 NAMES = {(4, 2): "low", (4, 4): "medium", (8, 4): "high"}
 

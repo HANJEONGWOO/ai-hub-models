@@ -1,0 +1,159 @@
+{
+  "binary": {
+    "count": 5,
+    "delta_ppl_pct": 1.7322033126873797,
+    "exhaustive_winner": "h11",
+    "hit": false,
+    "mean_nll": 2.2757015460196484,
+    "regret_nll": 0.017173717018957202,
+    "rounds": [
+      [
+        "h06",
+        "h07"
+      ],
+      [
+        "h03",
+        "h04"
+      ],
+      [
+        "h05"
+      ]
+    ],
+    "visited": [
+      "h06",
+      "h07",
+      "h03",
+      "h04",
+      "h05"
+    ],
+    "winner": "h06"
+  },
+  "coarse_to_fine": {
+    "count": 6,
+    "delta_ppl_pct": 0.0,
+    "exhaustive_winner": "h11",
+    "hit": true,
+    "mean_nll": 2.258527829000691,
+    "regret_nll": 0.0,
+    "rounds": [
+      [
+        "h00",
+        "h06",
+        "h12"
+      ],
+      [
+        "h09"
+      ],
+      [
+        "h10"
+      ],
+      [
+        "h11"
+      ]
+    ],
+    "visited": [
+      "h00",
+      "h06",
+      "h12",
+      "h09",
+      "h10",
+      "h11"
+    ],
+    "winner": "h11"
+  },
+  "exhaustive": {
+    "count": 13,
+    "delta_ppl_pct": 0.0,
+    "exhaustive_winner": "h11",
+    "hit": true,
+    "mean_nll": 2.258527829000691,
+    "regret_nll": 0.0,
+    "rounds": [
+      [
+        "h00",
+        "h01",
+        "h02",
+        "h03",
+        "h04",
+        "h05",
+        "h06",
+        "h07",
+        "h08",
+        "h09",
+        "h10",
+        "h11",
+        "h12"
+      ]
+    ],
+    "visited": [
+      "h00",
+      "h01",
+      "h02",
+      "h03",
+      "h04",
+      "h05",
+      "h06",
+      "h07",
+      "h08",
+      "h09",
+      "h10",
+      "h11",
+      "h12"
+    ],
+    "winner": "h11"
+  },
+  "local": {
+    "count": 4,
+    "delta_ppl_pct": 0.0,
+    "exhaustive_winner": "h11",
+    "hit": true,
+    "mean_nll": 2.258527829000691,
+    "regret_nll": 0.0,
+    "rounds": [
+      [
+        "h00",
+        "h06",
+        "h12"
+      ],
+      [
+        "h11"
+      ]
+    ],
+    "visited": [
+      "h00",
+      "h06",
+      "h12",
+      "h11"
+    ],
+    "winner": "h11"
+  },
+  "two_best": {
+    "count": 6,
+    "delta_ppl_pct": 0.0,
+    "exhaustive_winner": "h11",
+    "hit": true,
+    "mean_nll": 2.258527829000691,
+    "regret_nll": 0.0,
+    "rounds": [
+      [
+        "h00",
+        "h06",
+        "h12"
+      ],
+      [
+        "h11",
+        "h05",
+        "h07"
+      ]
+    ],
+    "visited": [
+      "h00",
+      "h06",
+      "h12",
+      "h11",
+      "h05",
+      "h07"
+    ],
+    "winner": "h11"
+  }
+}

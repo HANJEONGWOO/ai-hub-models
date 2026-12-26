@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: BSD-3-Clause
-"""Evaluate frozen Early, low-error-ranked and promotion-gain masks on CUDA."""
+"""Evaluate frozen Early and DP masks on CUDA."""
 
 from __future__ import annotations
 
@@ -27,7 +27,7 @@ from qai_hub_models.models.templates.llm.turboquant.config import (
 TOOLS = Path(__file__).resolve().parent
 REPORTS = TOOLS / "experiments"
 SMALL = "qwen3_1_7b"
-STRATEGIES = ("early", "ranked", "dp")
+STRATEGIES = ("early", "dp")
 
 
 def archived_rows(source: Path, report: Path, identity: str) -> dict:
@@ -49,16 +49,24 @@ def archived_rows(source: Path, report: Path, identity: str) -> dict:
 
 def history(archive: Path, model_id: str) -> tuple[Path, list, dict, dict]:
     if model_id == SMALL:
-        source = archive / "ranked_kv_20261206"
-        report = REPORTS / "ranked_kv_gpu"
-        identity = read(report / "scoring_identity.json")
         original, runtime = verify_inputs(archive / "relative_kv_20261124")
-        checked(TOOLS / "evaluate_adjacent_kv.py", identity["load_model_sha256"])
-        checked(source / "plans.json", identity["plans_sha256"])
-        if runtime != identity["runtime"]:
-            raise ValueError("CUDA replay differs from the ranked K5/V3 reference")
         baseline = archive / "group_kv_budget_20261202"
-        checked(baseline / "data_manifest.json", identity["data_manifest_sha256"])
+        report = REPORTS / "group_kv_budget"
+        identity = "63b9d908e6e35f19f6f1248083f1427ce0912c1929ecb6836384e9f8980a67d8"
+        checked(baseline / "evaluation_identity.json", identity)
+        meta = read(baseline / "evaluation_identity.json")
+        if any(meta.get(k) != v for k, v in runtime.items()):
+            raise ValueError("CUDA replay differs from the original Early run")
+        checked(
+            TOOLS / "evaluate_adjacent_kv.py",
+            "49c4be102d511c6e9c7b67b733a6d19840153a15834ba5db4bcf876b88e2ee2a",
+        )
+        checked(
+            report / "document_nll.csv",
+            "a75c6fd56aedfe662ab1d457ff4d801a4d641a02728ff7cddb355eb6ce72aecf",
+        )
+        for name, sha in meta["input_hashes"].items():
+            checked(baseline / name, sha)
         adjacent = archive / "adjacent_kv_20261124"
         adjacent_id = read(adjacent / "evaluation_identity.json")
         if any(adjacent_id[k] != v for k, v in runtime.items()):
@@ -69,7 +77,7 @@ def history(archive: Path, model_id: str) -> tuple[Path, list, dict, dict]:
             REPORTS / "adjacent_kv",
             "3eff8d17d24897d17fb2ba832f2b0d7987353a3fadc347f828d029ec948556ca",
         )
-        rows.update(archived_rows(source, report, identity["identity_sha256"]))
+        rows.update(archived_rows(baseline, report, identity))
         return baseline, original, runtime, rows
 
     adjacent = archive / "adjacent_kv_scaling_20261124" / model_id
@@ -96,7 +104,7 @@ def history(archive: Path, model_id: str) -> tuple[Path, list, dict, dict]:
 def verify_plans(plans: dict, model_id: str) -> None:
     size = 28 if model_id == SMALL else 36
     if set(plans) != set(STRATEGIES):
-        raise ValueError("Expected Early, ranked and DP masks")
+        raise ValueError("Expected Early and DP masks")
     for name in STRATEGIES:
         plan = plans[name]
         bits = plan["bits"]

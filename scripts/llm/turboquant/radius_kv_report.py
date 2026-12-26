@@ -15,7 +15,7 @@ import numpy as np
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from gain_kv_figures import MODELS
-from ranked_kv_figures import rows
+from kv_plot_utils import rows
 
 REPORT = Path(__file__).parent / "experiments/radius_kv_gpu"
 DELTA = {"m2": -2, "m1": -1, "fixed": 0, "p1": 1, "p2": 2}

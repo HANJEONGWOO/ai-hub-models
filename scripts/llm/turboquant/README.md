@@ -10,6 +10,24 @@ Developer tools for the opt-in TurboQuant KV-cache codec in
 and current results are in
 [`tutorials/llm/turboquant_design.md`](../../../tutorials/llm/turboquant_design.md).
 
+## Qwen3 layer budget selection with dynamic programming (2026-12-26)
+
+The [current experiment](experiments/dp_sweep_gpu/README.md) uses dynamic
+programming to assign K8/V4, K4/V4 and K4/V2 jointly. At each feasible
+budget it minimizes the sum of per-layer relative squared attention output
+errors. Coarse-to-fine search selects a budget by full-model validation NLL.
+The study also checks that choice against every feasible High count.
+
+On Qwen3-1.7B, 4B and 8B, the search matched the lowest validation NLL
+among the DP candidates after querying 19 of 36 budgets. The selected
+High counts were 9, 10 and 11, with test PPL of 19.3136, 16.8220 and
+12.3252. The PPL differences against a fixed K5/V3 budget were small.
+All three 95% paired intervals for the test NLL difference include zero.
+
+[Validation and test curves](experiments/dp_sweep_gpu/budget_sweep.png) ·
+[Budget results and layer assignments](experiments/dp_sweep_gpu/dp_sweep.xlsx) ·
+[All 36 budgets](experiments/dp_sweep_gpu/summary.csv)
+
 ## Qwen3-4B and 8B adjacent K/V budgets (2026-11-24)
 
 The [model-scaling study](experiments/adjacent_kv_scaling/README.md) compares

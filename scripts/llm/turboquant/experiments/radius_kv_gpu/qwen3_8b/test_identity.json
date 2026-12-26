@@ -1,7 +1,7 @@
 {
   "data_manifest_sha256": "a02905ea2354f7c27b5c23ac1e2c4cb68bad408d788154ce24f27e29d540567f",
-  "evaluation": "8f9bc6c56318c741c33b5cc825e0deb3ea8d33d69bcaec4ebcccbdbf19197b99",
-  "selection_sha256": "d8934f2c0959cd6a9e7283c4032e0ecce2f375d76f04d4d010dec2368c926746",
+  "evaluation": "2444e15ac33161ef57068a8ac2a1badb0076d982d05d3cfef7fe641312d27a9f",
+  "selection_sha256": "bf920511fe96f4de8335ad585d5f2d67161b65ee0932f4644ef20656ba45026a",
   "test_token_hashes": [
     "ba3be543eb6525f764fa9a9bd8f417593a10c8abd40bbb5547a2a9ff3dd2ab30",
     "405e65b3bb928e530035d82a50f6ee3552ffa773c0be7bfc3ad5d6a1b1060b06",

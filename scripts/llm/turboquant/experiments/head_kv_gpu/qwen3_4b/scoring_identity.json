@@ -1,7 +1,7 @@
 {
-  "calibration_sha256": "0d0a975d5c5b212c24505daa0d757803d4537998066890a2c805b43b3b50633b",
+  "calibration_sha256": "9a728039d3f28902e4e1b8d716db69eb3d187bbb1a13f93a86a66221461d4699",
   "data_manifest_sha256": "dd602a2599eb29f8b4970deef6f56b8087dcd40aaec9a686ba1bb304a71f10a9",
-  "head_scores_sha256": "5d45fbf03e1d812954db63c8e795b973bc38d0b74f9d48d5eaf2afd8a2360ab7",
+  "head_scores_sha256": "ee2ae34333ab1223a7a1764b2720a4fb3f1e81e7fa1d1496a7fe66592af9c886",
   "model_id": "qwen3_4b",
   "plans_sha256": "740a38a27b10753bf34a51e2a4e85c36c3e8b5a86e80eb949ad7e0a71c3f7db5",
   "runtime": {
@@ -33,6 +33,6 @@
     "head_kv_replay.py": "93f8c333ba5fa953d21d98cae1e6a5d928b41112a5d6ff9f163b784149b3ccb3",
     "local_kv_attention_scores.py": "05a3408116cb7e338f0fab607b4161b36310ebea87950edbe5971bb84f597752"
   },
-  "source_document_nll_sha256": "b641ca286176b49a8d604fda4a922b55d99b8e25d2877e9572d0c0f01e45d947",
-  "source_evaluation_sha256": "5b4a8335a17a3d28d2fde73528f33837654af88fc3866e274378b0d21036355b"
+  "source_document_nll_sha256": "c08cbf6a9901069043dafadab6e0da14c36fb614d1bbb502e57a16188d108274",
+  "source_evaluation_sha256": "6bbc49d55c414c8723174feb7d0028294083bf53386f5c483a891fade7a856e7"
 }

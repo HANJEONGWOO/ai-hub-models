@@ -12,11 +12,11 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
+from kv_plot_utils import COLORS, LABELS, rows
 from matplotlib.axes import Axes
 from matplotlib.colors import ListedColormap
 from matplotlib.patches import Patch
 from matplotlib.ticker import MaxNLocator
-from ranked_kv_figures import COLORS, LABELS, rows
 
 REPORT = Path(__file__).parent / "experiments/head_kv_gpu"
 MODELS = {

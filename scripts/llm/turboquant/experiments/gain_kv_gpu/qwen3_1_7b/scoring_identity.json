@@ -1,11 +1,11 @@
 {
   "cohort_source": "/mnt/d/ai-hub-models/binaries/turboquant/group_kv_budget_20261202",
   "data_manifest_sha256": "71525891042a8d2e34c512cb6d12ea90715b0c1ef0c241447e36a64fa6534921",
-  "evaluation_script_sha256": "6347ea6369ef5f41757fd16e54a75168920f09228cd4330c3f48822fd33cf3c9",
-  "identity_sha256": "ed9afdbc5f146972e5fc286404133b1185c910f836574077ce7c39ad6bf5b266",
+  "evaluation_script_sha256": "be25f6de2403f6bb6fb5f159023b9ed4b77a9be67816d6c21809e854e7cd8b2c",
+  "identity_sha256": "575b96afb4f35b6a22ae89762496aadef550f78f5192e336250b77b5460dba5e",
   "model_id": "qwen3_1_7b",
   "model_scorer_sha256": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
-  "plans_sha256": "b651febf952f9897b97f8d4798993e0fea03e4c6de4fb20dfc7cb2f7394c65ed",
+  "plans_sha256": "de2608f6315dff1aba7a6c60fe959c3140cb6600a048df140b2a8a70cbd475cf",
   "runtime": {
     "codec_sources_sha256": {
       "qai_hub_models.models.templates.llm.turboquant.constants": "9df5ed87e38a8020b4d66a3e81128c01dd97b665fc5b4f96c342dfdbe4223460",

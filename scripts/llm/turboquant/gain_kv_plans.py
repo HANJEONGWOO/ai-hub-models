@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: BSD-3-Clause
-"""Fix three K5/V3 precision-tier assignments using archived CUDA calibration scores."""
+"""Fix Early and DP K5/V3 assignments using archived CUDA calibration scores."""
 
 from __future__ import annotations
 
@@ -116,9 +116,7 @@ def prepare(root: Path, archive: Path, output: Path) -> None:
             {name: row[OPTIONS.index(pair)] for name, pair in tiers.items()}
             for row in costs
         ]
-        order = sorted(range(n), key=lambda i: (-error[i]["low"], i))
-        by_rank = ["high"] * q + ["medium"] * q + ["low"] * (2 * q)
-        rank = {layer: i for i, layer in enumerate(order)}
+        early = ["high"] * q + ["medium"] * q + ["low"] * (2 * q)
         # Forbid K8/V2 in the existing quota DP. With K8 contained in V4,
         # q K8 and 2q V4 enforce exactly q high, q medium and 2q low.
         restricted = [
@@ -130,8 +128,7 @@ def prepare(root: Path, archive: Path, output: Path) -> None:
         ]
         dp = choose(restricted, q, 2 * q)
         policies = {
-            "early": by_rank,
-            "ranked": [by_rank[rank[i]] for i in range(n)],
+            "early": early,
             "dp": [tier_names[pair] for pair in dp],
         }
         plans = {}
@@ -180,7 +177,6 @@ def prepare(root: Path, archive: Path, output: Path) -> None:
         for i, e in enumerate(error):
             row = {
                 "layer": i,
-                "rank": rank[i] + 1,
                 **{f"{name}_error_pct": 100 * value for name, value in e.items()},
                 "gain_low_to_medium_pp": 100 * (e["low"] - e["medium"]),
                 "gain_medium_to_high_pp": 100 * (e["medium"] - e["high"]),

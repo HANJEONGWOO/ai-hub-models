@@ -1,0 +1,43 @@
+{
+  "source_revision": "ce53639dd6b24ce39db5d4605abd41f8605ce898",
+  "models": [
+    "qwen3_1_7b",
+    "qwen3_4b",
+    "qwen3_8b"
+  ],
+  "runtime": "Archived Qwen3 W4A16 CUDA graph replay, CL1024 AR128, tile 256, same rotation, scales and current-token KV as gain_kv_gpu.",
+  "tiers": {
+    "high": [
+      8,
+      4
+    ],
+    "medium": [
+      4,
+      4
+    ],
+    "low": [
+      4,
+      2
+    ]
+  },
+  "search": {
+    "initial": "0, ceil(Hmax/2), Hmax",
+    "coarse_to_fine": "Probe midpoint of each nonadjacent interval around best seen so far, rounding away from current best, until adjacent on both sides or at a boundary.",
+    "binary": "Compare adjacent mid and mid+1. Keep the left half if nondecreasing, otherwise the right half. Return best ever observed.",
+    "local": "Probe immediate neighbors of the best initial point.",
+    "two_best": "Probe immediate neighbors of the two best initial points.",
+    "cost": "Distinct validation masks queried by each method excluding repeated probes. All replays operate only on validation scores."
+  },
+  "confidence": "Paired bootstrap of test document NLL gaps, sorted filenames, seed 42, 20000 draws, percentile 95% interval.",
+  "calibration": "Eight calibration documents. Pool squared attention output error per layer and divide by pooled FP16-KV reference energy plus 1e-12. Give all layers equal weight.",
+  "assignment": "For every H=0..floor(N/3), minimize the sum of layer errors jointly using select_mixed_layers.choose with exact K8=H and V4=N-2H. Forbid K8/V2. Ties use the lexicographically first pair sequence. High=H, Medium=N-3H, Low=2H.",
+  "validation": "Freeze coarse_to_fine as primary selection and exhaustive as audit using only validation token-pooled NLL (8 x 1023 targets). Smaller H wins exact ties. Use unchanged search policies.",
+  "test": "Freeze both decisions before test scoring. Report all budgets and the Early and Fixed controls on the same eight historical test windows per model. No reselection.",
+  "cache": "Validate local DP scores against the published raw SHA-256, evaluation identity, full mask, split, file, tokens and target count. Reuse only identical records.",
+  "provenance": "The current manifests identify the retained records and replay code. Original measurement IDs and per-record source digests preserve provenance. Scores were not measured again.",
+  "original_evaluation_sha256": {
+    "qwen3_1_7b": "f53840fcd257d63114a375fa5b498a83a81d437f8cb1b7111d3efefe26262fac",
+    "qwen3_4b": "88e5431794b14eadb24ab19262a5abe7817e886d96182c0906d79db2450c95c9",
+    "qwen3_8b": "310b7de87519ba53fcc3d540466a5392662169a2590b9f70fab44ff5d882d380"
+  }
+}

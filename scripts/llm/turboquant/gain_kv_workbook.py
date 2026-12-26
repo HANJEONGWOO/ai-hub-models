@@ -8,7 +8,7 @@ from pathlib import Path
 
 import xlsxwriter
 from gain_kv_figures import MODELS, REPORT, selected_gain_labels
-from ranked_kv_figures import COLORS, rows
+from kv_plot_utils import COLORS, rows
 
 
 def write_workbook(report: Path) -> None:
@@ -32,7 +32,7 @@ def write_workbook(report: Path) -> None:
             records = sorted(
                 rows(report / model / "layers.csv"), key=lambda r: int(r["layer"])
             )
-            ranked_labels = selected_gain_labels(records)
+            gain_labels = selected_gain_labels(records)
             sheet = book.add_worksheet(name)
             sheet.set_column("A:A", 15)
             sheet.set_column("B:C", 30)
@@ -83,7 +83,7 @@ def write_workbook(report: Path) -> None:
                     float(row["gain_medium_to_high_pp"]),
                     selected["high"] if choice == "high" else normal,
                 )
-                sheet.write_string(i, 3, ranked_labels[row["layer"]])
+                sheet.write_string(i, 3, gain_labels[row["layer"]])
 
 
 if __name__ == "__main__":

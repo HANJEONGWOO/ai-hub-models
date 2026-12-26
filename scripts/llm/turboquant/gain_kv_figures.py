@@ -11,8 +11,8 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from kv_plot_utils import COLORS, LABELS, rows
 from matplotlib.ticker import MaxNLocator
-from ranked_kv_figures import COLORS, LABELS, rows
 
 REPORT = Path(__file__).parent / "experiments/gain_kv_gpu"
 MODELS = {"qwen3_1_7b": "Qwen3-1.7B", "qwen3_4b": "Qwen3-4B", "qwen3_8b": "Qwen3-8B"}

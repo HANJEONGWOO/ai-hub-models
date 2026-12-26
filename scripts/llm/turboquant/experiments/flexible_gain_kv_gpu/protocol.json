@@ -18,7 +18,6 @@
       "early_config_sha256": "47a050d4c0849404e6b2e8dc4a07d0b6d19b0c20b2b15d26b91b85cc3c1f3f4d",
       "evaluation_manifest_sha256": "71525891042a8d2e34c512cb6d12ea90715b0c1ef0c241447e36a64fa6534921",
       "evaluation_study": "group_kv_budget_20261202",
-      "ranked_config_sha256": "5ba696d92721dcf084c5320495f827e42803ee8cca8bf06ea710158f7ce8eb16",
       "relative_scores_sha256": "f8d5334ff79c4322a6c9e859c1e8bc5d9a607b37441780d89e0bfdd9c5cb91c3"
     },
     "qwen3_4b": {
@@ -37,11 +36,11 @@
     }
   },
   "source_plans_sha256": {
-    "qwen3_1_7b": "b651febf952f9897b97f8d4798993e0fea03e4c6de4fb20dfc7cb2f7394c65ed",
-    "qwen3_4b": "f41956bd11c4fcb0dd8a426aa38715c138fb474c744f4d8f4cd8419fe4554d97",
-    "qwen3_8b": "7762cd0c4c58d7d6eeba490c0a6212640e63e4f76b1b187b2b04ced73cbed135"
+    "qwen3_1_7b": "de2608f6315dff1aba7a6c60fe959c3140cb6600a048df140b2a8a70cbd475cf",
+    "qwen3_4b": "af1c4ac1bc06c8e29b32551177cdb0d54ffb466bd6730a637ba49e6fd7f81f44",
+    "qwen3_8b": "addc99ea21f68e67538b3a5b7518dc2b8ed62d29073e2c56f08f75d2ebcfaa90"
   },
-  "source_protocol_sha256": "aeb1ec0ab983c4ffd8359d7756380fbfc1a8cdb367eae31b5806470fc735319a",
+  "source_protocol_sha256": "bb7e298c6447f922b29f7f1b94c4349a461154911faa6e3f6fb18cd82e95d1ec",
   "source_study": "gain_kv_20261206",
   "tie_rule": "Fixed quotas use the original DP lexicographic pair-order rule. Across quotas prefer smaller H for identical aggregate cost."
 }

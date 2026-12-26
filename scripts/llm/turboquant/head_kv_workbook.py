@@ -19,7 +19,7 @@ from head_kv_figures import (
     matrices,
     scores,
 )
-from ranked_kv_figures import COLORS, LABELS
+from kv_plot_utils import COLORS, LABELS
 
 
 def write_workbook(report: Path) -> None:

@@ -1,0 +1,46 @@
+{
+  "calibration_sha256": "d977273cfa6d63bc6165554082b40a05b2c7beaf499fc8a2d8f26d7ac1fc590d",
+  "model_id": "qwen3_4b",
+  "plans_sha256": "590acbd67d8e61ac2b67f57f3a771a2b19d84ae095c4c48340da27394aeed93a",
+  "protocol_sha256": "b234abe956c4d1419648d60f93edf5481552337496a22d91a1dc4d764241c6c3",
+  "scripts": {
+    "allocation_offline_model.py": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+    "dp_sweep_evaluate.py": "2c0bdf79af53424d6a63a2b5d6683e59070c12dba80554188a25d7b22715b82a",
+    "dp_sweep_plans.py": "afe95df291048f15097d93592fb896db86f6ec68ecf72ee7463e5b0b4119d391",
+    "dp_sweep_replay.py": "9ee20ec41add1951caca9f464516bee6f0da5cf55a84bedcd9e0d2ab33762310",
+    "dp_sweep_search.py": "501a646215db6acc4032d1048194b62a575ac1a807c4469bb48c731f09f4d7a3",
+    "select_mixed_layers.py": "f967e6533ab048f95d55204531a79fe769f065c9415e956a5d80014a87b6d3ac"
+  },
+  "source": {
+    "data_manifest_sha256": "dd602a2599eb29f8b4970deef6f56b8087dcd40aaec9a686ba1bb304a71f10a9",
+    "evaluation_script_sha256": "bcc84509ea699de89e92e4a7b2d488a5df70a3d92067c3be13e3b94534b9f1c3",
+    "model_id": "qwen3_4b",
+    "model_scorer_sha256": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+    "plans_sha256": "14d17213825e2771735c476b57185b6434bac39b6554d88d21c9433b9fa5a8e9",
+    "runtime": {
+      "codec_sha256": {
+        "qai_hub_models.models.templates.llm.turboquant.constants": "9df5ed87e38a8020b4d66a3e81128c01dd97b665fc5b4f96c342dfdbe4223460",
+        "qai_hub_models.models.templates.llm.turboquant.reference": "d25d667b64e04ec4ba87adb7438122a3c1385a4ab543699b6aaf825fbb41fb87",
+        "qai_hub_models.models.templates.llm.turboquant.structured_k8": "6e679696e64df6245e1ef0355e76f929c07611f87c9164064b92a41eda78a44f"
+      },
+      "cuda": "12.8",
+      "data_identity_sha256": "c2d1913c31be27dd3358370e1d89bfca3aaa63ba7d361a01b8d1a025ffa1bd68",
+      "data_manifest_sha256": "db726e9ff1b32bc182e48dfc1e3c6cd6d92cb0f4edc833e768d794cff3b90810",
+      "device": "NVIDIA GeForce RTX 3090",
+      "evaluation_code_sha256": "59d3024a028b25152aae71d62a4a4df48866e841f39363ccbfae9162f995cd31",
+      "historical_scorer_sha256": "f8d99e483780a204e15f5d7b3e4f766ca9f634155db1940516963e2391960095",
+      "historical_weights_inventory_sha256": "593436e0125a0eabe12fb8efb34e0a189efa4d7ea802ad7cfe573ab9cda70fc4",
+      "model_id": "qwen3_4b",
+      "plans_sha256": "4a905d504ed4924ff0d9be64baafbe80711b3a91161129ce58b1b31d7b3c03f3",
+      "protocol_sha256": "400f7db6bbdde3155dea4a7e8999eaa33fd0858369c3752841689ece736f4623",
+      "relative_scores_sha256": "64c180a4d25f8fea5791f88ad593901471904eed333f16ff5d2a99e2ec92e2b5",
+      "rope_sha256": "c327377167590ee8f937914b75d77d462bca7ec4d7a52654b0132c5c5d72fa84",
+      "torch": "2.10.0+cu128",
+      "w4a16_scorer_sha256": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+      "weights_manifest_sha256": "b50b8b5e9a0d68db3ee67de7b5f1b90a94b774d0f6a4c99cc7e984b5a9f357e6"
+    },
+    "source_document_scores_sha256": "c08cbf6a9901069043dafadab6e0da14c36fb614d1bbb502e57a16188d108274",
+    "source_evaluation_sha256": "6bbc49d55c414c8723174feb7d0028294083bf53386f5c483a891fade7a856e7"
+  },
+  "windows_sha256": "634c9ba8ccc73f74d5c4fa213fe6895fb15412da7432d232f4234622eab77917"
+}

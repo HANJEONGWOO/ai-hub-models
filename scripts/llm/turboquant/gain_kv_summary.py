@@ -18,7 +18,7 @@ SOURCES = {
     "qwen3_8b": "group_kv_scaling/qwen3_8b/layer_errors.csv",
 }
 TIERS = ("high", "medium", "low")
-METHODS = ("early", "ranked", "dp")
+METHODS = ("early", "dp")
 
 
 def rows(path: Path) -> list[dict[str, str]]:
