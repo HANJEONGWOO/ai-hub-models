@@ -10,6 +10,14 @@ Developer tools for the opt-in TurboQuant KV-cache codec in
 and current results are in
 [`tutorials/llm/turboquant_design.md`](../../../tutorials/llm/turboquant_design.md).
 
+## Qwen3-1.7B value decoder centroids (2026-12-28)
+
+The [GPU experiment](experiments/value_centroids_gpu/README.md) compares the
+original V decoder with ordered, symmetric V2 and V4 codebooks fitted per
+layer or per KV head. All three use the selected H09 allocation, identical
+encoder rules and the original effective scale. The report includes local
+attention errors, full-model test NLL and PPL, FP16 tables and calibration cost.
+
 ## Qwen3 layer budget selection with dynamic programming (2026-12-26)
 
 The [current experiment](experiments/dp_sweep_gpu/README.md) uses dynamic

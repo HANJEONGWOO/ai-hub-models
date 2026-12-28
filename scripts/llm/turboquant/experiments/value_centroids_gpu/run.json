@@ -1,0 +1,410 @@
+{
+  "bits": [
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      2
+    ]
+  ],
+  "calibration_s": 150.34761729184538,
+  "calibration_with_setup_s": 248.21324887266383,
+  "capture_timing": {
+    "calibration_s": 33.569572692969814,
+    "setup_s": 97.86563158081844,
+    "test_s": 31.195460099959746
+  },
+  "checks": {
+    "baseline_codec_max_abs": 0,
+    "calibration_sse_matches_prior": 672,
+    "historical_test_nll_exact_documents": 8
+  },
+  "config_hash": "fd345c51fb51e299483c545ff4ea0efd7da3f33da69b3c18f458cb8ebc4bfb1d",
+  "fit_timing": {
+    "fit_s": 116.77804459887557,
+    "moments_s": 116.66049123299308,
+    "solve_s": 0.10156550887040794
+  },
+  "fp16_sha256": "4fc39d3955f4376742fa150748f9efeb4c1aa13bbccc37afad750940e6928930",
+  "kv_bytes": 30277632,
+  "lut_bytes": {
+    "baseline": 40,
+    "head": 3712,
+    "layer": 464
+  },
+  "measurement_sha256": {
+    "attention/calibration/calibration_00.json": "26eee68733a125f8484790e896ab5f83245a0bc5150493764b631e215f31e401",
+    "attention/calibration/calibration_01.json": "4735367f0fdc20bae842c85ef2e9bd6799c1203b9ffacb671734216e5503cbd1",
+    "attention/calibration/calibration_02.json": "b72e4dd48622a898334112e7cc898bb77f7fd79bba97a1cf9ce0221a6688374c",
+    "attention/calibration/calibration_03.json": "da67a33e89647c55f28817a671a385474d2d1f4a843772e56db9181a53989786",
+    "attention/calibration/calibration_04.json": "e09efff8dddd2a19852eb15f9a6ed63ce6897821916c0faa7ac134ebf23b42be",
+    "attention/calibration/calibration_05.json": "ad9bd1e5959bfc5408357a74a9f11a19a0faf00fd1c4d10cad4dff08beae9005",
+    "attention/calibration/calibration_06.json": "ab54d433e373211b6c2871ed825c61927e35a876f7fd23f42a3b6470be318172",
+    "attention/calibration/calibration_07.json": "332b9116712ebf17f2a2239d8a5c57a2578e11fc0552bfc55951a766b9e949a1",
+    "attention/test/test_00.json": "00fbd83a54dc22a297414fe65c23f2d157c84b453c3fd3a40c833bfa962b49f4",
+    "attention/test/test_01.json": "0d8b0e99b2ac2597af06714ed964780bbbbff057d5673d33861fa360fd2c481d",
+    "attention/test/test_02.json": "4884c72e81e02d8cc1d97582ef1e2391a2abc116c52525d6dd6a768da806567b",
+    "attention/test/test_03.json": "3d5189eb7b9a2062b73d871b375a51d7ef7bcd2a46f79c1a7cd24c9a85b05d3c",
+    "attention/test/test_04.json": "f17d249f28b367621ef95557d783ef9718fa5a340aba61bb47d03b59d54d65c7",
+    "attention/test/test_05.json": "8fd045ef02e73bb7042e85501452961c33ce6136942af5cd0f5b0a843a362ff2",
+    "attention/test/test_06.json": "6c16b4f87f6bfbc5e03d15b9a906f6aa70e9e67eebf0570ee37afccc6b3ebde6",
+    "attention/test/test_07.json": "dc648dc375de3e21953f71da56eae366eaae09d2eb21fd4a7800e7a7ce0129b3",
+    "capture.json": "c0e1dc8c3ee4e591644f97d9699f9eda00411e6a414dedb03e8d6368201b034d",
+    "centroids.json": "49360bc6e8fad4899cb1d64bac870ef3e9f8cadad2fc6c271628f0cb92ebb986",
+    "evaluation.json": "d7f5dcee973af6959fecdf811efe47a41141f78812ffa1beac377b7e51842b0d",
+    "fit.json": "40ba28440a93009bc545a955e940bb8274d5077bb0099559d524f7d4253a8afd",
+    "nll/baseline/test_00.json": "970fffeb8dcdf39740d3f2603212565bc36c8c553730fffd67c2d0677ef84f4b",
+    "nll/baseline/test_01.json": "9d495d1e66814480a1f8f7ccfd83c76028810a2a1ac3b38cfcb943cf7e262451",
+    "nll/baseline/test_02.json": "c7e88273dbb84cea23b3012d33658789257885b8f7bb86f15264e2c012c89e46",
+    "nll/baseline/test_03.json": "3e7463a504942d54763949a829da8d0f7739a8fa596f29e7a9babcb5a711766d",
+    "nll/baseline/test_04.json": "d10557f21a7bf6ca04202ed4e006a18f37b45d12d01d75af14edd0e726a53ab0",
+    "nll/baseline/test_05.json": "5bad0098cdfdc0316b922cbecf09b926dcfe4adbf11fc2da992ec79eaf6950d6",
+    "nll/baseline/test_06.json": "4c6489613081f6b1e497159c088b3f79ff9a08e7ee8c9cc6f9cc31410763c672",
+    "nll/baseline/test_07.json": "be53b2fbd84cfd1225a333462d59f0c8fa899b42dbcf6f973443ef90c5b02def",
+    "nll/head/test_00.json": "e7750bee1d5abc5f8cdaa746dc1b25d6a4e01d7ebd27ad5391feb889dde25410",
+    "nll/head/test_01.json": "15c6963a94d316edf44abceb4e128027c021fe859179cdc5214930b9de3ffa39",
+    "nll/head/test_02.json": "3a890af2bcd4ca9279b6523023ca28b151cbf41eb8bbe7bc8c0ba2702cb040f6",
+    "nll/head/test_03.json": "736a0bacba2c7686e96c93b982dc86ce07ae689faaa9fb99fa5ed59baf99d3da",
+    "nll/head/test_04.json": "923109fc4e22ff33dee8186252ce109e928c7c12246b21ff72e1097c97fe5e59",
+    "nll/head/test_05.json": "ed09b30b09fb065eeae24b7e91b5efe1ad16d63fac441aaafa64090f45016f67",
+    "nll/head/test_06.json": "31ea5a65a9ea8c57e15d9a52b126b7ac3280b4a1f3885b5e9b027d7d936da5ec",
+    "nll/head/test_07.json": "0bb7879f59c579f2b7e62dc365a28a974463bcce84ca163fd9f9474010ad359d",
+    "nll/layer/test_00.json": "69136ecafadec343ae9272ff7ecacd3d254eaf9b03e0663d2ab692920410b27f",
+    "nll/layer/test_01.json": "c320a16fc9c846d4feb3c6d3f8402b5d74c62ff6c4ca6b15c6380c22bbe83f92",
+    "nll/layer/test_02.json": "a33a2be566d557dfd1bf54db7866169ac50bcf5cf0777e2a4777ff41df9afd1e",
+    "nll/layer/test_03.json": "79be035e18ec216578e8ce418ebefecbaba374e401a1e9729933555be8215edd",
+    "nll/layer/test_04.json": "8f90e8f89fd22af4f7a77e7e4396124790e0a48165be52a318c1632ba1b10e14",
+    "nll/layer/test_05.json": "5f4adeca0a7a1062d5f09d38582997cded4f95ad1e9062192ddb58e03e0dac47",
+    "nll/layer/test_06.json": "4081d72c76d969769b91f0dd2de792fa132127668b4a6f2f2b6e9be3c883d8e8",
+    "nll/layer/test_07.json": "283e09ce1a3cff0adcdb6c1117a5fcd6c9bd0fee804c3543e964809e8c81b3c0",
+    "protocol.json": "f10cca1b1e1fe96326bca60cc9352eac8dbf326ae6eaef9836801769c9559879"
+  },
+  "moments_sha256": "1ba93724557f24b7cc7574be3e30c2b9f99ab0a14c2bf68e0c3d0bd495d8117e",
+  "runtime": {
+    "codec_sources_sha256": {
+      "qai_hub_models.models.templates.llm.turboquant.constants": "9df5ed87e38a8020b4d66a3e81128c01dd97b665fc5b4f96c342dfdbe4223460",
+      "qai_hub_models.models.templates.llm.turboquant.reference": "d25d667b64e04ec4ba87adb7438122a3c1385a4ab543699b6aaf825fbb41fb87",
+      "qai_hub_models.models.templates.llm.turboquant.structured_k8": "6e679696e64df6245e1ef0355e76f929c07611f87c9164064b92a41eda78a44f"
+    },
+    "cuda": "12.8",
+    "data_manifest_sha256": "db726e9ff1b32bc182e48dfc1e3c6cd6d92cb0f4edc833e768d794cff3b90810",
+    "device": "NVIDIA GeForce RTX 3090",
+    "previous_w4a16_identity_sha256": "0c9482b00798ec6167a033c75c7d1bb958e684a4725356395be1713b2dd703b7",
+    "prior_document_nll_sha256": "a16427cb6c623a7e47ef4b13c3eca87912920e4602a50d093984a8859e843132",
+    "prior_evaluation_sha256": "cf5dfcaf8d5218e5884d760f0a884778eef12bb3e0b61aafe6e79fb40978458a",
+    "scorer_sha256": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+    "torch": "2.10.0+cu128"
+  },
+  "scripts": {
+    "value_centroid_codec.py": "37aa146587c8229defb309c53891c6e975f9485d445c187ee460c0908a6ce156",
+    "value_centroid_evaluate.py": "f17bf8485c88d7c2c74cd035f89b71456ac7208c68d36b0689ea3bda6694c988",
+    "value_centroid_fit.py": "9ea4ddb97459eb165a240efa6410fba14c30fcb1714bbc07b1588353b672f065",
+    "value_centroid_inputs.py": "32a52cb44a123550d3e625024dd6aa5319e3c3d3ab458139e5e34035171ae431",
+    "value_centroid_report.py": "0795a69aa7f9793284da3e1d987476798d46f2ba0b210ee6305a2f9f843b83b9",
+    "value_centroid_solver.py": "13df1420238d18ac4cce591fa7c189ce6a2bd4acb1c42d4640ae3e1b3352e215"
+  },
+  "windows": {
+    "calibration": [
+      {
+        "canonical_title": "rocky mountain horse",
+        "document_sha256": "c71975ad41a7ef166d7da6e9b1c3cc77a63bf6091572f5ffac1b9ddabfe1971d",
+        "document_tokens": 1593,
+        "file": "calibration_00.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Rocky Mountain Horse =",
+        "tokens": 1024,
+        "tokens_sha256": "7c678f92116bd2f2c6438ae371a1b9a318f9dfc8fa2f017cc68ca38c15424fe9"
+      },
+      {
+        "canonical_title": "u2 concert in sarajevo",
+        "document_sha256": "922ea9fbb607e5c5408b1898c589d9b868df0d68802cfe4bcc6c854cd7179291",
+        "document_tokens": 5771,
+        "file": "calibration_01.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= U2 concert in Sarajevo =",
+        "tokens": 1024,
+        "tokens_sha256": "d15a2428e78df63f16102e08c469851395eeb0ff011fb66cdb32a25159ed2e97"
+      },
+      {
+        "canonical_title": "art ross",
+        "document_sha256": "687f272d13f9eab33047460b7f6231d44e833995481e42ebd008ff12b664dcd3",
+        "document_tokens": 5255,
+        "file": "calibration_02.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Art Ross =",
+        "tokens": 1024,
+        "tokens_sha256": "3bf61d0b0a8309d886be0aabcdb599da872f0eb9e73fc3bde2a43e9869e39f84"
+      },
+      {
+        "canonical_title": "hoyt wilhelm",
+        "document_sha256": "4d8f2be4d276ff70b88fd63bbb3c3ecef65b89388286669f4c7743978e8f090d",
+        "document_tokens": 4383,
+        "file": "calibration_03.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Hoyt Wilhelm =",
+        "tokens": 1024,
+        "tokens_sha256": "033d9eea1619bf4e35d3f1a8619b7ee75b72ac36ee8999f4182edc1d2b603b65"
+      },
+      {
+        "canonical_title": "edward creutz",
+        "document_sha256": "b8b418aae2ff1b494379eada8b4a4f89ec638fd7b2aa8cdbbb1427684110fc27",
+        "document_tokens": 3223,
+        "file": "calibration_04.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Edward Creutz =",
+        "tokens": 1024,
+        "tokens_sha256": "b6f702855f52fb08e3eabba42efb806f1bb8ba035cfe8907bef783e96fc55171"
+      },
+      {
+        "canonical_title": "brandon minor",
+        "document_sha256": "cceb3c1664dba99626d320f0c048ac94e70c69eab496d095482db954fccccda5",
+        "document_tokens": 2644,
+        "file": "calibration_05.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Brandon Minor =",
+        "tokens": 1024,
+        "tokens_sha256": "29f6ac18c3ee841242890a912d150a527d3cbd0ae00cfa7bfabcf9f7c389372a"
+      },
+      {
+        "canonical_title": "boy @-@ scoutz ' n the hood",
+        "document_sha256": "c5c913f6bfeece79c6b448311f9afbe023d498d75dcb09512ddb328fed39bb09",
+        "document_tokens": 2289,
+        "file": "calibration_06.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Boy @-@ Scoutz ' n the Hood =",
+        "tokens": 1024,
+        "tokens_sha256": "441d6fcc3c142490c2b0af87554c8f70648ab8047decff29c02baa54f76989d1"
+      },
+      {
+        "canonical_title": "residence of the united states ambassador to the united nations",
+        "document_sha256": "e9f28d68ec65155080437d7f2c7b2de9204be9b2ff314407ef4b18b3f1e79172",
+        "document_tokens": 1074,
+        "file": "calibration_07.bin",
+        "official_split": "train",
+        "offset": 50,
+        "scored_tokens": 1023,
+        "title": "= Residence of the United States Ambassador to the United Nations =",
+        "tokens": 1024,
+        "tokens_sha256": "bb70a2b4111defc1b6f38f602e52bbd114fcb25c08e3c98d53f9798f4ec6b974"
+      }
+    ],
+    "test": [
+      {
+        "canonical_title": "uss o 'brien ( dd @-@ 51 )",
+        "document_sha256": "e29f96d2d3c947533ee9a1a2e9bd8a9bf904009211d26bb9c3b20929187b057b",
+        "document_tokens": 2157,
+        "file": "test_00.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= USS O 'Brien ( DD @-@ 51 ) =",
+        "tokens": 1024,
+        "tokens_sha256": "8f50966afb3f4b5bad26c4fac63e094d62aed373765830bd74e57f544082d832"
+      },
+      {
+        "canonical_title": "the amps",
+        "document_sha256": "fb35ed8193b9289ca2379113e4281024c4ff6f34cc6a51b8d6a13c790b0c3737",
+        "document_tokens": 1827,
+        "file": "test_01.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= The Amps =",
+        "tokens": 1024,
+        "tokens_sha256": "46992f095793b7db22a40488486d8bfda83a721dbc45689d3a46103d5bcc96ad"
+      },
+      {
+        "canonical_title": "burns ' heir",
+        "document_sha256": "c7c508f41d64b96473146add0cad1f3847f10baea579b138ad2816b4d94d2556",
+        "document_tokens": 1877,
+        "file": "test_02.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Burns ' Heir =",
+        "tokens": 1024,
+        "tokens_sha256": "a8a06a9d88db7a51a072fd17f6ea9fc6b9daeab1bfa7afbeb5e2635bee4090c6"
+      },
+      {
+        "canonical_title": "ulysses ( poem )",
+        "document_sha256": "e8e165a5a15c83a3e483137e8a145bb94494f62bf155661e1205cf4937f96e38",
+        "document_tokens": 5192,
+        "file": "test_03.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Ulysses ( poem ) =",
+        "tokens": 1024,
+        "tokens_sha256": "258d6b5d4c45f8e4195d3a860f5012eb8b64325626f92b0e733a0a7390071108"
+      },
+      {
+        "canonical_title": "berhtwald",
+        "document_sha256": "d871d2ab471a16ab6b145228a0f8bc3e3b9488385529ce50f66383ad690d8cb0",
+        "document_tokens": 1840,
+        "file": "test_04.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Berhtwald =",
+        "tokens": 1024,
+        "tokens_sha256": "710708a603baeafe0bc66fb16b2343f226106ebe424f99221362814e1dc75df9"
+      },
+      {
+        "canonical_title": "god of war video game collections",
+        "document_sha256": "1effa4988b95518a5fc26edc36e6cf828521674d139a9346fce91e19e643995d",
+        "document_tokens": 2417,
+        "file": "test_05.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= God of War video game collections =",
+        "tokens": 1024,
+        "tokens_sha256": "fc384e51a11d22f4c14e4e026093932b9564c1b51eb9663fe413122564d8cd85"
+      },
+      {
+        "canonical_title": "miss meyers",
+        "document_sha256": "59bb80c729687b425917d44a4baba74546495acbe80a17ba06c02c94b05c6c2d",
+        "document_tokens": 1252,
+        "file": "test_06.bin",
+        "official_split": "train",
+        "offset": 228,
+        "scored_tokens": 1023,
+        "title": "= Miss Meyers =",
+        "tokens": 1024,
+        "tokens_sha256": "024d86f7548d467a5b5368ac0a6ff03a5f9d0ab5eab8fbe5df8b46f804c374c3"
+      },
+      {
+        "canonical_title": "royal prerogative in the united kingdom",
+        "document_sha256": "0de090beffc75a81d5979cef48d370d80b47c41dd597e049d5025748c81f1494",
+        "document_tokens": 4415,
+        "file": "test_07.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Royal prerogative in the United Kingdom =",
+        "tokens": 1024,
+        "tokens_sha256": "a792c0300301a1eb60cd17411d6abb3bce5b7aba72d201fdb488497ae26a160e"
+      }
+    ]
+  }
+}

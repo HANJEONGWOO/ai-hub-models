@@ -1,0 +1,16 @@
+{
+  "model": "qwen3_1_7b",
+  "source_revision": "bbf1a2915",
+  "baseline": "dp_sweep_gpu/qwen3_1_7b",
+  "mask_sha256": "67698fea36ba9157b2155ff5925bd837cb45065be0e659699157ae9d120a4ec8",
+  "config_hash": "fd345c51fb51e299483c545ff4ea0efd7da3f33da69b3c18f458cb8ebc4bfb1d",
+  "windows_sha256": "741015fa1737b3f520e6575f6dbf2a0328f29caf9b918b04fb2ae1fac1814915",
+  "reference_identity_sha256": "888e42bc36a7489ffdfa4dd98638ff34118f0f80011f680515b7714053e31378",
+  "baseline_scores_sha256": "2f0bf2033795155a566f9a4cf924b7df8468b07b584775505e2f30e4130a2381",
+  "conditions": "W4A16, CL1024, AR128, Tile256, dense QR (42/542), current KV quantized, existing scales and encoder, GQA 16:8, CUDA replay",
+  "calibration": "Eight frozen WikiText-2 calibration windows. Independent symmetric ordered least squares per layer and K/V state, pooling all 16 query heads or each pair of two query heads. No tuning on validation or test.",
+  "test": "Eight separate historical WikiText-2 test windows. Report actual rounded AV against fixed FP16-KV reference for each state over all layers and for H09. Teacher-forced full W4A16 NLL on H09 only, pooling 8184 next tokens.",
+  "states": [[4,2],[4,4],[8,4]],
+  "methods": ["baseline","layer","head"],
+  "cache": "FP16 V tables only at decode. Original V bins and norm correction. No per-token changes."
+}
