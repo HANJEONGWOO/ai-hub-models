@@ -10,6 +10,13 @@ Developer tools for the opt-in TurboQuant KV-cache codec in
 and current results are in
 [`tutorials/llm/turboquant_design.md`](../../../tutorials/llm/turboquant_design.md).
 
+## Value centroids at fixed KV placements on Qwen3 and Llama (2026-12-28)
+
+The [five-model GPU comparison](experiments/placement_centroids_gpu/README.md)
+keeps each model's selected allocation and encoder fixed. It measures how
+fitting the V decoder per layer or per KV head affects local attention error
+and full-model test perplexity relative to the original decoder.
+
 ## PU-K8 placement and dynamic programming on Qwen3 and Llama (2026-12-28)
 
 The [matched GPU comparison](experiments/dp_placement_gpu/README.md) evaluates

@@ -1,0 +1,50 @@
+{
+  "calibration": {
+    "calibration_00.bin": "7c678f92116bd2f2c6438ae371a1b9a318f9dfc8fa2f017cc68ca38c15424fe9",
+    "calibration_01.bin": "d15a2428e78df63f16102e08c469851395eeb0ff011fb66cdb32a25159ed2e97",
+    "calibration_02.bin": "3bf61d0b0a8309d886be0aabcdb599da872f0eb9e73fc3bde2a43e9869e39f84",
+    "calibration_03.bin": "033d9eea1619bf4e35d3f1a8619b7ee75b72ac36ee8999f4182edc1d2b603b65",
+    "calibration_04.bin": "b6f702855f52fb08e3eabba42efb806f1bb8ba035cfe8907bef783e96fc55171",
+    "calibration_05.bin": "29f6ac18c3ee841242890a912d150a527d3cbd0ae00cfa7bfabcf9f7c389372a",
+    "calibration_06.bin": "441d6fcc3c142490c2b0af87554c8f70648ab8047decff29c02baa54f76989d1",
+    "calibration_07.bin": "bb70a2b4111defc1b6f38f602e52bbd114fcb25c08e3c98d53f9798f4ec6b974"
+  },
+  "files": {
+    "attention.csv": "a834c2e0b34e3970cc1f6cd47eaeff1fba2a130b6eefceb996dd639a59daca78",
+    "attention_by_layer.json": "c4b1a2f1c63205e11f742a6ce1ce63a2f55085bdfc632bda0530b7be47d88a1f",
+    "centroids.json": "98ce22955036b8f84ac34bf6186a1964cd16cbdc3e31cefd0966b3c5f1f50fe5",
+    "moments.npz": "ce638b357514aa5d275d086ad5e019f4f2bee405654579db13c8ba4d92807caa"
+  },
+  "identity": {
+    "architecture": {
+      "head_dim": 128,
+      "hidden_size": 4096,
+      "model_type": "qwen3",
+      "num_attention_heads": 32,
+      "num_hidden_layers": 36,
+      "num_key_value_heads": 8,
+      "vocab_size": 151936
+    },
+    "reference_sha256": "a51b08607fce8c414374a82d61ab2a780e3624474d1180f25f284648d56e18a1"
+  },
+  "model": "qwen3_8b",
+  "scripts": {
+    "placement_centroid_attention": "2873deae6a321bd4fe24c43156fcec09e0eb04dfe96614834a201559835534ee",
+    "placement_centroid_evaluate": "b54e78d69807b627c85b474111ba5bb96ae13fbc56a7f2f6187683efd2b54401",
+    "placement_centroid_qwen": "959620ea895065882e236560e988dae54d7d5fcd2d58e785305777915f46f7e6"
+  },
+  "seconds": {
+    "fit": 141.43,
+    "local": 77.7
+  },
+  "test": {
+    "test_00.bin": "5bca9e2ef52e6ae033e057cf210f7cf463e032262ff8eb2bb2070f9e821e4718",
+    "test_01.bin": "ebd490b5fb1f08050b9339413d81be6ff742a049e8a808de30ae3f0ba9028910",
+    "test_02.bin": "b4a85563e051a0499e402039b270e073e1b23d2984ea39bff667503bbf8dcbc6",
+    "test_03.bin": "31c053bff217c25e8ec98923bb7fb00159c5784fb10a9eafdcda886f3c3fd262",
+    "test_04.bin": "f51f02fc07d685c46cfdb1a7610db12d1a066e1bebad8584c00b401c6e3de415",
+    "test_05.bin": "7450ae574f311da04369c1bac4cd3c93998b323302f23b45b9f04e0f37aa5cb3",
+    "test_06.bin": "2a7a1fe8fa928375317802acafeed8ab2b5d38b70086cc7972ba4e43ad840087",
+    "test_07.bin": "5f551e089be5b505fd00c67dabf64bc4ad9097e86b7f24cf73a94fbd00137094"
+  }
+}

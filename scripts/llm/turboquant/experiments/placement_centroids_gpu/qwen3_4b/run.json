@@ -1,0 +1,60 @@
+{
+  "calibration": {
+    "calibration_00.bin": "7c678f92116bd2f2c6438ae371a1b9a318f9dfc8fa2f017cc68ca38c15424fe9",
+    "calibration_01.bin": "d15a2428e78df63f16102e08c469851395eeb0ff011fb66cdb32a25159ed2e97",
+    "calibration_02.bin": "3bf61d0b0a8309d886be0aabcdb599da872f0eb9e73fc3bde2a43e9869e39f84",
+    "calibration_03.bin": "033d9eea1619bf4e35d3f1a8619b7ee75b72ac36ee8999f4182edc1d2b603b65",
+    "calibration_04.bin": "b6f702855f52fb08e3eabba42efb806f1bb8ba035cfe8907bef783e96fc55171",
+    "calibration_05.bin": "29f6ac18c3ee841242890a912d150a527d3cbd0ae00cfa7bfabcf9f7c389372a",
+    "calibration_06.bin": "441d6fcc3c142490c2b0af87554c8f70648ab8047decff29c02baa54f76989d1",
+    "calibration_07.bin": "bb70a2b4111defc1b6f38f602e52bbd114fcb25c08e3c98d53f9798f4ec6b974"
+  },
+  "config_hash": "33a5ff11d000751901abe4402da87b222ca8fcae3aebacb77a13eab242c8a72e",
+  "files": {
+    "attention.csv": "7ae3867bd92234e1ce5c1b7e84df0b7578ddb36ca6fa3a8625c47d49a16da801",
+    "attention_by_layer.json": "f466084d55d0b80d196692b9d3f6c3c7327bb754d87d143fcbd7f834a57afb51",
+    "centroids.json": "a806d9ac85efb850fd55e4d762c73ab6b7ab499dec79c3b1edaa0f1be93d0ae2",
+    "document_nll.csv": "b7e08416eb47c45e9b1cd5a823bc4eaf10cc7ae1df15d1363b53ab356a2d0b5c",
+    "moments.npz": "488147805cad90ee4bddd2967b8273c5b12587fc2b4b901d3eab0e6529fc0753"
+  },
+  "identity": {
+    "architecture": {
+      "head_dim": 128,
+      "hidden_size": 2560,
+      "model_type": "qwen3",
+      "num_attention_heads": 32,
+      "num_hidden_layers": 36,
+      "num_key_value_heads": 8,
+      "vocab_size": 151936
+    },
+    "reference_sha256": "221451ccca24654f837d43293c17767c23c967692c000dc5c7c604f60b104428"
+  },
+  "model": "qwen3_4b",
+  "scripts": {
+    "dp_sweep_replay": "9ee20ec41add1951caca9f464516bee6f0da5cf55a84bedcd9e0d2ab33762310",
+    "placement_centroid_attention": "2873deae6a321bd4fe24c43156fcec09e0eb04dfe96614834a201559835534ee",
+    "placement_centroid_evaluate": "b54e78d69807b627c85b474111ba5bb96ae13fbc56a7f2f6187683efd2b54401",
+    "placement_centroid_qwen": "959620ea895065882e236560e988dae54d7d5fcd2d58e785305777915f46f7e6",
+    "value_centroid_codec": "37aa146587c8229defb309c53891c6e975f9485d445c187ee460c0908a6ce156",
+    "value_centroid_fit": "9ea4ddb97459eb165a240efa6410fba14c30fcb1714bbc07b1588353b672f065",
+    "value_centroid_solver": "13df1420238d18ac4cce591fa7c189ce6a2bd4acb1c42d4640ae3e1b3352e215"
+  },
+  "seconds": {
+    "baseline": 34.387678355909884,
+    "fit": 136.9904296589084,
+    "head": 34.06170931388624,
+    "layer": 33.1393267379608,
+    "local": 42.35253440681845,
+    "solve": 0.07798798801377416
+  },
+  "test": {
+    "test_00.bin": "5bca9e2ef52e6ae033e057cf210f7cf463e032262ff8eb2bb2070f9e821e4718",
+    "test_01.bin": "ebd490b5fb1f08050b9339413d81be6ff742a049e8a808de30ae3f0ba9028910",
+    "test_02.bin": "b4a85563e051a0499e402039b270e073e1b23d2984ea39bff667503bbf8dcbc6",
+    "test_03.bin": "31c053bff217c25e8ec98923bb7fb00159c5784fb10a9eafdcda886f3c3fd262",
+    "test_04.bin": "f51f02fc07d685c46cfdb1a7610db12d1a066e1bebad8584c00b401c6e3de415",
+    "test_05.bin": "7450ae574f311da04369c1bac4cd3c93998b323302f23b45b9f04e0f37aa5cb3",
+    "test_06.bin": "2a7a1fe8fa928375317802acafeed8ab2b5d38b70086cc7972ba4e43ad840087",
+    "test_07.bin": "5f551e089be5b505fd00c67dabf64bc4ad9097e86b7f24cf73a94fbd00137094"
+  }
+}
