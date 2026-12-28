@@ -10,6 +10,14 @@ Developer tools for the opt-in TurboQuant KV-cache codec in
 and current results are in
 [`tutorials/llm/turboquant_design.md`](../../../tutorials/llm/turboquant_design.md).
 
+## PU-K8 placement and dynamic programming on Qwen3 and Llama (2026-12-28)
+
+The [matched GPU comparison](experiments/dp_placement_gpu/README.md) evaluates
+four placements on the same eight test windows within each model. Odd and
+Boundary pair PU-K8/V2 with K4/V2. The two dynamic programming policies use
+PU-K8/V4, K4/V4 and K4/V2 at a fixed K5/V3 budget or a budget selected by
+validation NLL. All four allocate the same KV cache capacity per model.
+
 ## Qwen3-1.7B value decoder centroids (2026-12-28)
 
 The [GPU experiment](experiments/value_centroids_gpu/README.md) compares the

@@ -36,10 +36,15 @@ def test_llama_radius_selected_output(
     inputs = [*q.unsqueeze(1).split(1), k.transpose(1, 2).unsqueeze(1), v.unsqueeze(1)]
     expected = base.local_av(replay.rounded(q), k, v)
     selected = replay.SelectedAttention(base, check=False)
-    for pair in ((8, 4), (4, 4), (4, 2)):
+    for pair in ((8, 4), (4, 4), (4, 2), (8, 2)):
         k8 = {4} if pair[0] == 8 else {5}
         v4 = {4} if pair[1] == 4 else {5}
         actual = torch.cat(selected(inputs, k8, v4), 0).squeeze(1)
         assert selected.state == pair
         assert torch.equal(expected[pair], actual)
-    assert selected.calls == 3
+        if pair[1] == 2:
+            # Empty V4 masks trigger the two-argument call in Part.__call__.
+            static = torch.cat(selected(inputs, k8), 0).squeeze(1)
+            assert selected.state == pair
+            assert torch.equal(expected[pair], static)
+    assert selected.calls == 6
