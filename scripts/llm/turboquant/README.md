@@ -10,6 +10,13 @@ Developer tools for the opt-in TurboQuant KV-cache codec in
 and current results are in
 [`tutorials/llm/turboquant_design.md`](../../../tutorials/llm/turboquant_design.md).
 
+## KV allocation before and after output projection (2026-12-29)
+
+The [five-model GPU experiment](experiments/output_projection_gpu/README.md)
+compares attention output error with error after the W4A16 output projection.
+It reports matched-budget layer placements, validation search, test perplexity,
+error ranking and calibration cost across 57 budgets per objective.
+
 ## Value centroids at fixed KV placements on Qwen3 and Llama (2026-12-28)
 
 The [five-model GPU comparison](experiments/placement_centroids_gpu/README.md)

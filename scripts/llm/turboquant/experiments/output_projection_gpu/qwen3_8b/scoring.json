@@ -1,0 +1,36 @@
+{
+  "batch_docs": 56,
+  "identity": "a64c65ba2872ecf480c3ad4f9875ad2af808d639c9af6e9a685052a3f4e56b6f",
+  "model": "qwen3_8b",
+  "outputs": {
+    "document_nll.csv": "12f295270fe73d0e09b6ce6eaa84bcb534b9a7ab1b15f8883367bb39581b5d73",
+    "selection.json": "1a2429f86bc8af1de9c274ca80eb506d50a71af0103434e1831b22380568b5a0"
+  },
+  "peak_allocated_bytes": 12291887104,
+  "peak_reserved_bytes": 12996050944,
+  "setup_seconds": 178.99476577411406,
+  "supplied_model": false,
+  "test": {
+    "fresh": 96,
+    "resumed": 0,
+    "reused": 104,
+    "seconds": 371.23295568698086,
+    "unique_mask_documents": 200
+  },
+  "total_seconds": 927.905126220081,
+  "unique_masks": 25,
+  "validation": {
+    "fresh": 96,
+    "resumed": 0,
+    "reused": 104,
+    "seconds": 368.104650889989,
+    "unique_mask_documents": 200
+  },
+  "verify_seconds": 3.549139556940645,
+  "witness": {
+    "config_hash": "61d0f31f9610fe9ecaac8d878f86c76598c50e64dc50e2b4deec7cadedd261d7",
+    "file": "validation_00.bin",
+    "nll_sum": 2377.8897427275797,
+    "seconds": 9.559838714078069
+  }
+}

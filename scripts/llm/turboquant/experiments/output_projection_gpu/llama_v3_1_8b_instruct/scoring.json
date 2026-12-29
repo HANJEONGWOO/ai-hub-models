@@ -1,0 +1,36 @@
+{
+  "batch_docs": 32,
+  "identity": "6543d7f5973c4ebbdb8d4a15e7724958f4c2d1da7f4a898b1db3d096295ed56e",
+  "model": "llama_v3_1_8b_instruct",
+  "outputs": {
+    "document_nll.csv": "4864193e6cd4b724046a4f3782f741543d5bdaef51fe049fe626921b396a4e0a",
+    "selection.json": "3e3c42387aca45a54855d602ad0ac03d04045d2182d8b3c7c2e242b7a017dc8d"
+  },
+  "peak_allocated_bytes": 22064819200,
+  "peak_reserved_bytes": 22978494464,
+  "setup_seconds": 1.5600233010482043,
+  "supplied_model": true,
+  "test": {
+    "fresh": 128,
+    "resumed": 0,
+    "reused": 40,
+    "seconds": 632.3507243329659,
+    "unique_mask_documents": 168
+  },
+  "total_seconds": 1062.2259006469976,
+  "unique_masks": 21,
+  "validation": {
+    "fresh": 88,
+    "resumed": 0,
+    "reused": 80,
+    "seconds": 422.4418962979689,
+    "unique_mask_documents": 168
+  },
+  "verify_seconds": 1.559927229071036,
+  "witness": {
+    "config_hash": "49174f0e624c73546d8c48f1d30999fcbd8289ec0bdba7251f0fb7603acead23",
+    "file": "validation_00.bin",
+    "nll_sum": 2051.71258276741,
+    "seconds": 5.85749749885872
+  }
+}

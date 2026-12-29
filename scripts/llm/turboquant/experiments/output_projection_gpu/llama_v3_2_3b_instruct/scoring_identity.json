@@ -1,0 +1,77 @@
+{
+  "baseline": {
+    "boundary": 14.975398745371425,
+    "ctf": 14.332342446306546,
+    "k4v4": 14.479104608941128
+  },
+  "cuda_source": {
+    "calibration_identity_sha256": "419daceed56d0af696f3656340e67f5f4d5db8eafcc637945ca2ddd060e9c28e",
+    "code_sha256": {
+      "llama_radius_evaluate.py": "9ff67fbaa2423be046fdc29fbd5e4bd597ff33782a6995e5b06eb19533a4b756",
+      "llama_radius_model.py": "9b8f3dac369140a2145f11fdb03f768d610bb6c70e52818501f899e9465b0077"
+    },
+    "data_manifest_sha256": "3a0746876c59f5c0d412ae5fd19b11de12864165d0de2aff9ef778c35573d06f",
+    "model_id": "llama_v3_2_3b_instruct",
+    "plans_sha256": "26b1512593b2c22c8b6874b4f75a9053a0a14fbce470e811421d2fcd1a2d21f7",
+    "protocol": {
+      "candidates": {
+        "fixed": 0,
+        "minus1": -1,
+        "minus2": -2,
+        "plus1": 1,
+        "plus2": 2
+      },
+      "context": 1024,
+      "controls": [
+        "early",
+        "k4v4"
+      ],
+      "loss": "mean next-token NLL over 8 x 1023 targets per mask and split",
+      "selection": "minimum validation NLL among five, ties by |delta| then delta. Controls excluded.",
+      "splits": [
+        "validation",
+        "test"
+      ],
+      "test": "All masks once. The validation choice is frozen before any test inference."
+    },
+    "runtime": {
+      "cuda": "12.8",
+      "device": "NVIDIA GeForce RTX 3090",
+      "torch": "2.10.0+cu128",
+      "transformers": "4.45.0"
+    }
+  },
+  "model": "llama_v3_2_3b_instruct",
+  "original_sha256": "800319dd325ff6cef623d312ebce907227aeb975416eccc574c90d90db93ff10",
+  "plans_sha256": "b7fc58db789d7a1bde707d26631f720707a9b68ab6953657007911b2a3cd127c",
+  "scripts": {
+    "allocation_offline_model.py": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+    "dp_placement_common.py": "2d77bf614262a55c2808174b576503e00afef7251d170172c6e0987773c6e6c2",
+    "dp_sweep_replay.py": "9ee20ec41add1951caca9f464516bee6f0da5cf55a84bedcd9e0d2ab33762310",
+    "dp_sweep_search.py": "501a646215db6acc4032d1048194b62a575ac1a807c4469bb48c731f09f4d7a3",
+    "projection_score_inputs.py": "3ed087796a7ffb14220ae2f29071e55450a99739351864a75a40ea396acf80cf",
+    "projection_scoring.py": "9e91ecf4bf0c002a47c2e7e7ce3e4ead4bc7eeceb5d10bd3c7a629f7f3d4b027"
+  },
+  "tokens": {
+    "test": {
+      "test_00.bin": "c8d5e6f95c7d8e67a96ab983dab3c928bb9cf45e79861fb171ebe2ee5e74b1ea",
+      "test_01.bin": "2589290d1177aae6883ea84c0cd6d1009c15f1c8131ed47ea3dfc43f28751c8a",
+      "test_02.bin": "aed57bf6ec1c385aabfc48c0d0c7ba7b9cbab450db37b21854170b235422f932",
+      "test_03.bin": "c662eb19eee048bd3409c036553fae3fa270cb15dfc524a6f36269e8b1a3c65c",
+      "test_04.bin": "68337d60954c5a6976c3747540757b16dba8469544928586a565df3239d36e3a",
+      "test_05.bin": "d7922733552a511bf2ce139e730cfccf066be79c80c3e60829b0a6c2222e4122",
+      "test_06.bin": "dbff52a7ca27f20d2b10877ea75d5e03f6a5eb9a78d209fe0570f75c72379fbb",
+      "test_07.bin": "92f4f703e382ad0f5688cdaa0cda943a5c7435a3ed9ee812bc853747dfbf9b69"
+    },
+    "validation": {
+      "validation_00.bin": "d242a9c16f7624a5cebd9343b9c918733ef8efaddd5793741ee3a4781fdd8406",
+      "validation_01.bin": "0aa3f60e3b0d9bdb975826e7613c9e55fe6440a3e90f74eca348498aa96761b1",
+      "validation_02.bin": "ff48fc1f7eb2ac1f422741be93d6e7ab7abe65964441b6a437ee3bc0c1437783",
+      "validation_03.bin": "6df5a963601d6ba620716007905fc045af2108cf891ade9d6b308cc8365eba11",
+      "validation_04.bin": "4fa65158f66335207e02511cf6ac0c47ef8f7d4d67b5d916da3e5149ef386c2c",
+      "validation_05.bin": "23112d996810a9b1f200d9f2fe90a72b693fb68698fee6bcc57e4cf78de658d0",
+      "validation_06.bin": "c5c789896be2a27c5a9c6d473ae630bd66303eb64b3c1f253b752dfa57f627dc",
+      "validation_07.bin": "3314c05f1e9fb6a0a827f8556584dfdc78cc4ea3bac23ee10347f7890437fd91"
+    }
+  }
+}

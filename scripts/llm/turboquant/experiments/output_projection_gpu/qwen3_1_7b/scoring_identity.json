@@ -1,0 +1,69 @@
+{
+  "baseline": {
+    "boundary": 19.774103541529648,
+    "ctf": 19.31355624075642,
+    "k4v4": 25.215271196109374
+  },
+  "cuda_source": {
+    "cuda_source": {
+      "data_manifest_sha256": "71525891042a8d2e34c512cb6d12ea90715b0c1ef0c241447e36a64fa6534921",
+      "evaluation_script_sha256": "bcc84509ea699de89e92e4a7b2d488a5df70a3d92067c3be13e3b94534b9f1c3",
+      "model_id": "qwen3_1_7b",
+      "model_scorer_sha256": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+      "plans_sha256": "819e9f240f8cd980423596de13952717846181defbd9b17144acf054326f79f5",
+      "runtime": {
+        "codec_sources_sha256": {
+          "qai_hub_models.models.templates.llm.turboquant.constants": "9df5ed87e38a8020b4d66a3e81128c01dd97b665fc5b4f96c342dfdbe4223460",
+          "qai_hub_models.models.templates.llm.turboquant.reference": "d25d667b64e04ec4ba87adb7438122a3c1385a4ab543699b6aaf825fbb41fb87",
+          "qai_hub_models.models.templates.llm.turboquant.structured_k8": "6e679696e64df6245e1ef0355e76f929c07611f87c9164064b92a41eda78a44f"
+        },
+        "cuda": "12.8",
+        "data_manifest_sha256": "db726e9ff1b32bc182e48dfc1e3c6cd6d92cb0f4edc833e768d794cff3b90810",
+        "device": "NVIDIA GeForce RTX 3090",
+        "previous_w4a16_identity_sha256": "0c9482b00798ec6167a033c75c7d1bb958e684a4725356395be1713b2dd703b7",
+        "prior_document_nll_sha256": "a16427cb6c623a7e47ef4b13c3eca87912920e4602a50d093984a8859e843132",
+        "prior_evaluation_sha256": "cf5dfcaf8d5218e5884d760f0a884778eef12bb3e0b61aafe6e79fb40978458a",
+        "scorer_sha256": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+        "torch": "2.10.0+cu128"
+      },
+      "source_document_scores_sha256": "4ae7efbaf45f3902d850a28b479fdc2d0f891e9ba3e7e7404af8708309d31ff3",
+      "source_evaluation_sha256": "575b96afb4f35b6a22ae89762496aadef550f78f5192e336250b77b5460dba5e"
+    },
+    "dp_identity": "edc1113205046d163eceb6c64ca429c8b80d5c9d85001d15cfb2cea8d5140765",
+    "verification_sha256": "ffbe164e4ffff56d4cff4f01a2e407d3942ca5b2acd00da4b362ccd7bfb037e4",
+    "windows_sha256": "741015fa1737b3f520e6575f6dbf2a0328f29caf9b918b04fb2ae1fac1814915"
+  },
+  "model": "qwen3_1_7b",
+  "original_sha256": "800319dd325ff6cef623d312ebce907227aeb975416eccc574c90d90db93ff10",
+  "plans_sha256": "4428a40b2a905b7b448b5673e781a67d57e6331a317da574a4c2dd20607fd3fb",
+  "scripts": {
+    "allocation_offline_model.py": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+    "dp_placement_common.py": "2d77bf614262a55c2808174b576503e00afef7251d170172c6e0987773c6e6c2",
+    "dp_sweep_replay.py": "9ee20ec41add1951caca9f464516bee6f0da5cf55a84bedcd9e0d2ab33762310",
+    "dp_sweep_search.py": "501a646215db6acc4032d1048194b62a575ac1a807c4469bb48c731f09f4d7a3",
+    "projection_score_inputs.py": "3ed087796a7ffb14220ae2f29071e55450a99739351864a75a40ea396acf80cf",
+    "projection_scoring.py": "9e91ecf4bf0c002a47c2e7e7ce3e4ead4bc7eeceb5d10bd3c7a629f7f3d4b027"
+  },
+  "tokens": {
+    "test": {
+      "test_00.bin": "8f50966afb3f4b5bad26c4fac63e094d62aed373765830bd74e57f544082d832",
+      "test_01.bin": "46992f095793b7db22a40488486d8bfda83a721dbc45689d3a46103d5bcc96ad",
+      "test_02.bin": "a8a06a9d88db7a51a072fd17f6ea9fc6b9daeab1bfa7afbeb5e2635bee4090c6",
+      "test_03.bin": "258d6b5d4c45f8e4195d3a860f5012eb8b64325626f92b0e733a0a7390071108",
+      "test_04.bin": "710708a603baeafe0bc66fb16b2343f226106ebe424f99221362814e1dc75df9",
+      "test_05.bin": "fc384e51a11d22f4c14e4e026093932b9564c1b51eb9663fe413122564d8cd85",
+      "test_06.bin": "024d86f7548d467a5b5368ac0a6ff03a5f9d0ab5eab8fbe5df8b46f804c374c3",
+      "test_07.bin": "a792c0300301a1eb60cd17411d6abb3bce5b7aba72d201fdb488497ae26a160e"
+    },
+    "validation": {
+      "validation_00.bin": "79a1eee137867a3edb2ab40190417ef24e9451337a1baa73935189d5ea1f05e4",
+      "validation_01.bin": "7b47b5d850e2c42f18d7fd183369ec28771f9f8365a0f61ba307d8224bfe953c",
+      "validation_02.bin": "5e316176f19c82d29c9f5bff3fa9e744257b756007a5931dc4daf2d7f872839e",
+      "validation_03.bin": "44e6e2e6fb10429cd13ad0d70318ac84321a792a4505e194961f9f9038bb1398",
+      "validation_04.bin": "f97cf977f9ad6ed65476a306b0e96429985c90d683f3e233a3442c7e94addf7a",
+      "validation_05.bin": "8cf5b1ae1e147499d4300330398119d26ede40eec80f0ca3c78d9695fa74e0d8",
+      "validation_06.bin": "198f3add57717dcef3545faf15e7b2d51098f77beb8fb0ff36ced505a703f482",
+      "validation_07.bin": "e355452746bfc84037b819883d798931eaf1413428c9902451d6b3c6e8fb3dbf"
+    }
+  }
+}
