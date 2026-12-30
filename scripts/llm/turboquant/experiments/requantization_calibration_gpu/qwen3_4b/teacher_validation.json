@@ -1,0 +1,26 @@
+{
+  "documents": [
+    "validation_00.bin",
+    "validation_01.bin",
+    "validation_02.bin",
+    "validation_03.bin",
+    "validation_04.bin",
+    "validation_05.bin",
+    "validation_06.bin",
+    "validation_07.bin"
+  ],
+  "identity": "3e90206051f3c47831ce9cb95320a0c7d168b40755a2a9ad74be03478e3d9ac1",
+  "logits": {
+    "validation_00.bin": "1755f0b9e1b92adb906bb74398e995c0c87bfdddfe43c6b16962c46a57a4717a",
+    "validation_01.bin": "cbe8eed00946b437c6b7970dcfd9c8f29c96e8203e6ee9ada3ad64649ce279f4",
+    "validation_02.bin": "54b8f7bb23b78c179a077c3ec8b29020642c5ccf9293fda9ae876261cdb92de0",
+    "validation_03.bin": "4f23e87f69df3f53fb233037efc3ed98de4d48e4405976529557662ec0f45741",
+    "validation_04.bin": "8a0d0b46180256cd5b775981e79f549f3af90baaff822db5e979dd7b84310376",
+    "validation_05.bin": "5388c8af6a5d98635c9ea0d891856de0c1490598f25d84cb9fa5b1d5098b762f",
+    "validation_06.bin": "dabd657bf7718dbc84df37a05fa2938743abebac87ef41fe92e722eec3b596a2",
+    "validation_07.bin": "6225c3d28adde44b6f55989fe2a5fdbf0d96d101841392a053d723204bbe504a"
+  },
+  "peak_bytes": 3550451712,
+  "seconds": 38.67013728013262,
+  "sha256": "0705f4861afc71912183bbb6a1be4fb9eb6ab50f554844b9bc9f3917d69fafeb"
+}

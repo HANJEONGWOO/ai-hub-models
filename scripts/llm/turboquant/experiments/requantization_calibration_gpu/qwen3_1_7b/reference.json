@@ -1,0 +1,12 @@
+{
+  "identity": "b841f5dd333584ea44b9c2476899fd49ae19de7cac9c6be03e9bb82f7ce117eb",
+  "manifest": "0c4cd4fa648179605b040f3c889963a9a8f3c06b7c23f0c6702e1b6a7a3612b5",
+  "reference": {
+    "reference_sha256": "888e42bc36a7489ffdfa4dd98638ff34118f0f80011f680515b7714053e31378"
+  },
+  "scripts": {
+    "rqcal_codec": "2106e28644c0185303bef8d3c421fdef7f0b7a6239eb09c8004ca708d5d646a6",
+    "rqcal_data": "6123b4c6123bddf64bf59649e7c926e8b359957a7c3815a4142bb92b2b0af017",
+    "rqcal_teacher": "cd0b593b124b5892ebf7612029694724235a0438e8e7f66a84b4d400aab18e90"
+  }
+}

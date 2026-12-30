@@ -1,0 +1,18 @@
+{
+  "documents": [
+    "test_00.bin",
+    "test_01.bin",
+    "test_02.bin",
+    "test_03.bin",
+    "test_04.bin",
+    "test_05.bin",
+    "test_06.bin",
+    "test_07.bin"
+  ],
+  "identity": "df546fc214666575c98c1a5df7b60ba824aaff45a396c8b09cbd48c17e4e968c",
+  "peak_bytes": 3550373376,
+  "prefix_s": 34.397680319845676,
+  "prefix_sha256": "4c0086d19f76bcf29934a7404e55f5ccc902ef4b88b8b70fb888dc227e414dd8",
+  "seconds": 36.65946473996155,
+  "sha256": "da4e26f32c1942d5322950b66c29bdcc266d12122cdc668ca15349c8fd108672"
+}

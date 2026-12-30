@@ -1,0 +1,26 @@
+{
+  "documents": [
+    "test_00.bin",
+    "test_01.bin",
+    "test_02.bin",
+    "test_03.bin",
+    "test_04.bin",
+    "test_05.bin",
+    "test_06.bin",
+    "test_07.bin"
+  ],
+  "identity": "a3ea47733009233fa19697be62830a7ee69726932872edef58d04f2f3138d2d5",
+  "logits": {
+    "test_00.bin": "95ee79e60b95325491f99f2487529805f0d75dbf938a6ce8746d870807ae3fb9",
+    "test_01.bin": "eee7719743180f30a2a936973d15cb1557c1a188acb0c1d9b0338c93b554a76d",
+    "test_02.bin": "c9bf333c7e3b5485133c6ef012e0d0ff56b69488c5c2cccaa35f1eb61c6019c9",
+    "test_03.bin": "67d9ff65452211a4590d766b85f928b5d053a0b2b82abc6de058ab9286c11361",
+    "test_04.bin": "0d09ee822fb36b0ff23283a2604a9f30656a6e74fff9bd9102852ff12c3337d1",
+    "test_05.bin": "b110bef391f6c713b5f56666223a27e797134762d2e3e804b8bf4e9869e53879",
+    "test_06.bin": "ce358378b61ee3f1f50eadc2783ebcbd5a58b53a0c35b41c70da4f27ca561db5",
+    "test_07.bin": "2174c8c5064e8630bd8e2dfd78f303a18a4fd0b96343a51870dcaa300a1c596e"
+  },
+  "peak_bytes": 3211442688,
+  "seconds": 21.37299785995856,
+  "sha256": "0d4fda9ed84a8fba085bc69af0c4a591c2ebcc2af5af0b274a00a117a9cf5a2e"
+}

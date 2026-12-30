@@ -1,0 +1,26 @@
+{
+  "documents": [
+    "calibration_00.bin",
+    "calibration_01.bin",
+    "calibration_02.bin",
+    "calibration_03.bin",
+    "calibration_04.bin",
+    "calibration_05.bin",
+    "calibration_06.bin",
+    "calibration_07.bin"
+  ],
+  "identity": "a3ea47733009233fa19697be62830a7ee69726932872edef58d04f2f3138d2d5",
+  "logits": {
+    "calibration_00.bin": "420f40742f7ecb1ffe5a94e6ada271e852126b4b3ba29127c82b4b89f924b1dd",
+    "calibration_01.bin": "78216e8d2bda50d2bd349e2cf9d5b293ed2b2c7034d92f3e418132c48e49072f",
+    "calibration_02.bin": "7889dd786ee4a9954a04ce9e2cf966d261be916245a4c89e4a55f9f430c9cd47",
+    "calibration_03.bin": "65c01bfdd7356faf12f5a573d95a5d3a6cccea77682306e2fcaf75b86a1b3841",
+    "calibration_04.bin": "970ab5bbfb02b1136396a93664450f45f84f2132b2615ca8662445456abec3da",
+    "calibration_05.bin": "891a27bf14ea29ccd8b96da3417b23b34a918d8f7cea7263f3ca653364050b6b",
+    "calibration_06.bin": "27092f837bdc609cac8649a27b71dfb6dca358a0a1d0bc7944c275d4f7cdb37f",
+    "calibration_07.bin": "4b07f8db98ee26f563fa1ea855d8b6e01d2643ac9c4bf60bebb223ece8aadb59"
+  },
+  "peak_bytes": 3211442688,
+  "seconds": 21.7326330000069,
+  "sha256": "576b4c099cf51d217e1808854429b3e11d118a4b42dcca341c0891bf3260f194"
+}

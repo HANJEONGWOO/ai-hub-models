@@ -1,0 +1,19 @@
+{
+  "documents": [
+    "calibration_00.bin",
+    "calibration_01.bin",
+    "calibration_02.bin",
+    "calibration_03.bin",
+    "calibration_04.bin",
+    "calibration_05.bin",
+    "calibration_06.bin",
+    "calibration_07.bin",
+    "mutated"
+  ],
+  "identity": "df546fc214666575c98c1a5df7b60ba824aaff45a396c8b09cbd48c17e4e968c",
+  "peak_bytes": 3560859136,
+  "prefix_s": 36.00762534001842,
+  "prefix_sha256": "338d166c950653fe019427099690fd9a8770e552fd1da2883d96e776457ae8ad",
+  "seconds": 38.67252498003654,
+  "sha256": "6c7eb224a6db0ea4a21356292936f4b1f507668f89984845437855da73fa8037"
+}

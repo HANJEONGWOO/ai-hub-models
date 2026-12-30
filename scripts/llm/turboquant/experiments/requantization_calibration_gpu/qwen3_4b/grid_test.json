@@ -1,0 +1,28 @@
+{
+  "audit": {},
+  "baseline": "e5e21b6c2b863dbe381f5291f6f00bdee57ad462cfec93f294b21088e8900ff7",
+  "documents": [
+    "test_00.bin",
+    "test_01.bin",
+    "test_02.bin",
+    "test_03.bin",
+    "test_04.bin",
+    "test_05.bin",
+    "test_06.bin",
+    "test_07.bin"
+  ],
+  "forward_count": 720,
+  "identity": "789f418f837ae9634958316d9d3e5f468e59771c87e0f3846887247590224b4f",
+  "raw": {
+    "test_00.bin": "ccdf74e22ce7a5499a93bf41e3f5a69da21dd54de864d2dda0915fd2a45df204",
+    "test_01.bin": "e1b8985c41c62eb49bf0c10feec7359088c95584915d17681dbc64b91adc2399",
+    "test_02.bin": "6b9c800bb6494d7bce0915d3c77e14c5b13346e5bb44368e3c6d982ef2c2649e",
+    "test_03.bin": "b93679f9dfe7b3c1b83920c429b1695b15b89c2795d9e5e3d41c97f01e10a82d",
+    "test_04.bin": "ca857c994b2b45fa833419daa85e1bb5586e9c1e19a9caf98efa12bc3df1e4aa",
+    "test_05.bin": "be98cd212a74194e7e1a50604e38abec35f1687d74344a68070f45638f33853b",
+    "test_06.bin": "c6bc410a01fdc8817ae3356c6a44c3040fe24017463137f2eb7d9e20bd683eaa",
+    "test_07.bin": "3021aa62706614469257badd2be0f329b2468e9e8f1295f02a605a242953e6ce"
+  },
+  "sha256": "159906eb5229a640349b1cdeaaa21044fed3be3e8d0aca84597b3d24c47ff57b",
+  "vocab": 151936
+}

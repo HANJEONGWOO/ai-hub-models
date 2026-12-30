@@ -1,0 +1,73 @@
+{
+  "ar": 128,
+  "attention": "mean of two local layer SSE/energy ratios per document",
+  "base": "d53fe0045e35188ff50b519f6e2456a281a5fbb5",
+  "calibration_documents": 8,
+  "cl": 1024,
+  "data": "0c4cd4fa648179605b040f3c889963a9a8f3c06b7c23f0c6702e1b6a7a3612b5",
+  "ddof": 0,
+  "diagnostics": [
+    "key_index_change",
+    "value_index_change",
+    "key_scale_change",
+    "value_scale_change",
+    "key_mse",
+    "value_mse"
+  ],
+  "grid_percent": [
+    -4,
+    -2,
+    0,
+    2,
+    4
+  ],
+  "identity": "df546fc214666575c98c1a5df7b60ba824aaff45a396c8b09cbd48c17e4e968c",
+  "kv_bits_per_scalar": 4,
+  "metric_axes": [
+    "alpha",
+    "beta",
+    "path",
+    "metric",
+    "target"
+  ],
+  "metrics": [
+    "forward_kl",
+    "nll"
+  ],
+  "model": "qwen3_4b",
+  "paths": [
+    "d0f",
+    "d1f",
+    "d0q",
+    "d1q"
+  ],
+  "precision": "W4A16",
+  "probe": [
+    4,
+    -4
+  ],
+  "scored_tokens": 1023,
+  "scripts": {
+    "allocation_offline_model": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+    "cfkv_attention": "4cfc73d24089bda7ccad4e487f6f808e2379c982124a7c4ba54aa5c2421395f7",
+    "jkq_replay": "b58bd3b2b61d8fd2c5d4ca8184465b2f8ba96edff49df21308e9a5ed05fe6db2",
+    "rqcal_codec": "2106e28644c0185303bef8d3c421fdef7f0b7a6239eb09c8004ca708d5d646a6",
+    "rqcal_data": "6123b4c6123bddf64bf59649e7c926e8b359957a7c3815a4142bb92b2b0af017",
+    "rqcal_measure": "ce9484b95f1b0d25281985e33f4ae2a9cb36487db4512d8f8059027025843004",
+    "rqcal_prefix": "7667eec39a6b45732664999bb2a910d9c5229b7d3da48a19205c28b711cf0278",
+    "rqcal_replay": "fef7ce47929f9460e913610679351d5c94044d6b19cbbb35980794f9cfee2fdc",
+    "rqcal_stats": "652cb20603ab02a149ab0b4c287e9a5e76e31387e2c98347aef25e29c644de7b",
+    "rqcal_teacher": "cd0b593b124b5892ebf7612029694724235a0438e8e7f66a84b4d400aab18e90",
+    "tree_replay": "7dcfa85080568edda8cc4bb03fc3af1a048d418a47296afcb3d1280092d06b29",
+    "value_centroid_codec": "37aa146587c8229defb309c53891c6e975f9485d445c187ee460c0908a6ce156"
+  },
+  "teacher": "3e90206051f3c47831ce9cb95320a0c7d168b40755a2a9ad74be03478e3d9ac1",
+  "teacher_splits": {
+    "calibration": "ba4ba8ba1ab7fd33b0eab68f17bff63ff612011586dd074bc43d8fed67351b8e",
+    "heldout": "15631f4169d0b711da255e002f17a28df316d80aadfb21f603fa8eeec5e8b143",
+    "test": "1ff2de0cbfe7389bc12b580f24144c9bca4ce334f216f1519c354366a920bc45",
+    "validation": "6384511f571e207ecde3a24f67689f3c68ae63e4c793b94e7b8f4ef0b0afc381"
+  },
+  "tile": 256,
+  "weight": 0.3779644730092272
+}

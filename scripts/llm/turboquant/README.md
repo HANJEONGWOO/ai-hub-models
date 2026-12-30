@@ -10,6 +10,13 @@ Developer tools for the opt-in TurboQuant KV-cache codec in
 and current results are in
 [`tutorials/llm/turboquant_design.md`](../../../tutorials/llm/turboquant_design.md).
 
+## Requantization-aware counterfactual calibration (2026-12-30)
+
+The [two-layer Qwen3 GPU experiment](experiments/requantization_calibration_gpu/README.md)
+compares six ways of selecting value decoder gains. It separates FP16 and
+quantized last-layer histories and evaluates all 25 gain pairs on a common
+32-document holdout alongside the original splits.
+
 ## Counterfactual first-key protection (2026-12-30)
 
 The [Qwen3 phase 1 GPU study](experiments/counterfactual_kv_gpu/README.md)

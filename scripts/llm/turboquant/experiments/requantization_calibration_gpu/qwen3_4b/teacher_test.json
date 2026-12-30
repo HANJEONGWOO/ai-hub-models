@@ -1,0 +1,26 @@
+{
+  "documents": [
+    "test_00.bin",
+    "test_01.bin",
+    "test_02.bin",
+    "test_03.bin",
+    "test_04.bin",
+    "test_05.bin",
+    "test_06.bin",
+    "test_07.bin"
+  ],
+  "identity": "3e90206051f3c47831ce9cb95320a0c7d168b40755a2a9ad74be03478e3d9ac1",
+  "logits": {
+    "test_00.bin": "9d7cdf06a4928d889d6f1702c8dabde2fdd347380b057b7bb96ef5d9b853b454",
+    "test_01.bin": "ba5198f777e71c764b7e9a3a0f09af110dcc79bdc7dbe73e8680c37b006372de",
+    "test_02.bin": "4fb50072a98cc2c99c8acfb3c7f49b22c129dc8531d0be22ec993028e65e5b24",
+    "test_03.bin": "df9004678318238fabf229b444ac6c7497ed5098e14c07e34e7d923b4ca187e4",
+    "test_04.bin": "f3c1c60655b2e05068ec17e6105bb6b8939338393852b5155e3594977aa42b93",
+    "test_05.bin": "6b6ee51057e31b7d5a67cecdff1b89510545941b0b617cd96bfcd92cd57a4992",
+    "test_06.bin": "185ee2b743a6376d4c8d2fc4cc0940fdac59f58886effbfb20e92e65ada58b59",
+    "test_07.bin": "f621e16712784e097ec95e94e50b67348854e615bf3939c13635dea32b4d3777"
+  },
+  "peak_bytes": 3550451712,
+  "seconds": 39.32843940006569,
+  "sha256": "d049112ba60949d44105b55bb8afde742077d519ede60b69edaa3865137e305d"
+}

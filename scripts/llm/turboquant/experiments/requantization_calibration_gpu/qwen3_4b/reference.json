@@ -1,0 +1,21 @@
+{
+  "identity": "df546fc214666575c98c1a5df7b60ba824aaff45a396c8b09cbd48c17e4e968c",
+  "manifest": "0c4cd4fa648179605b040f3c889963a9a8f3c06b7c23f0c6702e1b6a7a3612b5",
+  "reference": {
+    "architecture": {
+      "head_dim": 128,
+      "hidden_size": 2560,
+      "model_type": "qwen3",
+      "num_attention_heads": 32,
+      "num_hidden_layers": 36,
+      "num_key_value_heads": 8,
+      "vocab_size": 151936
+    },
+    "reference_sha256": "221451ccca24654f837d43293c17767c23c967692c000dc5c7c604f60b104428"
+  },
+  "scripts": {
+    "rqcal_codec": "2106e28644c0185303bef8d3c421fdef7f0b7a6239eb09c8004ca708d5d646a6",
+    "rqcal_data": "6123b4c6123bddf64bf59649e7c926e8b359957a7c3815a4142bb92b2b0af017",
+    "rqcal_teacher": "cd0b593b124b5892ebf7612029694724235a0438e8e7f66a84b4d400aab18e90"
+  }
+}

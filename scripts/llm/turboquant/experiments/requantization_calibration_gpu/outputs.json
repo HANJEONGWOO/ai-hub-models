@@ -1,0 +1,33 @@
+{
+  "data": "0c4cd4fa648179605b040f3c889963a9a8f3c06b7c23f0c6702e1b6a7a3612b5",
+  "figures": {
+    "generalization.png": "80ea871e4b28cc872347aaeabbbc8e4d7e2b250447183965ede07130960bd058",
+    "generalization_nll.png": "04afbcb41cb4838c0f0a7ef9b54e16a2a6e47880803e46ea0e10f036fc239538",
+    "heatmap_calibration.png": "ee4ce0f2bf688322febe64869ba642eb6a111fdb3c3212fbd6ae2977d34c2785",
+    "heatmap_heldout.png": "8f5f15146894a684de9c0b8bcc0e019ee2c93f6e4d4a697792fc825aa33becd9",
+    "heatmap_test.png": "fa3b7fda3afb905c0f75092ce05e2b99b0ac052ecc4eabe33b71d47efa059971",
+    "heatmap_validation.png": "417b956e634d1aa9a24225d590f8c5caaa0d67892f3d9fb02e910de1c753bd4d",
+    "history.png": "b59fe49ca29d44595c4095b95435ed7b72a06ebd1d6e5b5592d93cdb986e51af"
+  },
+  "runs": {
+    "qwen3_1_7b": "dff42475fd6c1ae62ad3a9a9c6c534f04a1fe5f71bf4b96b01610181986ebe99",
+    "qwen3_4b": "89d033539b84fb6770c3ee22f804b7d5f6d82951cf1c86b3d4060f189ed75d77"
+  },
+  "tables": {
+    "candidates": "426b8646bd41f32f2f029951a8d0f74aaf33d49feb2dd930b12a9024f09dc0fd",
+    "checks": "af2c889f8dd71421fa9753edace7e9fb3dbb3010a4d3562465983fb2cd472210",
+    "correlations": "ea3ad6850362b1a590784385e8b3805525800efc4f0a2ca859cb62be0d5c77a1",
+    "documents": "0943471f6ce93d2b492f448f321c72c1abca5ed6a48271e55d1ddd02e732a971",
+    "effects": "60c2a21b73c2166f15192324b6f0d70ff015fba7151dfaf8918845185a51e49f",
+    "execution": "69741e83e4581bf153bcd498ed6fadda4e74bc8912950d3ecd4d18cfd17b195c",
+    "generalization": "78f9185675c195f06fb6d91e45de35e746a9caf4b5e613a9273f230a4fe3da32",
+    "history_intervals": "5fb05aad5d2d30d6a721fbb74cb3ddbe6995ffab14c0a2d7e77cc17047ff4e8b",
+    "kv": "5df7a2ec2e87df9187be028cf471e625160d2683a86b4e08b72540c480b3a484",
+    "kv_documents": "ff088026000fac2fe55b1935ca361156c46355476b2cf39a69edf4662e6d2fd7",
+    "lut": "5d34fea9443b597d7a0469cdfa6ca4c9fdbdae89450a4e136d561e80e82debca",
+    "paired": "ee5460b642e5a93094bf5922b601228f2b336f74fcb1b54b8c99096417dd3589",
+    "path_documents": "3861dd19211421e7c9f4132c783ea868edbd6638062549d00894abfc8b4f48de",
+    "reversals": "8c1345c4054c31cb4cb40fa50c3c3a3e72f867492bd02fdf674812bab01e49b4",
+    "summary": "92d9bc1e37ab32639478672fc621255668c970d7ee7c175e773c3b41241e6a1c"
+  }
+}

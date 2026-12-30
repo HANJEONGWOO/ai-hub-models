@@ -1,0 +1,43 @@
+{
+  "audit": {
+    "future": {
+      "cut": 191,
+      "earlier_outputs_equal": true,
+      "peak_bytes": 3723122688,
+      "seconds": 1.3356502200476825
+    },
+    "independent": {
+      "alpha": 4,
+      "beta": -4,
+      "identical_nll": 1023,
+      "logits_sha256": "c010cce003dbb5fad10b9892aaa1b9ec04eaef965ecb866b397f758684214156",
+      "peak_bytes": 4792690176,
+      "seconds": 4.029893280006945
+    }
+  },
+  "baseline": "eae0903ffde21b8d339a750e5a227e0b9f3274696a50c8b2783bfa784b8d1075",
+  "documents": [
+    "calibration_00.bin",
+    "calibration_01.bin",
+    "calibration_02.bin",
+    "calibration_03.bin",
+    "calibration_04.bin",
+    "calibration_05.bin",
+    "calibration_06.bin",
+    "calibration_07.bin"
+  ],
+  "forward_count": 730,
+  "identity": "b5bf212649a6512105ab85761433a7661bb97225bc2683d4b80fadb4fe2100e4",
+  "raw": {
+    "calibration_00.bin": "548a87a69f134c875a98b397f8886e425f734e3aca7d9623102dfeff208e3186",
+    "calibration_01.bin": "a9ce565596fa49bb64d6a6a07231a1f071e4af8d7e6ce05b3eca0eb06c6cc08c",
+    "calibration_02.bin": "559bf6efaa9c43bcac09d19346f57805c3cbb02256c728a408705e6309d12523",
+    "calibration_03.bin": "ce46f590209e232871a5a1f5cec879cf7260aeb4b21292ee0bd73fc9b566c453",
+    "calibration_04.bin": "26d363676d29f9c432911251baccf4ed49a8e29e2410c5195b92ac866fbcc111",
+    "calibration_05.bin": "c5a9b2e412425b8ba4a6476f5bd3a4cdd966efebf57528a32424cdc8e9d51e6c",
+    "calibration_06.bin": "b3d79333e92a875f0ee8b4ee14b2e9ad729c1a6ba700760d78adc41f4a0bc2b3",
+    "calibration_07.bin": "71d81bc9eaf4348add4cc2fdfc595cb02001d7d2cd9cad4f818938f10be22e05"
+  },
+  "sha256": "e1eb5d143dcfa0fa34ccc3aa3ea2403d83fd222ba4e97e29b5467b29b4061470",
+  "vocab": 151936
+}
