@@ -1,0 +1,3 @@
+model,document,probes,same_policy,unchanged_hidden_rows,unchanged_nll_count,unchanged_feature_rows,seconds,peak_bytes,model_loading_seconds
+qwen3_1_7b,calibration_00.bin,0 127 128 255 256 1022,L00 L11,191,190,191,44.07284340006299,3278586368,43.71941655012779
+qwen3_4b,calibration_00.bin,0 127 128 255 256 1022,L00 L11,191,190,191,86.78848761017434,3634398720,95.01589475991204

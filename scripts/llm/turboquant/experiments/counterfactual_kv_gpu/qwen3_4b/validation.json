@@ -1,0 +1,18 @@
+{
+  "documents": [
+    "validation_00.bin",
+    "validation_01.bin",
+    "validation_02.bin",
+    "validation_03.bin",
+    "validation_04.bin",
+    "validation_05.bin",
+    "validation_06.bin",
+    "validation_07.bin"
+  ],
+  "features_sha256": "b8a8f87399fe357678a8ce2f3168e03c33f49c31bb24c323e5279845bcc74486",
+  "identity": "303562842c500507f9d88974cd32947d698a7562109c54d70de9288c7dbf5ab1",
+  "peak_bytes": 3854525952,
+  "seconds": 123.31870326003991,
+  "sha256": "47fb4179f8bd659b12ef20f15795adb6885887057f06615ab8b24843c2687f07",
+  "validation_check": "52cc4f2783908fc4cc0fc7ea73d42ba085407e5081933233d4b12bb158c4afa0"
+}

@@ -1,0 +1,15 @@
+{
+  "hashes": {
+    "calibration.json": "045a3b9560023daf46debe5c389ccc19412d00429f7aa8dc3eb089cde934d832",
+    "calibration_features.json": "bde28079e4bb2957d6b00151fd3933bf1969d77845f7a7400d571c5317399b25",
+    "controls.json": "3146ee4a3beeb546d19a01e0e4fdb1cbb6255a7a5f1401096aac95e3a57c9adc",
+    "identity.json": "b053034918deef3633445ce3f97a8121a9819b5fff6327064be49dad67ad0e2c",
+    "probe.json": "52cc4f2783908fc4cc0fc7ea73d42ba085407e5081933233d4b12bb158c4afa0",
+    "protocol.json": "303562842c500507f9d88974cd32947d698a7562109c54d70de9288c7dbf5ab1",
+    "test.json": "952a629c3e05ffe9effbfacd84b2c821903b04dc92094d8257f36820eeebf7b6",
+    "test_features.json": "37481421b94f510a015b145aa1f5037c25b83b2d2faa2e0050bfabcdb540fb5d",
+    "validation.json": "b9716a98dea45ec2ff182a11aa609f4809c97876627a02bb64caea594499f265",
+    "validation_features.json": "b8a8f87399fe357678a8ce2f3168e03c33f49c31bb24c323e5279845bcc74486"
+  },
+  "model": "qwen3_4b"
+}

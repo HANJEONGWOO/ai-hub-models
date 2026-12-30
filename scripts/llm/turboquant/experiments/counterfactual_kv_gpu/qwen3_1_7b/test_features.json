@@ -1,0 +1,14 @@
+{
+  "documents": [
+    "test_00.bin",
+    "test_01.bin",
+    "test_02.bin",
+    "test_03.bin",
+    "test_04.bin",
+    "test_05.bin",
+    "test_06.bin",
+    "test_07.bin"
+  ],
+  "identity": "92ff12b1227f360f860facd03c72e93eea8d7505e9ecda4977e633445b3cf500",
+  "sha256": "c3123995e94fe0c4b43a3d7708ca1e84f820a807092f449390731fbebb6d2cdf"
+}

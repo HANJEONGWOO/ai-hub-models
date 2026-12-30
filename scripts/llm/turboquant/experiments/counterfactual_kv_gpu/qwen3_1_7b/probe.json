@@ -1,0 +1,25 @@
+{
+  "documents": [
+    "calibration_00.bin"
+  ],
+  "exact_prefix_features": 191,
+  "exact_prefix_hidden": 191,
+  "exact_prefix_losses": 190,
+  "exact_same_policy": [
+    "L00",
+    "L11"
+  ],
+  "exact_single_queries": [
+    0,
+    127,
+    128,
+    255,
+    256,
+    1022
+  ],
+  "identity": "92ff12b1227f360f860facd03c72e93eea8d7505e9ecda4977e633445b3cf500",
+  "loading_seconds": 43.71941655012779,
+  "peak_bytes": 3278586368,
+  "seconds": 44.07284340006299,
+  "sha256": "2f2d2bb9fb193f4d6477db6aa247faadc88915f22150cad7b04937bb454e0266"
+}

@@ -1,0 +1,14 @@
+{
+  "documents": [
+    "calibration_00.bin",
+    "calibration_01.bin",
+    "calibration_02.bin",
+    "calibration_03.bin",
+    "calibration_04.bin",
+    "calibration_05.bin",
+    "calibration_06.bin",
+    "calibration_07.bin"
+  ],
+  "identity": "92ff12b1227f360f860facd03c72e93eea8d7505e9ecda4977e633445b3cf500",
+  "sha256": "22e9febcf034d60ec5336c765f115b9755eb5d0c1029985b14ff541a90309596"
+}

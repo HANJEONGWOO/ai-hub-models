@@ -1,0 +1,15 @@
+{
+  "hashes": {
+    "calibration.json": "8ae2c3a5368056bad48cf0ed891b84decf740e9d91f642c939c4ba7d217334de",
+    "calibration_features.json": "4e8cf8025380c290322a9bbdbdf2a238244a7e48082b26978861b9da39377786",
+    "controls.json": "cf7089612e0b073344223efe681482edc1b70258103e90aa6f82b312a6340c07",
+    "identity.json": "93c4de457ce01f270d2e8048473cdfd8547e9c4ac21bb412bf865be6042b81d8",
+    "probe.json": "99c541a14a518eede065ac060221353e18ea85019ea91623b347d1b3a96c624e",
+    "protocol.json": "92ff12b1227f360f860facd03c72e93eea8d7505e9ecda4977e633445b3cf500",
+    "test.json": "e1ad7de5ecb44d4a8601ea9e2ec644383539805accc455320a1af40742d5f9cb",
+    "test_features.json": "65d090e8f197e7de17ad935ddd837c3daee31e7b32f5e95cf73a8d03e492e592",
+    "validation.json": "e19a8e229597ac2bef87c1242806c84a4e70c5cf31a2830121a2b925b0407a39",
+    "validation_features.json": "16d21e9aea1fba41a8818a8a5c43ff55df93264f9013ddc29699c0b9d6233c7a"
+  },
+  "model": "qwen3_1_7b"
+}

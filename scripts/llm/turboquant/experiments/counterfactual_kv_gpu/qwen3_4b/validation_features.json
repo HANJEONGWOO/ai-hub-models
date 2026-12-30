@@ -1,0 +1,14 @@
+{
+  "documents": [
+    "validation_00.bin",
+    "validation_01.bin",
+    "validation_02.bin",
+    "validation_03.bin",
+    "validation_04.bin",
+    "validation_05.bin",
+    "validation_06.bin",
+    "validation_07.bin"
+  ],
+  "identity": "303562842c500507f9d88974cd32947d698a7562109c54d70de9288c7dbf5ab1",
+  "sha256": "486d8bdbf9c1ffa9b26034377d4cd75b79b0c27786f17de95b0a6f68f5aab021"
+}

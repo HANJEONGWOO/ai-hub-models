@@ -10,6 +10,13 @@ Developer tools for the opt-in TurboQuant KV-cache codec in
 and current results are in
 [`tutorials/llm/turboquant_design.md`](../../../tutorials/llm/turboquant_design.md).
 
+## Counterfactual first-key protection (2026-12-30)
+
+The [Qwen3 phase 1 GPU study](experiments/counterfactual_kv_gpu/README.md)
+separates the effect of protecting the first key on the current query from
+changes propagated through earlier tokens. It includes query-level diagnostics,
+causal checks, and the local oracle estimates for both models.
+
 ## Joint Key Quantization at fixed K4 placements (2026-12-30)
 
 The [Qwen3-1.7B and 4B GPU experiment](experiments/joint_key_quantization_gpu/README.md)

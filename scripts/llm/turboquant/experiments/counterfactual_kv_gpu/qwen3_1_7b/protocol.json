@@ -1,0 +1,41 @@
+{
+  "base_commit": "4092c830d64477a0e6d91a28bab88cd3199df2d9",
+  "controls": "cf7089612e0b073344223efe681482edc1b70258103e90aa6f82b312a6340c07",
+  "features": [
+    "score_error",
+    "abs_score_error",
+    "attention_mass",
+    "mass_delta",
+    "sensitivity"
+  ],
+  "first_k4": 8,
+  "lambdas": [
+    0,
+    0.5,
+    1
+  ],
+  "model": "qwen3_1_7b",
+  "mutate": 191,
+  "paths": [
+    "L00",
+    "L01",
+    "L10",
+    "L11"
+  ],
+  "primary": 1,
+  "probes": [
+    0,
+    127,
+    128,
+    255,
+    256,
+    1022
+  ],
+  "scripts": {
+    "cfkv_attention": "4cfc73d24089bda7ccad4e487f6f808e2379c982124a7c4ba54aa5c2421395f7",
+    "cfkv_measure": "02554b5516b4fc5e411c02cc29d62ec44c6db338bb3bbdf3e35eca396cf129a7",
+    "cfkv_replay": "2fb5416c310df4956378bc4c18d69352e4cbe9bb1490b01e5295a790678c4930",
+    "cfkv_stats": "a4abc76ed81d72e6bf586546c06573e11977ad1379447ecd028ebb22197ac6da",
+    "local_kv_attention_scores": "05a3408116cb7e338f0fab607b4161b36310ebea87950edbe5971bb84f597752"
+  }
+}
