@@ -1,0 +1,485 @@
+{
+  "baseline_ppl": 19.31355624075642,
+  "cuda": "12.8",
+  "device": "NVIDIA GeForce RTX 3090",
+  "model": "qwen3_1_7b",
+  "plan": {
+    "bits": [
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "cache_bytes": 30277632,
+    "config_hash": "fd345c51fb51e299483c545ff4ea0efd7da3f33da69b3c18f458cb8ebc4bfb1d",
+    "k8_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10
+    ],
+    "k_mean": 5.285714285714286,
+    "v4_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      26
+    ],
+    "v_mean": 2.7142857142857144
+  },
+  "prior_sha256": "169d1f748a5377619531232dc9487e85e4fbe1d827601f234d5b0f80d2da814e",
+  "runtime": {
+    "cuda_source": {
+      "data_manifest_sha256": "71525891042a8d2e34c512cb6d12ea90715b0c1ef0c241447e36a64fa6534921",
+      "evaluation_script_sha256": "bcc84509ea699de89e92e4a7b2d488a5df70a3d92067c3be13e3b94534b9f1c3",
+      "model_id": "qwen3_1_7b",
+      "model_scorer_sha256": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+      "plans_sha256": "819e9f240f8cd980423596de13952717846181defbd9b17144acf054326f79f5",
+      "runtime": {
+        "codec_sources_sha256": {
+          "qai_hub_models.models.templates.llm.turboquant.constants": "9df5ed87e38a8020b4d66a3e81128c01dd97b665fc5b4f96c342dfdbe4223460",
+          "qai_hub_models.models.templates.llm.turboquant.reference": "d25d667b64e04ec4ba87adb7438122a3c1385a4ab543699b6aaf825fbb41fb87",
+          "qai_hub_models.models.templates.llm.turboquant.structured_k8": "6e679696e64df6245e1ef0355e76f929c07611f87c9164064b92a41eda78a44f"
+        },
+        "cuda": "12.8",
+        "data_manifest_sha256": "db726e9ff1b32bc182e48dfc1e3c6cd6d92cb0f4edc833e768d794cff3b90810",
+        "device": "NVIDIA GeForce RTX 3090",
+        "previous_w4a16_identity_sha256": "0c9482b00798ec6167a033c75c7d1bb958e684a4725356395be1713b2dd703b7",
+        "prior_document_nll_sha256": "a16427cb6c623a7e47ef4b13c3eca87912920e4602a50d093984a8859e843132",
+        "prior_evaluation_sha256": "cf5dfcaf8d5218e5884d760f0a884778eef12bb3e0b61aafe6e79fb40978458a",
+        "scorer_sha256": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+        "torch": "2.10.0+cu128"
+      },
+      "source_document_scores_sha256": "4ae7efbaf45f3902d850a28b479fdc2d0f891e9ba3e7e7404af8708309d31ff3",
+      "source_evaluation_sha256": "575b96afb4f35b6a22ae89762496aadef550f78f5192e336250b77b5460dba5e"
+    },
+    "dp_identity": "edc1113205046d163eceb6c64ca429c8b80d5c9d85001d15cfb2cea8d5140765",
+    "verification_sha256": "ffbe164e4ffff56d4cff4f01a2e407d3942ca5b2acd00da4b362ccd7bfb037e4",
+    "windows_sha256": "741015fa1737b3f520e6575f6dbf2a0328f29caf9b918b04fb2ae1fac1814915"
+  },
+  "scripts": {
+    "allocation_offline_model": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+    "dp_placement_inputs": "ffbe164e4ffff56d4cff4f01a2e407d3942ca5b2acd00da4b362ccd7bfb037e4",
+    "dp_sweep_replay": "9ee20ec41add1951caca9f464516bee6f0da5cf55a84bedcd9e0d2ab33762310",
+    "kvef_baseline": "49f7fbee00515828d65f008e973a720f0ca36e7c11eaf634902801483608b495",
+    "kvef_inputs": "172932d6abff1aa5174b0dc56cecbea25779a6e556704f0b6c25f51cfeca578b",
+    "projection_scoring": "9e91ecf4bf0c002a47c2e7e7ce3e4ead4bc7eeceb5d10bd3c7a629f7f3d4b027",
+    "tree_replay": "7dcfa85080568edda8cc4bb03fc3af1a048d418a47296afcb3d1280092d06b29"
+  },
+  "torch": "2.10.0+cu128",
+  "windows": {
+    "calibration": [
+      {
+        "canonical_title": "rocky mountain horse",
+        "document_sha256": "c71975ad41a7ef166d7da6e9b1c3cc77a63bf6091572f5ffac1b9ddabfe1971d",
+        "document_tokens": 1593,
+        "file": "calibration_00.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Rocky Mountain Horse =",
+        "tokens": 1024,
+        "tokens_sha256": "7c678f92116bd2f2c6438ae371a1b9a318f9dfc8fa2f017cc68ca38c15424fe9"
+      },
+      {
+        "canonical_title": "u2 concert in sarajevo",
+        "document_sha256": "922ea9fbb607e5c5408b1898c589d9b868df0d68802cfe4bcc6c854cd7179291",
+        "document_tokens": 5771,
+        "file": "calibration_01.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= U2 concert in Sarajevo =",
+        "tokens": 1024,
+        "tokens_sha256": "d15a2428e78df63f16102e08c469851395eeb0ff011fb66cdb32a25159ed2e97"
+      },
+      {
+        "canonical_title": "art ross",
+        "document_sha256": "687f272d13f9eab33047460b7f6231d44e833995481e42ebd008ff12b664dcd3",
+        "document_tokens": 5255,
+        "file": "calibration_02.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Art Ross =",
+        "tokens": 1024,
+        "tokens_sha256": "3bf61d0b0a8309d886be0aabcdb599da872f0eb9e73fc3bde2a43e9869e39f84"
+      },
+      {
+        "canonical_title": "hoyt wilhelm",
+        "document_sha256": "4d8f2be4d276ff70b88fd63bbb3c3ecef65b89388286669f4c7743978e8f090d",
+        "document_tokens": 4383,
+        "file": "calibration_03.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Hoyt Wilhelm =",
+        "tokens": 1024,
+        "tokens_sha256": "033d9eea1619bf4e35d3f1a8619b7ee75b72ac36ee8999f4182edc1d2b603b65"
+      },
+      {
+        "canonical_title": "edward creutz",
+        "document_sha256": "b8b418aae2ff1b494379eada8b4a4f89ec638fd7b2aa8cdbbb1427684110fc27",
+        "document_tokens": 3223,
+        "file": "calibration_04.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Edward Creutz =",
+        "tokens": 1024,
+        "tokens_sha256": "b6f702855f52fb08e3eabba42efb806f1bb8ba035cfe8907bef783e96fc55171"
+      },
+      {
+        "canonical_title": "brandon minor",
+        "document_sha256": "cceb3c1664dba99626d320f0c048ac94e70c69eab496d095482db954fccccda5",
+        "document_tokens": 2644,
+        "file": "calibration_05.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Brandon Minor =",
+        "tokens": 1024,
+        "tokens_sha256": "29f6ac18c3ee841242890a912d150a527d3cbd0ae00cfa7bfabcf9f7c389372a"
+      },
+      {
+        "canonical_title": "boy @-@ scoutz ' n the hood",
+        "document_sha256": "c5c913f6bfeece79c6b448311f9afbe023d498d75dcb09512ddb328fed39bb09",
+        "document_tokens": 2289,
+        "file": "calibration_06.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Boy @-@ Scoutz ' n the Hood =",
+        "tokens": 1024,
+        "tokens_sha256": "441d6fcc3c142490c2b0af87554c8f70648ab8047decff29c02baa54f76989d1"
+      },
+      {
+        "canonical_title": "residence of the united states ambassador to the united nations",
+        "document_sha256": "e9f28d68ec65155080437d7f2c7b2de9204be9b2ff314407ef4b18b3f1e79172",
+        "document_tokens": 1074,
+        "file": "calibration_07.bin",
+        "official_split": "train",
+        "offset": 50,
+        "scored_tokens": 1023,
+        "title": "= Residence of the United States Ambassador to the United Nations =",
+        "tokens": 1024,
+        "tokens_sha256": "bb70a2b4111defc1b6f38f602e52bbd114fcb25c08e3c98d53f9798f4ec6b974"
+      }
+    ],
+    "test": [
+      {
+        "canonical_title": "uss o 'brien ( dd @-@ 51 )",
+        "document_sha256": "e29f96d2d3c947533ee9a1a2e9bd8a9bf904009211d26bb9c3b20929187b057b",
+        "document_tokens": 2157,
+        "file": "test_00.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= USS O 'Brien ( DD @-@ 51 ) =",
+        "tokens": 1024,
+        "tokens_sha256": "8f50966afb3f4b5bad26c4fac63e094d62aed373765830bd74e57f544082d832"
+      },
+      {
+        "canonical_title": "the amps",
+        "document_sha256": "fb35ed8193b9289ca2379113e4281024c4ff6f34cc6a51b8d6a13c790b0c3737",
+        "document_tokens": 1827,
+        "file": "test_01.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= The Amps =",
+        "tokens": 1024,
+        "tokens_sha256": "46992f095793b7db22a40488486d8bfda83a721dbc45689d3a46103d5bcc96ad"
+      },
+      {
+        "canonical_title": "burns ' heir",
+        "document_sha256": "c7c508f41d64b96473146add0cad1f3847f10baea579b138ad2816b4d94d2556",
+        "document_tokens": 1877,
+        "file": "test_02.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Burns ' Heir =",
+        "tokens": 1024,
+        "tokens_sha256": "a8a06a9d88db7a51a072fd17f6ea9fc6b9daeab1bfa7afbeb5e2635bee4090c6"
+      },
+      {
+        "canonical_title": "ulysses ( poem )",
+        "document_sha256": "e8e165a5a15c83a3e483137e8a145bb94494f62bf155661e1205cf4937f96e38",
+        "document_tokens": 5192,
+        "file": "test_03.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Ulysses ( poem ) =",
+        "tokens": 1024,
+        "tokens_sha256": "258d6b5d4c45f8e4195d3a860f5012eb8b64325626f92b0e733a0a7390071108"
+      },
+      {
+        "canonical_title": "berhtwald",
+        "document_sha256": "d871d2ab471a16ab6b145228a0f8bc3e3b9488385529ce50f66383ad690d8cb0",
+        "document_tokens": 1840,
+        "file": "test_04.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Berhtwald =",
+        "tokens": 1024,
+        "tokens_sha256": "710708a603baeafe0bc66fb16b2343f226106ebe424f99221362814e1dc75df9"
+      },
+      {
+        "canonical_title": "god of war video game collections",
+        "document_sha256": "1effa4988b95518a5fc26edc36e6cf828521674d139a9346fce91e19e643995d",
+        "document_tokens": 2417,
+        "file": "test_05.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= God of War video game collections =",
+        "tokens": 1024,
+        "tokens_sha256": "fc384e51a11d22f4c14e4e026093932b9564c1b51eb9663fe413122564d8cd85"
+      },
+      {
+        "canonical_title": "miss meyers",
+        "document_sha256": "59bb80c729687b425917d44a4baba74546495acbe80a17ba06c02c94b05c6c2d",
+        "document_tokens": 1252,
+        "file": "test_06.bin",
+        "official_split": "train",
+        "offset": 228,
+        "scored_tokens": 1023,
+        "title": "= Miss Meyers =",
+        "tokens": 1024,
+        "tokens_sha256": "024d86f7548d467a5b5368ac0a6ff03a5f9d0ab5eab8fbe5df8b46f804c374c3"
+      },
+      {
+        "canonical_title": "royal prerogative in the united kingdom",
+        "document_sha256": "0de090beffc75a81d5979cef48d370d80b47c41dd597e049d5025748c81f1494",
+        "document_tokens": 4415,
+        "file": "test_07.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Royal prerogative in the United Kingdom =",
+        "tokens": 1024,
+        "tokens_sha256": "a792c0300301a1eb60cd17411d6abb3bce5b7aba72d201fdb488497ae26a160e"
+      }
+    ],
+    "validation": [
+      {
+        "canonical_title": "sholay",
+        "document_sha256": "fe9a648f2384a029055a0ac2ff1b3b6473743dcf77e3c319739345dc28bf7920",
+        "document_tokens": 8148,
+        "file": "validation_00.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Sholay =",
+        "tokens": 1024,
+        "tokens_sha256": "79a1eee137867a3edb2ab40190417ef24e9451337a1baa73935189d5ea1f05e4"
+      },
+      {
+        "canonical_title": "florida state road 878",
+        "document_sha256": "fbe5b1f46790d65e7610a7a05bad68969501740dbbd1116e4f989cdcfa2a53e5",
+        "document_tokens": 1637,
+        "file": "validation_01.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Florida State Road 878 =",
+        "tokens": 1024,
+        "tokens_sha256": "7b47b5d850e2c42f18d7fd183369ec28771f9f8365a0f61ba307d8224bfe953c"
+      },
+      {
+        "canonical_title": "sang pencerah",
+        "document_sha256": "0ab94f74da54838e14915656598f82e8b87811db73e0cae8f7b16d433123a1b5",
+        "document_tokens": 1965,
+        "file": "validation_02.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Sang Pencerah =",
+        "tokens": 1024,
+        "tokens_sha256": "5e316176f19c82d29c9f5bff3fa9e744257b756007a5931dc4daf2d7f872839e"
+      },
+      {
+        "canonical_title": "\u00e6lfric of abingdon",
+        "document_sha256": "8edb9de4dee528fb902e6bf2331f063e9d1deac3d528caa2c087b030fc9d6547",
+        "document_tokens": 1181,
+        "file": "validation_03.bin",
+        "official_split": "train",
+        "offset": 157,
+        "scored_tokens": 1023,
+        "title": "= \u00c6lfric of Abingdon =",
+        "tokens": 1024,
+        "tokens_sha256": "44e6e2e6fb10429cd13ad0d70318ac84321a792a4505e194961f9f9038bb1398"
+      },
+      {
+        "canonical_title": "van morrison : too late to stop now",
+        "document_sha256": "ff77d3c962f7de93c6e3a31c2445a4a55dc78b5dfe6e57334a7ae3c840729f23",
+        "document_tokens": 2612,
+        "file": "validation_04.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Van Morrison : Too Late to Stop Now =",
+        "tokens": 1024,
+        "tokens_sha256": "f97cf977f9ad6ed65476a306b0e96429985c90d683f3e233a3442c7e94addf7a"
+      },
+      {
+        "canonical_title": "ace attorney",
+        "document_sha256": "602cd58062d50e447dcfeb6e3dbf49ffb9cdcf65fc002779f6b9c28fb21725fa",
+        "document_tokens": 4753,
+        "file": "validation_05.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Ace Attorney =",
+        "tokens": 1024,
+        "tokens_sha256": "8cf5b1ae1e147499d4300330398119d26ede40eec80f0ca3c78d9695fa74e0d8"
+      },
+      {
+        "canonical_title": "transportation in omaha",
+        "document_sha256": "6e3f433b312e588b690b450d55f7c105695e0013dcbc2921871b05bfa75531cf",
+        "document_tokens": 5860,
+        "file": "validation_06.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Transportation in Omaha =",
+        "tokens": 1024,
+        "tokens_sha256": "198f3add57717dcef3545faf15e7b2d51098f77beb8fb0ff36ced505a703f482"
+      },
+      {
+        "canonical_title": "baltimore mayoral election , 1999",
+        "document_sha256": "d0838ef155e5316f7e8c22f4bf4f74b0a24e49b772e9f7dc23c180ca49de51c0",
+        "document_tokens": 3696,
+        "file": "validation_07.bin",
+        "official_split": "train",
+        "offset": 256,
+        "scored_tokens": 1023,
+        "title": "= Baltimore mayoral election , 1999 =",
+        "tokens": 1024,
+        "tokens_sha256": "e355452746bfc84037b819883d798931eaf1413428c9902451d6b3c6e8fb3dbf"
+      }
+    ]
+  }
+}

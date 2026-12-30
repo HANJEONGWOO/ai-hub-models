@@ -1,0 +1,41 @@
+{
+  "dependency": "f7936ef1f1f8f1e64a40743e55f667d17dd5942420068de1555d4e29eb674b2b",
+  "documents": [
+    "test_00.bin",
+    "test_01.bin",
+    "test_02.bin",
+    "test_03.bin",
+    "test_04.bin",
+    "test_05.bin",
+    "test_06.bin",
+    "test_07.bin"
+  ],
+  "fields": [
+    "value_mse",
+    "error_cosine",
+    "value_only_mse",
+    "individual",
+    "interaction",
+    "paired_interaction",
+    "output_mse",
+    "output_sse",
+    "output_energy",
+    "fixed_a_mse"
+  ],
+  "peak_bytes": 4840237568,
+  "reference": [
+    2709.195646851691,
+    3366.549374769099,
+    3467.5366579760507,
+    3200.7216813934015,
+    3063.0140788411036,
+    2689.159444270765,
+    2595.6602173452907,
+    3206.1193687148093
+  ],
+  "seconds": 26.107091009849682,
+  "sha256": "4a81cca76bc6bb7a1b5003e284f724b0417b9ee20b9983d3c2a2b2386ec97932",
+  "source": {
+    "reference_sha256": "888e42bc36a7489ffdfa4dd98638ff34118f0f80011f680515b7714053e31378"
+  }
+}

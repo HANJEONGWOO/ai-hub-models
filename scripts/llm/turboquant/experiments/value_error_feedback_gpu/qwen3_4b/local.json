@@ -1,0 +1,50 @@
+{
+  "dependency": "570dc0704a2ce0d7ce8124d936f1b9d48802a1286eb490bce1d2cb2729705d30",
+  "documents": [
+    "test_00.bin",
+    "test_01.bin",
+    "test_02.bin",
+    "test_03.bin",
+    "test_04.bin",
+    "test_05.bin",
+    "test_06.bin",
+    "test_07.bin"
+  ],
+  "fields": [
+    "value_mse",
+    "error_cosine",
+    "value_only_mse",
+    "individual",
+    "interaction",
+    "paired_interaction",
+    "output_mse",
+    "output_sse",
+    "output_energy",
+    "fixed_a_mse"
+  ],
+  "peak_bytes": 8440068096,
+  "reference": [
+    2705.5167528180023,
+    3251.02502218511,
+    2649.7406396239803,
+    3128.6980215624794,
+    2837.3744772627592,
+    3303.7662022523496,
+    2881.9253190462987,
+    2828.815221559903
+  ],
+  "seconds": 45.319148804061115,
+  "sha256": "30e757e4fa2e786e61f210e96cb91d2b66a4efd11db6f6e07f7fd15b5cccaed3",
+  "source": {
+    "architecture": {
+      "head_dim": 128,
+      "hidden_size": 2560,
+      "model_type": "qwen3",
+      "num_attention_heads": 32,
+      "num_hidden_layers": 36,
+      "num_key_value_heads": 8,
+      "vocab_size": 151936
+    },
+    "reference_sha256": "221451ccca24654f837d43293c17767c23c967692c000dc5c7c604f60b104428"
+  }
+}

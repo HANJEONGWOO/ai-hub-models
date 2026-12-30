@@ -1,0 +1,16 @@
+{
+  "dependency": "edbdd98d7dd87aad1ac0f001d6f0853630f031b644bc3a01079298a1dc713b48",
+  "documents": [
+    "test_00.bin",
+    "test_01.bin",
+    "test_02.bin",
+    "test_03.bin",
+    "test_04.bin",
+    "test_05.bin",
+    "test_06.bin",
+    "test_07.bin"
+  ],
+  "peak_bytes": 4534795776,
+  "seconds": 273.10028120991774,
+  "sha256": "41b5b70ac51c0ab0041724159a65edef9c9bab5729777e74152cf999d786c175"
+}

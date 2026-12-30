@@ -1,0 +1,38 @@
+{
+  "baseline": "9f1a8e6ef578cdee6ae42f5300a073a71ae5418fa8522dac423743fe79907093",
+  "cutoffs": [
+    0.25,
+    0.75
+  ],
+  "eps": 1e-12,
+  "identity": "1d19e4303b0471457d9d62332a1faa45af49c25977e5d2a059d896f495a02ddf",
+  "methods": [
+    "baseline",
+    "unit",
+    "global",
+    "v2",
+    "v4",
+    "all",
+    "shuffled",
+    "negative",
+    "guarded"
+  ],
+  "min_pairs": 32,
+  "primary": "all",
+  "scripts": {
+    "kvef_calibration": "881dfc33aa49f30b701c0a08a6a2b83727d379b326541ca698a10193e4e12e5e",
+    "kvef_codec": "7eb6b9b9c4f0235f9f59f325fe7b3735dfce35c1fb610c79da8e75e389455fa7",
+    "kvef_cost": "b42041104f8076c348c8880021d4c7b791dc1136bcc0d57a40f54a7d6b46f634",
+    "kvef_measure": "3c10d458a65ea120abe1c9f63165026bfd540c4cf0c227401f0c4b680f86e94b",
+    "kvef_metrics": "2f3f0722571890988c3d0af3bec9ce87fc0459b65f03e6398b4bb8d28d732c40",
+    "kvef_replay": "81157c6db8bcad37a061acf9347f9a606c068abdf046e00fea0cb084959d6512",
+    "local_kv_attention_scores": "05a3408116cb7e338f0fab607b4161b36310ebea87950edbe5971bb84f597752",
+    "placement_centroid_attention": "2873deae6a321bd4fe24c43156fcec09e0eb04dfe96614834a201559835534ee",
+    "placement_centroid_qwen": "c2d8c4393ac364faa6aac5a573dee91493f7ceb16454d53fb2271923f0d6c28f",
+    "projection_calibration": "3dd9007a6fe56ec41d412e7d9e5c33fa80a73def3614aeb969c352b655bcecd0",
+    "relative_kv_attention": "0e0dcc62b266c896da358adb1114f421177ea3f660c94bac564fe1dad9f9ceeb",
+    "scaling_kv_attention": "e95968374648b579edbad921656f6f3929f565e812f552859f0f53031ea31c40",
+    "value_centroid_codec": "37aa146587c8229defb309c53891c6e975f9485d445c187ee460c0908a6ce156"
+  },
+  "seed": 42
+}

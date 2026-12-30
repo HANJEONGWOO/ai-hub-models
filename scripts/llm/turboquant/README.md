@@ -10,6 +10,13 @@ Developer tools for the opt-in TurboQuant KV-cache codec in
 and current results are in
 [`tutorials/llm/turboquant_design.md`](../../../tutorials/llm/turboquant_design.md).
 
+## Key-conditioned Value Error Feedback (2026-12-30)
+
+The [Qwen3-1.7B and 4B GPU study](experiments/value_error_feedback_gpu/README.md)
+compares nine ways to encode V2 and V4 at the existing attention-error DP
+placements. It measures paired token errors, attention output, perplexity,
+packed encoder cost and unchanged KV storage.
+
 ## Layer interactions in KV allocation (2026-12-29)
 
 The [five-model GPU study](experiments/tree_dp_gpu/README.md) compares

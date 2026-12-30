@@ -1,0 +1,72 @@
+{
+  "dependency": "5223efc78c13f619e4bd0a2f74f69bea1fa991ec11bc4506d88dfd12b1c1cff4",
+  "documents": [
+    "validation_00.bin",
+    "validation_01.bin",
+    "validation_02.bin",
+    "validation_03.bin",
+    "validation_04.bin",
+    "validation_05.bin",
+    "validation_06.bin",
+    "validation_07.bin"
+  ],
+  "peak_bytes": 3992185344,
+  "seconds": 127.88871804019436,
+  "sha256": "9f83243a0c159f5a87c41a9d7b614be99bf3dbfc15bc970a35ed6b9ce640e5ea",
+  "timings": {
+    "all": {
+      "encoder_ms": 117.61254119873047,
+      "max_abs": 0.0,
+      "packed_v_bytes": 10420224,
+      "transient_bytes": 40042496
+    },
+    "baseline": {
+      "encoder_ms": 49.4725456237793,
+      "max_abs": 0.0,
+      "packed_v_bytes": 10420224,
+      "transient_bytes": 40042496
+    },
+    "global": {
+      "encoder_ms": 116.1185302734375,
+      "max_abs": 0.0,
+      "packed_v_bytes": 10420224,
+      "transient_bytes": 40042496
+    },
+    "guarded": {
+      "encoder_ms": 86.92326354980469,
+      "max_abs": 0.0,
+      "packed_v_bytes": 10420224,
+      "transient_bytes": 40042496
+    },
+    "negative": {
+      "encoder_ms": 92.68633270263672,
+      "max_abs": 0.0,
+      "packed_v_bytes": 10420224,
+      "transient_bytes": 40042496
+    },
+    "shuffled": {
+      "encoder_ms": 79.45113372802734,
+      "max_abs": 0.0,
+      "packed_v_bytes": 10420224,
+      "transient_bytes": 40042496
+    },
+    "unit": {
+      "encoder_ms": 79.02617645263672,
+      "max_abs": 0.0,
+      "packed_v_bytes": 10420224,
+      "transient_bytes": 40042496
+    },
+    "v2": {
+      "encoder_ms": 58.420223236083984,
+      "max_abs": 0.0,
+      "packed_v_bytes": 10420224,
+      "transient_bytes": 40042496
+    },
+    "v4": {
+      "encoder_ms": 55.149566650390625,
+      "max_abs": 0.0,
+      "packed_v_bytes": 10420224,
+      "transient_bytes": 40042496
+    }
+  }
+}

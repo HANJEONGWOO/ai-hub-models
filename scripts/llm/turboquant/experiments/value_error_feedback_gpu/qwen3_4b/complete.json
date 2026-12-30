@@ -1,0 +1,12 @@
+{
+  "hashes": {
+    "baseline.json": "28bd0e667284c86aa3b00d11e376cf69184ad64b8864b20348cd9b2889c76673",
+    "calibration.json": "2bcba574e09d7262f3cd2577d8da55f7981e9f31a4703bfcd6390fd58613a01e",
+    "identity.json": "4742b2ccedbd47f3f6e5bc611cdb211f7395ed97869f5700d50ff7684f1b0d0b",
+    "local.json": "6a89e1fc7b82eb0509a627745996fcf52fba998c2b4ed746edff879fab347746",
+    "protocol.json": "eafae5347972aa219efcbfea649b031ee2cffe5b196632d1691b850f485360e5",
+    "test.json": "570dc0704a2ce0d7ce8124d936f1b9d48802a1286eb490bce1d2cb2729705d30",
+    "validation.json": "edbdd98d7dd87aad1ac0f001d6f0853630f031b644bc3a01079298a1dc713b48"
+  },
+  "model": "qwen3_4b"
+}
