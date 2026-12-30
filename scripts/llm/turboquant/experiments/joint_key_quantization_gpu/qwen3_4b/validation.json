@@ -1,0 +1,104 @@
+{
+  "dependency": "a920c1638f01c5e00e051b3b1315e041c07ac2081a18a0305343c6219afa92ea",
+  "documents": [
+    "validation_00.bin",
+    "validation_01.bin",
+    "validation_02.bin",
+    "validation_03.bin",
+    "validation_04.bin",
+    "validation_05.bin",
+    "validation_06.bin",
+    "validation_07.bin"
+  ],
+  "encoder": {
+    "baseline": {
+      "codec_ms": 31.57302474975586,
+      "solver_ms": 0.0,
+      "transient_bytes": 44304896
+    },
+    "first": {
+      "codec_ms": 123.09196472167969,
+      "solver_ms": 0.0,
+      "transient_bytes": 52636672
+    },
+    "fixed": {
+      "codec_ms": 81.05471801757812,
+      "solver_ms": 0.0,
+      "transient_bytes": 52612608
+    },
+    "jkq2": {
+      "codec_ms": 83.21331024169922,
+      "solver_ms": 23.11884880065918,
+      "transient_bytes": 52620288
+    },
+    "jkq4": {
+      "codec_ms": 129.58607482910156,
+      "solver_ms": 37.621761322021484,
+      "transient_bytes": 52579328
+    },
+    "jkq8": {
+      "codec_ms": 136.67123413085938,
+      "solver_ms": 29.77881622314453,
+      "transient_bytes": 52497408
+    },
+    "joint_only": {
+      "codec_ms": 61.1616325378418,
+      "solver_ms": 33.17452621459961,
+      "transient_bytes": 44239360
+    },
+    "mean": {
+      "codec_ms": 30.570432662963867,
+      "solver_ms": 0.0,
+      "transient_bytes": 35848704
+    },
+    "oracle1": {
+      "codec_ms": 65.70601654052734,
+      "solver_ms": 0.0,
+      "transient_bytes": 48499200
+    },
+    "oracle2": {
+      "codec_ms": 30.9432315826416,
+      "solver_ms": 0.0,
+      "transient_bytes": 48499200
+    },
+    "oracle4": {
+      "codec_ms": 31.090688705444336,
+      "solver_ms": 0.0,
+      "transient_bytes": 48499200
+    },
+    "oracle8": {
+      "codec_ms": 30.600191116333008,
+      "solver_ms": 0.0,
+      "transient_bytes": 48499200
+    },
+    "pu8_2": {
+      "codec_ms": 80.80998229980469,
+      "solver_ms": 0.0,
+      "transient_bytes": 44313088
+    },
+    "pu8_4": {
+      "codec_ms": 79.0466537475586,
+      "solver_ms": 0.0,
+      "transient_bytes": 44321280
+    },
+    "uniform2": {
+      "codec_ms": 118.37747192382812,
+      "solver_ms": 32.77619171142578,
+      "transient_bytes": 52620800
+    },
+    "uniform4": {
+      "codec_ms": 155.7073974609375,
+      "solver_ms": 28.811296463012695,
+      "transient_bytes": 52579840
+    },
+    "uniform8": {
+      "codec_ms": 94.88179016113281,
+      "solver_ms": 48.317440032958984,
+      "transient_bytes": 52497920
+    }
+  },
+  "identity": "1008325293ce8abc0132d0f7234be68f5e36a32b4de90581cef6e54b2dec7160",
+  "peak_bytes": 5127536128,
+  "seconds": 555.9985305140726,
+  "sha256": "04815859a41f15638dda6325534cf66ad8a2706e24aa36ef318945340a67e212"
+}

@@ -10,6 +10,13 @@ Developer tools for the opt-in TurboQuant KV-cache codec in
 and current results are in
 [`tutorials/llm/turboquant_design.md`](../../../tutorials/llm/turboquant_design.md).
 
+## Joint Key Quantization at fixed K4 placements (2026-12-30)
+
+The [Qwen3-1.7B and 4B GPU experiment](experiments/joint_key_quantization_gpu/README.md)
+compares independent K4, joint prefix optimization, mean centering and
+higher-precision prefix storage. It reports causal scoring, attention errors,
+paired document intervals and encoder costs with the original decoder.
+
 ## Layer interactions in KV allocation (2026-12-29)
 
 The [five-model GPU study](experiments/tree_dp_gpu/README.md) compares

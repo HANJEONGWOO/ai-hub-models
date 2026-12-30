@@ -1,0 +1,5 @@
+model,m,coordinates,different_indices,different_shifts,max_abs_cost
+qwen3_1_7b,2,19456,0,0,0.0
+qwen3_1_7b,3,19456,0,0,0.0
+qwen3_4b,2,26624,0,0,0.0
+qwen3_4b,3,26624,0,0,0.0

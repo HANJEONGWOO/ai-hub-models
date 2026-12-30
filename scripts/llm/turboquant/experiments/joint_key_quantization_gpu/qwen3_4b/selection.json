@@ -1,0 +1,9 @@
+{
+  "validation_nll": {
+    "jkq2": 2.608457299630101,
+    "jkq4": 2.609321203885707,
+    "jkq8": 2.612221963324469
+  },
+  "validation_sha256": "c673d703f59618bbdd8923ce5cfce99fd3112d6bd769ee3fdb0376e06ca7e5f9",
+  "winner": "jkq2"
+}
