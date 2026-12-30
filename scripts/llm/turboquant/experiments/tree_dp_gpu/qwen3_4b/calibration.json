@@ -1,0 +1,105 @@
+{
+  "documents": [
+    "calibration_00.bin",
+    "calibration_01.bin",
+    "calibration_02.bin",
+    "calibration_03.bin",
+    "calibration_04.bin",
+    "calibration_05.bin",
+    "calibration_06.bin",
+    "calibration_07.bin"
+  ],
+  "identity": "f66de5d1240de8cbb574b8fbcbca5607506ce1278b623e313b61884277a3301b",
+  "records": [
+    {
+      "file": "single_0000.npz",
+      "identity": "f66de5d1240de8cbb574b8fbcbca5607506ce1278b623e313b61884277a3301b",
+      "peak_bytes": 8508237824,
+      "phase": "single",
+      "requests": 480,
+      "reserved_bytes": 8545894400,
+      "seconds": 535.6642982899211,
+      "sha256": "0d636a2c50b2e9ba1d7a9035f8e1284cee1cd8f392de6d42d5f6676c26a0a0b6"
+    },
+    {
+      "file": "single_0480.npz",
+      "identity": "f66de5d1240de8cbb574b8fbcbca5607506ce1278b623e313b61884277a3301b",
+      "peak_bytes": 4565592064,
+      "phase": "single",
+      "requests": 104,
+      "reserved_bytes": 4603248640,
+      "seconds": 103.23117447202094,
+      "sha256": "dffd4d022746f993ac5b68768ebfc76a3f406645af2e68cdda2aa26fca988816"
+    },
+    {
+      "file": "shared_0000.npz",
+      "identity": "f66de5d1240de8cbb574b8fbcbca5607506ce1278b623e313b61884277a3301b",
+      "peak_bytes": 3810617344,
+      "phase": "shared",
+      "requests": 32,
+      "reserved_bytes": 3848273920,
+      "seconds": 67.18657483696006,
+      "sha256": "40ae2df53704c8b24071ae96fab48e40ad10d9e8b4e4473334c66ab6cfee6db1"
+    },
+    {
+      "file": "adjacent_0000.npz",
+      "identity": "f66de5d1240de8cbb574b8fbcbca5607506ce1278b623e313b61884277a3301b",
+      "peak_bytes": 8508237824,
+      "phase": "adjacent",
+      "requests": 480,
+      "reserved_bytes": 8545894400,
+      "seconds": 535.630867414875,
+      "sha256": "e91f326da4a5452d4ac94f4ff364b227e613231ceb913a6e723077743604ea55"
+    },
+    {
+      "file": "adjacent_0480.npz",
+      "identity": "f66de5d1240de8cbb574b8fbcbca5607506ce1278b623e313b61884277a3301b",
+      "peak_bytes": 8508237824,
+      "phase": "adjacent",
+      "requests": 480,
+      "reserved_bytes": 8545894400,
+      "seconds": 481.2930702001322,
+      "sha256": "04576390886ab248f9ee723a09dbf1bb77f877a4447b6f373a50db407697a0d7"
+    },
+    {
+      "file": "adjacent_0960.npz",
+      "identity": "f66de5d1240de8cbb574b8fbcbca5607506ce1278b623e313b61884277a3301b",
+      "peak_bytes": 4817250304,
+      "phase": "adjacent",
+      "requests": 128,
+      "reserved_bytes": 4854906880,
+      "seconds": 134.2535859271884,
+      "sha256": "64b79f9021a58b89e077350a1bbea8109469c79217e84842533e03a31c167f7a"
+    },
+    {
+      "file": "tree_0000.npz",
+      "identity": "f66de5d1240de8cbb574b8fbcbca5607506ce1278b623e313b61884277a3301b",
+      "peak_bytes": 8508237824,
+      "phase": "tree",
+      "requests": 480,
+      "reserved_bytes": 8545894400,
+      "seconds": 528.9339664869476,
+      "sha256": "ef928ceda72bf9f18c10979d07ed2d51047292b6419eb466caac4f3b3b5b0bdf"
+    },
+    {
+      "file": "tree_0480.npz",
+      "identity": "f66de5d1240de8cbb574b8fbcbca5607506ce1278b623e313b61884277a3301b",
+      "peak_bytes": 8508237824,
+      "phase": "tree",
+      "requests": 480,
+      "reserved_bytes": 8545894400,
+      "seconds": 471.91316642193124,
+      "sha256": "307d518fb42b5ba67b388bb5752ce0f557939ce81ca04bd48919cae9fc29e29d"
+    },
+    {
+      "file": "tree_0960.npz",
+      "identity": "f66de5d1240de8cbb574b8fbcbca5607506ce1278b623e313b61884277a3301b",
+      "peak_bytes": 4817250304,
+      "phase": "tree",
+      "requests": 128,
+      "reserved_bytes": 4854906880,
+      "seconds": 130.7369912150316,
+      "sha256": "fefe67a09c367dd2bc71c962648670ff27256f2c8e9016fa505550c7611e751e"
+    }
+  ]
+}

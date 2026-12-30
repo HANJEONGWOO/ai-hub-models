@@ -1,0 +1,26 @@
+{
+  "identity": "f549702c866bb67b2bac052412e88384a012cfcebfae5ffa1234c0644cd8663c",
+  "records": [
+    {
+      "file": "validation_0000.npz",
+      "identity": "f549702c866bb67b2bac052412e88384a012cfcebfae5ffa1234c0644cd8663c",
+      "peak_bytes": 5815217664,
+      "phase": "validation",
+      "requests": 208,
+      "reserved_bytes": 5878317056,
+      "seconds": 221.78127307794057,
+      "sha256": "4120ecd387e521c44dd5813e745b60ba4adc292ed4fa643a2d71bdc20ed03efe"
+    },
+    {
+      "file": "test_0000.npz",
+      "identity": "8f98250739c94654453c1a8cc0a7849c83e271e60672a036d37bcfa6167f20d9",
+      "peak_bytes": 5815217664,
+      "phase": "test",
+      "requests": 208,
+      "reserved_bytes": 5878317056,
+      "seconds": 219.9812064820435,
+      "sha256": "55c53282f29d71fdce02da58042514e393ac4c052c1459186e9c252fafa099ee"
+    }
+  ],
+  "unique_masks": 36
+}

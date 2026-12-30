@@ -1,0 +1,10 @@
+{
+  "file": "calibration_00.bin",
+  "identity": "026760c759890a27efc175feb2eb11fba3a4effc60d26e70272c3e8585fb8e33",
+  "maximum_error": 0.0,
+  "token_count": 1023,
+  "token_sha256": {
+    "LHMLHMLHMLHMLHMLHMLHMLHMLHMLHMLHMLHM": "b0651e143d2a6ffb41c5f32473a25ac17f3047b4a244cd632c78cf497130a1bc",
+    "MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM": "33c5d86e0543082ce7460d7cb045972b6dc20d43dae76b612ef6dab2f29a7d8c"
+  }
+}

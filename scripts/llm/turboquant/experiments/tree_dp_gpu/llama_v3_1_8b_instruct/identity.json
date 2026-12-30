@@ -1,0 +1,93 @@
+{
+  "batch": 480,
+  "calibration_tiers": "LMH",
+  "device": "NVIDIA GeForce RTX 3090",
+  "model": "llama_v3_1_8b_instruct",
+  "prior": {
+    "calibration.json": "65f17ff676b9e15a3d4b4dae16b9182e39c9ca02cec382d68ca8a365ee857dc3",
+    "document_nll.csv": "4864193e6cd4b724046a4f3782f741543d5bdaef51fe049fe626921b396a4e0a",
+    "plans.json": "9f5414008367e3073d6ce123a4148f8ca3668fa273a44ae0a60c7e9d1179ceea",
+    "scoring_identity.json": "6543d7f5973c4ebbdb8d4a15e7724958f4c2d1da7f4a898b1db3d096295ed56e",
+    "selection.json": "3e3c42387aca45a54855d602ad0ac03d04045d2182d8b3c7c2e242b7a017dc8d"
+  },
+  "runtime": {
+    "calibration_identity_sha256": "75c102aec1b92717e0e1ee70242a56209c52854494f2b2ae06723028349c4fed",
+    "code_sha256": {
+      "llama_radius_evaluate.py": "9ff67fbaa2423be046fdc29fbd5e4bd597ff33782a6995e5b06eb19533a4b756",
+      "llama_radius_model.py": "9b8f3dac369140a2145f11fdb03f768d610bb6c70e52818501f899e9465b0077"
+    },
+    "data_manifest_sha256": "3a0746876c59f5c0d412ae5fd19b11de12864165d0de2aff9ef778c35573d06f",
+    "model_id": "llama_v3_1_8b_instruct",
+    "plans_sha256": "af24ca7f952a2481100b66ff4cb3e7e872a4b1d9594aca7058a5ada4fa072992",
+    "protocol": {
+      "candidates": {
+        "fixed": 0,
+        "minus1": -1,
+        "minus2": -2,
+        "plus1": 1,
+        "plus2": 2
+      },
+      "context": 1024,
+      "controls": [
+        "early",
+        "k4v4"
+      ],
+      "loss": "mean next-token NLL over 8 x 1023 targets per mask and split",
+      "selection": "minimum validation NLL among five, ties by |delta| then delta. Controls excluded.",
+      "splits": [
+        "validation",
+        "test"
+      ],
+      "test": "All masks once. The validation choice is frozen before any test inference."
+    },
+    "runtime": {
+      "cuda": "12.8",
+      "device": "NVIDIA GeForce RTX 3090",
+      "torch": "2.10.0+cu128",
+      "transformers": "4.45.0"
+    }
+  },
+  "scripts": {
+    "allocation_offline_model.py": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+    "dp_sweep_search.py": "501a646215db6acc4032d1048194b62a575ac1a807c4469bb48c731f09f4d7a3",
+    "projection_score_inputs.py": "3ed087796a7ffb14220ae2f29071e55450a99739351864a75a40ea396acf80cf",
+    "projection_scoring.py": "9e91ecf4bf0c002a47c2e7e7ce3e4ead4bc7eeceb5d10bd3c7a629f7f3d4b027",
+    "tree_costs.py": "ec1346e570a7eb707862765a2b7d11a9d6274cec8c5c3ab24d94a007a37b9f5d",
+    "tree_dp.py": "0c7fce4b2bce51ceef1ab29977b13c84339afc39912d081792fc5513a3e761f1",
+    "tree_measure.py": "1e75c62b2ea64842de93fb9da0483a955ef555e69a0432014a191a94980336ae",
+    "tree_replay.py": "7dcfa85080568edda8cc4bb03fc3af1a048d418a47296afcb3d1280092d06b29"
+  },
+  "tie_break": "Kruskal descending score, increasing i then j",
+  "tokens": {
+    "calibration": {
+      "calibration_00.bin": "5bf050e2eb35863ee6658b49072126285cda5b8d4d4cca91885c8faba27d685f",
+      "calibration_01.bin": "b88e8f6c6d6bb8e11aef8e85e19666a774e83c063b43be8c78044b4f34d3954e",
+      "calibration_02.bin": "25982426779134d6aea936bee82921662b973e84d95b54af3ebb340a828461ca",
+      "calibration_03.bin": "6dd8ec4a0b8544572af249e5b82c9b58f156042f981960f4c02c775a1203182e",
+      "calibration_04.bin": "f91d40a53b7bee458513bca2a042dd55a2ecbcc4d63e8486b07ec0d42f1eb8d7",
+      "calibration_05.bin": "dc781cf0e30a503161477cac296f51ac96be0aefd0d7f9ed8e2e15067bec0990",
+      "calibration_06.bin": "bf3d2a5a354d161b1139f54c7447d1066296f21b6a3a5052714c9f6eae018f41",
+      "calibration_07.bin": "efda38fd4528f654370ea9f4c2f8687af41267e2920a67e6faeaafe8d78b2e49"
+    },
+    "test": {
+      "test_00.bin": "c8d5e6f95c7d8e67a96ab983dab3c928bb9cf45e79861fb171ebe2ee5e74b1ea",
+      "test_01.bin": "2589290d1177aae6883ea84c0cd6d1009c15f1c8131ed47ea3dfc43f28751c8a",
+      "test_02.bin": "aed57bf6ec1c385aabfc48c0d0c7ba7b9cbab450db37b21854170b235422f932",
+      "test_03.bin": "c662eb19eee048bd3409c036553fae3fa270cb15dfc524a6f36269e8b1a3c65c",
+      "test_04.bin": "68337d60954c5a6976c3747540757b16dba8469544928586a565df3239d36e3a",
+      "test_05.bin": "d7922733552a511bf2ce139e730cfccf066be79c80c3e60829b0a6c2222e4122",
+      "test_06.bin": "dbff52a7ca27f20d2b10877ea75d5e03f6a5eb9a78d209fe0570f75c72379fbb",
+      "test_07.bin": "92f4f703e382ad0f5688cdaa0cda943a5c7435a3ed9ee812bc853747dfbf9b69"
+    },
+    "validation": {
+      "validation_00.bin": "d242a9c16f7624a5cebd9343b9c918733ef8efaddd5793741ee3a4781fdd8406",
+      "validation_01.bin": "0aa3f60e3b0d9bdb975826e7613c9e55fe6440a3e90f74eca348498aa96761b1",
+      "validation_02.bin": "ff48fc1f7eb2ac1f422741be93d6e7ab7abe65964441b6a437ee3bc0c1437783",
+      "validation_03.bin": "6df5a963601d6ba620716007905fc045af2108cf891ade9d6b308cc8365eba11",
+      "validation_04.bin": "4fa65158f66335207e02511cf6ac0c47ef8f7d4d67b5d916da3e5149ef386c2c",
+      "validation_05.bin": "23112d996810a9b1f200d9f2fe90a72b693fb68698fee6bcc57e4cf78de658d0",
+      "validation_06.bin": "c5c789896be2a27c5a9c6d473ae630bd66303eb64b3c1f253b752dfa57f627dc",
+      "validation_07.bin": "3314c05f1e9fb6a0a827f8556584dfdc78cc4ea3bac23ee10347f7890437fd91"
+    }
+  }
+}

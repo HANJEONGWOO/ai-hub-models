@@ -10,6 +10,14 @@ Developer tools for the opt-in TurboQuant KV-cache codec in
 and current results are in
 [`tutorials/llm/turboquant_design.md`](../../../tutorials/llm/turboquant_design.md).
 
+## Layer interactions in KV allocation (2026-12-29)
+
+The [five-model GPU study](experiments/tree_dp_gpu/README.md) compares
+attention output error, individual layer NLL changes, adjacent interactions
+and a maximum spanning tree selected from token losses. It reports test
+perplexity at matched budgets, validation search, calibration costs and
+paired document intervals.
+
 ## KV allocation before and after output projection (2026-12-29)
 
 The [five-model GPU experiment](experiments/output_projection_gpu/README.md)

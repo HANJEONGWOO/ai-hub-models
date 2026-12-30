@@ -1,0 +1,75 @@
+{
+  "documents": [
+    "calibration_00.bin",
+    "calibration_01.bin",
+    "calibration_02.bin",
+    "calibration_03.bin",
+    "calibration_04.bin",
+    "calibration_05.bin",
+    "calibration_06.bin",
+    "calibration_07.bin"
+  ],
+  "identity": "f549702c866bb67b2bac052412e88384a012cfcebfae5ffa1234c0644cd8663c",
+  "records": [
+    {
+      "file": "single_0000.npz",
+      "identity": "f549702c866bb67b2bac052412e88384a012cfcebfae5ffa1234c0644cd8663c",
+      "peak_bytes": 8935779840,
+      "phase": "single",
+      "requests": 456,
+      "reserved_bytes": 8998879232,
+      "seconds": 379.8331149527803,
+      "sha256": "d4fb25bf58b8dacbf98cc4335f003d9fe7a5b42d694293012b5cbbe4bca29ea1"
+    },
+    {
+      "file": "shared_0000.npz",
+      "identity": "f549702c866bb67b2bac052412e88384a012cfcebfae5ffa1234c0644cd8663c",
+      "peak_bytes": 4003278336,
+      "phase": "shared",
+      "requests": 64,
+      "reserved_bytes": 4066377728,
+      "seconds": 93.22055960213766,
+      "sha256": "63b92df0227b4e3f143bb70ca12f1e088b65e5b10708ff69288e4e7029c77d7c"
+    },
+    {
+      "file": "adjacent_0000.npz",
+      "identity": "f549702c866bb67b2bac052412e88384a012cfcebfae5ffa1234c0644cd8663c",
+      "peak_bytes": 9237769728,
+      "phase": "adjacent",
+      "requests": 480,
+      "reserved_bytes": 9300869120,
+      "seconds": 388.11282411101274,
+      "sha256": "3482f52f453e6a5ad01188aec0d8e5bf8c2ea51de53400d583eb2156520bb487"
+    },
+    {
+      "file": "adjacent_0480.npz",
+      "identity": "f549702c866bb67b2bac052412e88384a012cfcebfae5ffa1234c0644cd8663c",
+      "peak_bytes": 7224503808,
+      "phase": "adjacent",
+      "requests": 320,
+      "reserved_bytes": 7287603200,
+      "seconds": 243.1497189560905,
+      "sha256": "120b237ba2e55c9b54aa3d9c32a7d89124b360fb359e5b35ebc915d797704d32"
+    },
+    {
+      "file": "tree_0000.npz",
+      "identity": "f549702c866bb67b2bac052412e88384a012cfcebfae5ffa1234c0644cd8663c",
+      "peak_bytes": 9237769728,
+      "phase": "tree",
+      "requests": 480,
+      "reserved_bytes": 9300869120,
+      "seconds": 375.0206107350532,
+      "sha256": "5ad5045a0bde71aa54b584f07c3497951fc6189388bfda82656922f4aed82d6f"
+    },
+    {
+      "file": "tree_0480.npz",
+      "identity": "f549702c866bb67b2bac052412e88384a012cfcebfae5ffa1234c0644cd8663c",
+      "peak_bytes": 7224503808,
+      "phase": "tree",
+      "requests": 320,
+      "reserved_bytes": 7287603200,
+      "seconds": 267.192903582938,
+      "sha256": "0567903b81e518ae68a640602b968809fcfb22e6500459d552975ed145cd199f"
+    }
+  ]
+}
