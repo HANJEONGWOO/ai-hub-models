@@ -10,6 +10,13 @@ Developer tools for the opt-in TurboQuant KV-cache codec in
 and current results are in
 [`tutorials/llm/turboquant_design.md`](../../../tutorials/llm/turboquant_design.md).
 
+## Budget-preserving orthogonal KV search (2026-12-31)
+
+The [BOKS Phase 1 GPU study](experiments/boks_phase1/README.md) compares
+one round of orthogonal search against the fixed DP+CTF allocation, three
+random seeds, greedy moves and direct pair measurements on Qwen3-1.7B and
+4B. It reports the original eight test documents and 32 new documents separately.
+
 ## Requantization-aware counterfactual calibration (2026-12-30)
 
 The [two-layer Qwen3 GPU experiment](experiments/requantization_calibration_gpu/README.md)

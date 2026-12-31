@@ -1,0 +1,26 @@
+{
+  "codes": [
+    5,
+    12,
+    20,
+    36,
+    132
+  ],
+  "documents": [
+    "calibration_00.bin",
+    "calibration_01.bin",
+    "calibration_02.bin",
+    "calibration_03.bin",
+    "calibration_04.bin",
+    "calibration_05.bin",
+    "calibration_06.bin",
+    "calibration_07.bin"
+  ],
+  "identity": "c1084f32333a6b3f3206c8504abc096fc15d832771730ddceb4c9999062b1d31",
+  "owner": "greedy",
+  "peak_bytes": 3488646144,
+  "reserved_bytes": 3676307456,
+  "seconds": 35.50926525890827,
+  "sha256": "bd75c48ac06f7f42e0d10f39af18233afc9f136a96942ecb7e513294c9123eb1",
+  "split": "calibration"
+}

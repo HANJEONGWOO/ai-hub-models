@@ -1,0 +1,254 @@
+{
+  "base": "404736cb067b82d249e6e82f0d4ae3c22cb85879",
+  "cache": "759ed2e93588b8051175025996d989ec0ab96867326cbb6e13f6b1c60e4c984b",
+  "calibration": "full student token NLL",
+  "design": {
+    "full_rank": 23,
+    "gram_a": [
+      [
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16
+      ]
+    ],
+    "gram_b": [
+      [
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16
+      ]
+    ],
+    "pair_rank": 14,
+    "permutation": [
+      0,
+      1,
+      2,
+      4,
+      3,
+      6,
+      7,
+      5
+    ],
+    "rows": [
+      255,
+      85,
+      51,
+      153,
+      15,
+      165,
+      195,
+      105,
+      0,
+      170,
+      204,
+      102,
+      240,
+      90,
+      60,
+      150,
+      254,
+      44,
+      138,
+      88,
+      22,
+      196,
+      98,
+      176,
+      1,
+      211,
+      117,
+      167,
+      233,
+      59,
+      157,
+      79
+    ],
+    "unique_signatures": 28
+  },
+  "geometry": {
+    "ar": 128,
+    "cl": 1024,
+    "d": 128,
+    "kv_heads": 8,
+    "targets": 1023,
+    "tile": 256
+  },
+  "greedy": "strict best one-bit descent, max 36 unique, last partial G1..G8",
+  "identity": "dece0afa4f32bce21b0a6f899bb4b64a5a0508a52b03d7b8ca040d00ad23a4e2",
+  "mid": "qwen3_1_7b",
+  "parity": "85fc380d8bdee22a58763ad2e715e04f6eab619dc2fe67c8cf93da2c5d123a38",
+  "random": "PCG64 choice 35 distinct nonzero plus baseline",
+  "rounds": 1,
+  "scripts": {
+    "allocation_offline_model": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+    "boks_design": "ae1a534ed56867ace66d710dec7baad30afab56332af15c32e80edcc74b9a63f",
+    "boks_gpu": "e7fba175a6e8c0bbfcb814b4bea684bf598815307676afcb00f4ff9cd6caff6d",
+    "boks_inputs": "f784a3334643de21ece490801f3bea466476052705d21a88905cbd48e1585736",
+    "boks_measure": "679135fdae84cbee630a4bfcf31cba283378e798c8ed55180c4d40f0ddf48ec0",
+    "boks_search": "2017678272baddf48dfe01468ae321419524682979a51e8196cc6d6b409040e1",
+    "cfkv_controls": "f661c2a61aece31c74da582bc1d5c5defee71f8be4bc75f89fce81d9fe8bcb4a",
+    "dp_sweep_replay": "9ee20ec41add1951caca9f464516bee6f0da5cf55a84bedcd9e0d2ab33762310",
+    "jkq_inputs": "d6ca6b30bf964d9eaf225fcfad6e9517ebf1fd8a5574d58143112a3cd9cafaef",
+    "projection_scoring": "9e91ecf4bf0c002a47c2e7e7ce3e4ead4bc7eeceb5d10bd3c7a629f7f3d4b027",
+    "rqcal_prefix": "7667eec39a6b45732664999bb2a910d9c5229b7d3da48a19205c28b711cf0278",
+    "tree_replay": "7dcfa85080568edda8cc4bb03fc3af1a048d418a47296afcb3d1280092d06b29"
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "tiers": "H=PU-K8/V4, M=K4/V4, L=K4/V2",
+  "ties": "lower unsigned code (bit zero is G1); smaller index/pair for absolute contrasts",
+  "validation": "B,C top 5 actual and D top 5 estimated + baseline; E baseline, best design, main; F baseline, best design, quartet"
+}
