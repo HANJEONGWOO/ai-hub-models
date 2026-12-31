@@ -1,0 +1,36 @@
+{
+  "archive": {
+    "qwen3_1_7b": "a24b1dd80f2264ae6665ba1ee9bbbc41c175f5b4d529eedd988e4309c624ee84",
+    "qwen3_4b": "61a2e259a1e460aa4f36b32b7e93812cbd3d2a5ac85aa03e4b8127c76ab8c872"
+  },
+  "files": {
+    "anchors.csv": "aeb6dd89459d0d096dd8d90207eebc7ccf0a158e28dcd1a0a92f9009bcaad2e9",
+    "batches.csv": "8338c8dd9fbad33705accbc653eae048954631c13ecd4b16ac40f326ab877d92",
+    "data/manifest.json": "f1c6b02a8e19ca80755261cb66557d5d31d3bad9a87b6217c05d8b57f91e86d4",
+    "depth.png": "3f6b7ccf24ad17ff442c6e580d95f623344391ed740c9a55a7723e5ec1ae6c2e",
+    "depth_ablation.csv": "6dfe8598e5f833701b8fce517a1a218f5d0c1b562599fe33091d99e93e2ca95b",
+    "depth_correlation.csv": "505b86d8d4d36cba32a02526c89d4f67fa1a2aa44cc7288c1ced20e4b0151a6f",
+    "depth_groups.csv": "154cdc2b3545e4576d017341fc91cf8c50943551ea6cb5a4731302e210f9b45b",
+    "depth_random.csv": "6e7af50ac42b149741fe0b5f52ba23667cf7326dc52d559f323c178984567200",
+    "direction.csv": "4a9d2fca2377fce0fa3c5138a8af971963a044d2b0ac89dc8bd0b9ccd61dd5f2",
+    "document_delta.csv": "8bf37a1348e36922f1b9792e56017c96c2eb38f2407f08184687e81f3fa022b7",
+    "document_nll.csv": "c2bb1bbdb7cddd51669e5ef877ce3f9283406d34ff9b0eb05ce9d477cd8ea990",
+    "groups.csv": "1f61e9247b58c41e76382a3a7bc36414292df7b5d812cfa10ce25261beee77f8",
+    "loo.csv": "d14685cc441c232ba0008036300d7eeb956a7858ab2f1d86e72c852ff7640ab4",
+    "paired.csv": "48267bedbfee976c4fed085216d71ed2b6582372f622d5865d4f6e1381186c6a",
+    "ppl.png": "1cc308ec58a724de885205d84a437b66430f317aba4674b5b212358aeb49ddc4",
+    "prediction_metrics.csv": "505ed6cedaa0bf8a47439c4a4e9c9688094a237eaea1efcff11082a72c88039b",
+    "prediction_pairs.csv": "ed7f3a1221c155dbeda8cc36691ac70c5676fc27fec3bbbf619c6045b6a0667d",
+    "predictions.csv": "e046cfa70b73a466ebda3f3df5b383274aff584148ed1aed5d9fd6261284679c",
+    "rank_transfer.csv": "3f5d8a6212cbcf46aeca51b469f0e27f3698cfc184c41e5dc6b16380fedda3e2",
+    "recalibration.csv": "04252f3299daa0e96f1e39deccb375569d428c2839322ce7e2f54aecea1e463c",
+    "recalibration.png": "9759040b9435627ff6be46bab9590266e0e539f3e47f3d9c01b9e908a4acfb25",
+    "recalibration_pairs.csv": "d6dbbc68c5f9439fa03e5e138362741befa519e095e291f0b36364b6c10d679c",
+    "scatter.png": "a43512cb42d45cf0fac88d996aaf19aa16d88afa55949857e5afa8641720a850",
+    "search_cost.csv": "62a25e397a6493c3157d791a143a32a5e1fcdfeaa009160cf6fa643e6fec6e07",
+    "stability.csv": "09072a0f79d58a61361c59782688cceaec20a7d2bce671e25c44f0c357c54a71",
+    "summary.csv": "0d9d17d4d063b258fa92f21cb91bddfac5d9e79ffbe87834805646cb59877ef5",
+    "totals.csv": "2710f9d56d5fa3db16733992bc2c50d5873637414af25e0c6b6d9a1e243e38c4",
+    "validation.csv": "364bc40c6417df11ca92076a068b7ff9c7ca221d1c0a54a801ea2b8b35678772"
+  }
+}

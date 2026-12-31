@@ -1,0 +1,22 @@
+{
+  "codes": [
+    64
+  ],
+  "documents": [
+    "validation_00.bin",
+    "validation_01.bin",
+    "validation_02.bin",
+    "validation_03.bin",
+    "validation_04.bin",
+    "validation_05.bin",
+    "validation_06.bin",
+    "validation_07.bin"
+  ],
+  "identity": "41c2c853dc3568f2fe7175f38381b7266e94e630459da3f96185782778769e8f",
+  "owner": "anchor",
+  "peak_bytes": 3219948544,
+  "reserved_bytes": 3319791616,
+  "seconds": 8.770576059119776,
+  "sha256": "c07cd5715f2f4639fda0d93827b8d7a8ecbeebf7b8d541775124bde58c318263",
+  "split": "validation"
+}

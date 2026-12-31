@@ -1,0 +1,23 @@
+{
+  "protocol": "41c2c853dc3568f2fe7175f38381b7266e94e630459da3f96185782778769e8f",
+  "records": [
+    {
+      "label": "batch000",
+      "sha256": "39e21c5940f18b535ab5ff0817f710fd33b83e9508c41a4dba64aae60a0b5fd8"
+    },
+    {
+      "label": "batch001",
+      "sha256": "ede92ba5c09faf69bc10ca72a40934129ad86ef97e0822fbbb4b949372e474e0"
+    },
+    {
+      "label": "batch002",
+      "sha256": "ca1b3127b9a7adf6fde59bfd4c52ade9a885ab9e72c71f875597c7a52d805752"
+    },
+    {
+      "label": "batch003",
+      "sha256": "2bea7e434a365d9a592f6c9d663296247f59e91c17803a3258ce8ccf67013058"
+    }
+  ],
+  "selection": "a6a2e5adea9733466ed6e0168bfe5239190e0948803c36586010dd4bff794d50",
+  "test": "2926659bcd0205bc959b07fd91ba900df50b444f433ad08d6c7b94c1b28eb513"
+}

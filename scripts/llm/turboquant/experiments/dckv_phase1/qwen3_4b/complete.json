@@ -1,0 +1,35 @@
+{
+  "protocol": "5821452b1301e6c483203781b44937564d59c41398baed35fa44d004766a4aa9",
+  "records": [
+    {
+      "label": "batch000",
+      "sha256": "20edc5d9736353a646158e41286fe9eac87ae219899957b182e68978c8ec6712"
+    },
+    {
+      "label": "batch001",
+      "sha256": "15aae4285217a028e95d35f8cd28fa1308b25934b78af294a667d0eadde7557f"
+    },
+    {
+      "label": "batch002",
+      "sha256": "9cbe72a7bd811854d4ed073927aa9d95e410ce6de6de8539435163cb7a02de86"
+    },
+    {
+      "label": "batch003",
+      "sha256": "6580598dc9cd79448214a2948bf900809e10715cad4710145e32c76096acd73f"
+    },
+    {
+      "label": "batch004",
+      "sha256": "a0e12b1d57fe839e01e814576c8b6eba81f8dc2c299e32ccc9b709aa96ce2acf"
+    },
+    {
+      "label": "batch005",
+      "sha256": "7d91566faeaf9245ea9bc85a5af70b2030ba400202b516d9bfd03e6682cae0cc"
+    },
+    {
+      "label": "batch006",
+      "sha256": "a4e8a1532ca03f29f58bae4d137af4db3d6ab35acccb418f62c52a2a102bf039"
+    }
+  ],
+  "selection": "c36bde3c6cefa04a9fc1836433cc8b00144bc92f892146a8a68cf3ab62d078ee",
+  "test": "f11998044330c06ccdb83c89dd42ddd019e58b42a12733e4cca1472836cfa2bd"
+}

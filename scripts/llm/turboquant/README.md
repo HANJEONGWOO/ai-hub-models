@@ -10,6 +10,13 @@ Developer tools for the opt-in TurboQuant KV-cache codec in
 and current results are in
 [`tutorials/llm/turboquant_design.md`](../../../tutorials/llm/turboquant_design.md).
 
+## Depth-conditioned KV calibration (2026-12-31)
+
+The [DCKV Phase 1 study](experiments/dckv_phase1/README.md) uses 35 calibration
+placements and six validation probes per Qwen3 model. It compares the depth
+split with 55 other groupings, checks NLL predictions against prior observations,
+and scores frozen placements on 32 additional WikiText-2 documents.
+
 ## Budget-preserving orthogonal KV search (2026-12-31)
 
 The [BOKS Phase 1 GPU study](experiments/boks_phase1/README.md) compares

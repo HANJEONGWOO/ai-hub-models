@@ -1,0 +1,9 @@
+{
+  "manifest": "f1c6b02a8e19ca80755261cb66557d5d31d3bad9a87b6217c05d8b57f91e86d4",
+  "scripts": {
+    "boks_data": "32dd1a442e035fee2158d8ed2ae353ea464438d3c11efa6657cce1347bcdd0f1",
+    "dckv_data": "fd8980d94b9dd196fa906eb09f400452acedb1c2cd80f4717969ac39082a3814",
+    "rqcal_data": "6123b4c6123bddf64bf59649e7c926e8b359957a7c3815a4142bb92b2b0af017"
+  },
+  "selection": "a6a2e5adea9733466ed6e0168bfe5239190e0948803c36586010dd4bff794d50"
+}

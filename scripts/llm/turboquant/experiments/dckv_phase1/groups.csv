@@ -1,0 +1,17 @@
+model,group,depth,order,partition,layers,before,after,beta
+qwen3_1_7b,G7,2,1,Early,2 16 17,HLL,MMM,
+qwen3_1_7b,G6,3,2,Early,3 14 15,HLL,MMM,
+qwen3_1_7b,G5,4,3,Early,4 13,HL,LH,
+qwen3_1_7b,G4,5,4,Early,5 12,HL,LH,
+qwen3_1_7b,G3,6,5,Early,6 11,HL,LH,
+qwen3_1_7b,G2,7,6,Late,7 9,HL,LH,0.012068987040299461
+qwen3_1_7b,G1,8,7,Late,10 8,HL,LH,-0.00560293977308346
+qwen3_1_7b,G8,26,8,Late,26 27,ML,LM,0.006454179001035509
+qwen3_4b,G8,2,1,Early,2 3 7,MMM,HLL,
+qwen3_4b,G7,6,2,Early,6 16 17,HLL,MMM,
+qwen3_4b,G6,8,3,Early,8 14 15,HLL,MMM,
+qwen3_4b,G1,10,4,Early,10 12,HM,MH,
+qwen3_4b,G2,11,5,Early,11 13,HL,LH,
+qwen3_4b,G5,25,6,Late,25 26,ML,LM,-0.0012576328513018709
+qwen3_4b,G3,29,7,Late,30 29,HL,LH,0.0009593224529687028
+qwen3_4b,G4,34,8,Late,35 34,HL,LH,-0.0026517413897861886
