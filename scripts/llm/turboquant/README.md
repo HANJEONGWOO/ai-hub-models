@@ -10,6 +10,13 @@ Developer tools for the opt-in TurboQuant KV-cache codec in
 and current results are in
 [`tutorials/llm/turboquant_design.md`](../../../tutorials/llm/turboquant_design.md).
 
+## Dual-covariance KV diagnostics (2026-12-31)
+
+The [DC-KV Phase 1 study](experiments/dc_kv_phase1/README.md) compares the
+same precision change on two Qwen3 layer allocations. It separates variation
+across documents and background allocations, then checks whether covariance
+predicts the effect of the change on held-out backgrounds.
+
 ## Depth-conditioned KV calibration (2026-12-31)
 
 The [DCKV Phase 1 study](experiments/dckv_phase1/README.md) uses 35 calibration

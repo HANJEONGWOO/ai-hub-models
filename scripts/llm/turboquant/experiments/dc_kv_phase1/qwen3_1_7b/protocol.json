@@ -1,0 +1,117 @@
+{
+  "analysis": "Fixed masks. No ranking or fitting on test. Primary descriptive union heldout + new. Original calibration only for exchange panel.",
+  "archive": "a24b1dd80f2264ae6665ba1ee9bbbc41c175f5b4d529eedd988e4309c624ee84",
+  "base": "491c18e159fd71abae27fcc41ae527c59fa5ce86",
+  "configurations": {
+    "0": {
+      "H": 9,
+      "L": 18,
+      "M": 1,
+      "cache_bytes": 30277632,
+      "code": 0,
+      "config_hash": "fd345c51fb51e299483c545ff4ea0efd7da3f33da69b3c18f458cb8ebc4bfb1d",
+      "groups": "",
+      "k_bits": 5.285714285714286,
+      "mask": "HHHHHHHHLLHLLLLLLLLLLLLLLLML",
+      "payload_bytes": 29360128,
+      "scale_bytes": 917504,
+      "v_bits": 2.7142857142857144
+    },
+    "1": {
+      "H": 9,
+      "L": 18,
+      "M": 1,
+      "cache_bytes": 30277632,
+      "code": 1,
+      "config_hash": "6753b57812a2144acd9fdf7b76d70e721e6e05d6011d43bd7c662424304bc08b",
+      "groups": "G1",
+      "k_bits": 5.285714285714286,
+      "mask": "HHHHHHHHHLLLLLLLLLLLLLLLLLML",
+      "payload_bytes": 29360128,
+      "scale_bytes": 917504,
+      "v_bits": 2.7142857142857144
+    },
+    "4": {
+      "H": 9,
+      "L": 18,
+      "M": 1,
+      "cache_bytes": 30277632,
+      "code": 4,
+      "config_hash": "60c2589820cead2be6df1fc36f93ea9fb9613e28077fee78c13ecbb6c2fe69f2",
+      "groups": "G3",
+      "k_bits": 5.285714285714286,
+      "mask": "HHHHHHLHLLHHLLLLLLLLLLLLLLML",
+      "payload_bytes": 29360128,
+      "scale_bytes": 917504,
+      "v_bits": 2.7142857142857144
+    },
+    "5": {
+      "H": 9,
+      "L": 18,
+      "M": 1,
+      "cache_bytes": 30277632,
+      "code": 5,
+      "config_hash": "9c431af09d5572285195279d8d5552ca0af259b1f0c9ee06439271c568308b3f",
+      "groups": "G1 G3",
+      "k_bits": 5.285714285714286,
+      "mask": "HHHHHHLHHLLHLLLLLLLLLLLLLLML",
+      "payload_bytes": 29360128,
+      "scale_bytes": 917504,
+      "v_bits": 2.7142857142857144
+    }
+  },
+  "control": {
+    "archive": "dff42475fd6c1ae62ad3a9a9c6c534f04a1fe5f71bf4b96b01610181986ebe99",
+    "file": "calibration_00.bin",
+    "loss_sha256": "5304f487ba14aa7c17a21910eeecc4f4a1ca1ca1c88f90cea3dd1348342ccb18",
+    "max_abs": 0,
+    "n": 1023
+  },
+  "forwards": 72,
+  "fresh": {
+    "calibration": [],
+    "heldout": [
+      1
+    ],
+    "new": [
+      1
+    ],
+    "test": [
+      1
+    ],
+    "validation": []
+  },
+  "geometry": {
+    "ar": 128,
+    "cl": 1024,
+    "d": 128,
+    "kv_heads": 8,
+    "targets": 1023,
+    "tile": 256
+  },
+  "identity": "dece0afa4f32bce21b0a6f899bb4b64a5a0508a52b03d7b8ca040d00ad23a4e2",
+  "model": "qwen3_1_7b",
+  "prior": "0b5c43da3f7f52849f00f8370f7d3a4b5070badb39dd2324c4bb7d9b4bb460e6",
+  "prior_protocol": "41c2c853dc3568f2fe7175f38381b7266e94e630459da3f96185782778769e8f",
+  "roles": {
+    "0": 0,
+    "E": 4,
+    "EL": 5,
+    "L": 1
+  },
+  "scripts": {
+    "boks_archive": "f466d338c9a9800e08de91d38b27b3488af7afba19b557dd8339b5c4b6794649",
+    "boks_gpu": "e7fba175a6e8c0bbfcb814b4bea684bf598815307676afcb00f4ff9cd6caff6d",
+    "dc_kv_gpu": "63e25e608e8c4596c95f80342d1d60a7d4abbb791e6886a94eec86a90e222a5f",
+    "dckv_archive": "8717782bd99021708d25f3c4624ba45e9fb5417b300e0f0b422f72a128bf9e77",
+    "dckv_gpu": "816b67bb9bdbe88569de1480856e69855b810e73461a2a5649f2b6e59373bc06",
+    "tree_replay": "7dcfa85080568edda8cc4bb03fc3af1a048d418a47296afcb3d1280092d06b29"
+  },
+  "splits": {
+    "calibration": 8,
+    "heldout": 32,
+    "new": 32,
+    "test": 8,
+    "validation": 8
+  }
+}

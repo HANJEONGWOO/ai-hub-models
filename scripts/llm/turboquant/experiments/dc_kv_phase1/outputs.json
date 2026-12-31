@@ -1,0 +1,41 @@
+{
+  "archives": {
+    "qwen3_1_7b": "beb120bbf02f24921adb9d6e01249b6a86b3819c99ecce082538de4dce0e7c03",
+    "qwen3_4b": "29f7e074d69c4ce7356714ef63f1974cc24bdfba4375f2a7a5beb5ddc08dc97a"
+  },
+  "files": {
+    "batches.csv": "94965f08be62ed08b81001475d561e4e87bdca241f686c1e7d34fa89da3f7417",
+    "correlations.png": "e64402c732f02c1acd9e95e96cf67095a08fb845072f22e246c863ddfd4d2c2d",
+    "covariance_analysis.csv": "e777acc61eaf9ae18d6df3cb6ebb11ea3b7b4ebfaf2b81ec0daa487d8e7d06a6",
+    "covariance_by_exchange.csv": "80653cd379fda82e778c291914ceb7d22e309ae5e70fe6be96ff024b1cae09cf",
+    "covariance_means.csv": "ca4cc17dbeb3a5dff68f0c55b8fbc6304417e0f6d36394725694045706cf9c26",
+    "covariance_prediction.csv": "9eb19a9ff326e6a7f3153c1bed346e3369f91bac07ec50bcb5e5ac89cedcebf5",
+    "deltas.png": "8fbede2add51a4c95ea193a72de02eda74d79493f4963516cdb8e240b7d34ca3",
+    "dependence.png": "9cbaee556c9599451022d5b960bc765a339199c11c127055d43b1b423e7145d7",
+    "depth.png": "06e0031afce9d99e6d7c784b26b683c430ff1fb284072bbb370692b21564cf7e",
+    "depth_correlation.csv": "6c4e02177532a38722c251b4ee31ba0fd3be1ff986ff3a591a7a00595bfc91b3",
+    "document_nll.csv": "01f686a8181c6bc028b788e742d00d3df579bc01b4aeb1b32a235c0706fbc879",
+    "exchange_backgrounds.csv": "d6e202fd2aa9e62da626eb9259db1f2a3a32f54dda2e28de61187faefe92e476",
+    "exchange_correlations.csv": "8f4941425fb9cf91288e8ca6f02503f3d5991c337c8bdb51993412371ca64d2a",
+    "exchange_effects.csv": "29dee91c807864bde6e7578c9bf914d0776c03c62354f1cf04b9f9671a032bde",
+    "interaction_documents.csv": "0a282fd3aa8612501ccb9a579522217d6edb8be53cc1815ba8d48bd9c6ea5cd0",
+    "interaction_effects.csv": "ca1b0131466aa4c4667c92c7c54bcd144d7c02b58d376b126036964ef6904b39",
+    "layers.csv": "ae4d8b9af63556fd2c50fd6a2623727c94ba1c7f25c012e7968490870814ec47",
+    "pair_order.csv": "f388db9d097e9d1f5df87ea73a7234c91f6078a0063a5820e4b11bda7756465f",
+    "paired.csv": "74afd44f023eb6b209ce0b00009264d874dc2e567efd26af8e0f1ea74c456574",
+    "ppl.png": "13eeef4e182e5b317df770eddf5b3529a79435dbff5b1f25a3887a4c1f799b50",
+    "search_cost.csv": "c7107214998619be564b9e9a35319ce860316ae234dfc8c5ab10cd723232f385",
+    "stability.png": "1fc7384ad876abd079061f6613c41013a00d732d5dc1653f8fc2d1d5307c4473",
+    "summary.csv": "7a84bd138e753cf213b560bc837c39a569ff2e5739a30e22b2c886d314a0b1a4",
+    "target_predictions.csv": "95aff240346c97804c21438388a8f3c05a72ac9607d29b8eba680885367a49ca",
+    "variance_decomposition.csv": "70fc11800772be826ec5a47026a374c7c111b7dd38ea3457b3e1fd445045795c"
+  },
+  "prior": "0b5c43da3f7f52849f00f8370f7d3a4b5070badb39dd2324c4bb7d9b4bb460e6",
+  "scripts": {
+    "dc_kv_contrasts": "d39010f602a0f177bf67a361f0c4b0b9fb6038dd3a41451c50b9ebba585a42db",
+    "dc_kv_covariance": "5cd835468627d4e7395af2315ecb52b81fce6a4efd21261f9b4714658768e845",
+    "dc_kv_figures": "094b93ac3426f80b85ad397f797b4d2d5565dbd11dac1c152deacc6ef5697dd1",
+    "dc_kv_report": "8a10c6945dc6c16bf579d640da02838429735b66b6c89a7e4b0a01a9e2b94650",
+    "dc_kv_variance": "06dfa79e99c32ad4b56137228b7f96980fa8996573c8447051217208da96fa24"
+  }
+}

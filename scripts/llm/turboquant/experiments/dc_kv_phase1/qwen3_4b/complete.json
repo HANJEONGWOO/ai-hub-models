@@ -1,0 +1,25 @@
+{
+  "protocol": "1e90530e445c2564d490e3f78959b7529ce0785f0097ff74dc8d4dd191c65293",
+  "records": [
+    {
+      "label": "batch000",
+      "sha256": "c723dedee3aa32c2bfa5e91a3dbcc3ddc574c884f44ca5d25a8fd7981b6ac730"
+    },
+    {
+      "label": "batch001",
+      "sha256": "1718f282e60dbf1547b17207a134980e13b7af39dcc595d6378eeda51a53830e"
+    },
+    {
+      "label": "batch002",
+      "sha256": "b2b237e2089c2272ae864a3eef5cd690da1df045139eaef489a11f69b036377b"
+    },
+    {
+      "label": "batch003",
+      "sha256": "33077c160996307c6d4f6d388eb4ca4e565400cbc8d79f8154073a4282116002"
+    },
+    {
+      "label": "batch004",
+      "sha256": "90683fe1578119fd842c25106e2801a5d455ccd02c00472759f7a24c0d90f1bf"
+    }
+  ]
+}
