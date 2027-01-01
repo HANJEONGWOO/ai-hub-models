@@ -1,0 +1,44 @@
+{
+  "bootstrap": {
+    "draws": 20000,
+    "seed": 42,
+    "unit": "paired documents, frozen decisions"
+  },
+  "files": {
+    "budget_caps.csv": "ccb126cb661b3e05f7fe2a849c1833869a1f405764af6ccf6f612f6adcb68e2b",
+    "choices.csv": "9ee25a69faf0b1362e70a718d32806b7e0356930f09616ce55a9879af350ac9e",
+    "final_effects.csv": "2185bbd013cbbdf030adb7f0fb770a0a4d0db82c400f7bc171c48d37ac069ab9",
+    "final_masks.csv": "d30bd9131cf12b3c74ec4be81aaaff8d0366532f66c67c095ffa9eaa171ac75e",
+    "nll.png": "56e1531fe3e315d9df30b839d02a1239b87164cc7d6b09e0eb64f0b83a7a48e1",
+    "paired.csv": "bb1b6efab847d1deec4f7a61780d6208a84dcd4c7ce83b94a848e7a5f238ef2c",
+    "ppl.png": "0f13abf53d8292788cce13074c29ac0099c54935a075ba091c6dfb75558ca772",
+    "probe_count.csv": "4ae8058694ffa01e0c59f2834c8824a00d91bca3ad836168eb672bbf06c06189",
+    "probe_count.png": "f65441d432a4557da8065a8a1576e70b617a0e1f0a2989b56b6f4aab64a0a111",
+    "probe_overlap.csv": "b5629f077e92b2fab25c2c0d4f8c0215cc54a6966c3f053f2321e5153ad46288",
+    "redundancy.csv": "71c09ee3e9304a16cb771bfa60f8176a01d64d40647e5bd75ef1da3ba0fa6828",
+    "redundancy.png": "a958d5028406bdc5045f7a9bb5f5426f208e5c1e69470a00839d9eba08c90e2e",
+    "redundancy_depth.csv": "f0beefff03939b19a198d3c3b3c7c53a7a31058e8b28360c63d50d46ad4df26c",
+    "redundancy_summary.csv": "f37bb7f1daec24fc7a59bb1cee622edb8bb5de86d2446634a03e53747cb130bf",
+    "reproducibility.csv": "f041fca376c6962b4458f9968ce806e39e48891d3da92ca960110b6635907acc",
+    "reproducibility_summary.csv": "5ab20f3e6d3c62a0148cdb7d31b97e697ec9cdb415bce1ed000c00f359385dbd",
+    "reproduction.csv": "12d8c2fb51aa4aac4629859aeb877da2def99d452ce39a4e0e6035966e566646",
+    "search_qwen3_1_7b.csv": "e252c9a69b58b92abd5e455578fc3cc7b9b55885d44264abdeeb3b0641613b42",
+    "search_qwen3_4b.csv": "8ce1b5482daf49a7ca20f3fa9eef78ef61ec3f58016287e9649e312f4f84fee9",
+    "seed_results.csv": "0cd4e6e1afb750c3147ee6367d586a15d5963c3452734428d1676ff5b6aafb5f",
+    "summary.csv": "26c2f9936875caaffda1ef69290dfd24fd0a70ae6df66b8f98ec73add4989bb1",
+    "transfer.csv": "0ee6084a21c9601bc9a6b5f467fa15c2f5581783b4304a999847fa6bd04b826c",
+    "transfer.png": "f1f980e5d9e3fd9f2e91bcbb6d345ad63f0eafc72821679e79f193f94a820187",
+    "transfer_cv_cases.csv": "fd7bdfa34167bd2e0e33cc8f2a372db4805d5bfe9ba5bb28b3527883a2a9f985",
+    "transfer_paired.csv": "658256f32f5ec6237467f00fcdaf7e0aaab950552047d1c274a03159a7854494",
+    "transfer_test_cases.csv": "996b8919077def76b018d01ad713a09f318966c1d58c508f7a380c52ce4f6618"
+  },
+  "selection": "8e80f600603f551cb371b6f116ac6a07bbb19aea059c1a20cc0039a3392959b3",
+  "sources": {
+    "boks_bootstrap": "8f237f6a01d9ca56a9201b1a4434de5c24724be07353d1f94b8d2b3bee93c135",
+    "kvcal_metrics": "c1af509928668427e8537d792dc8f0c2c4a966598f53bc9c3c64a0ed8fb908d6",
+    "pgme_figures": "728d55e19da334198af3cbe19c2c8631f2db1d1f1602652de85083246511e3dd",
+    "pgme_metrics": "472c3353093f08958cc43b418104d058c4fcd6a54ef82240362e7131ba860ae5",
+    "pgme_redundancy": "cc77fe49c8224de22ae78f882692616e1647cddeb645267e8fadbf3ffcb0080a",
+    "pgme_transfer": "7d951c2ad391fa39216e774c215bff3a9bd390501df816733cc7d4a333976639"
+  }
+}

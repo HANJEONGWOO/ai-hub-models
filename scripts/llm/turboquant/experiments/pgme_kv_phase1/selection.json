@@ -1,0 +1,58 @@
+{
+  "archive": "b9a50f5a75d2c3ad57c1f4b155ea1eae38e1e2c9e28d0873634f1da728c3486e",
+  "base": "9502e433302397dc2efb9ebde1380d37b53e68d4",
+  "caps": [
+    296,
+    480,
+    592,
+    720,
+    960,
+    1184,
+    1776,
+    2368
+  ],
+  "files": {
+    "final_effects.csv": "2185bbd013cbbdf030adb7f0fb770a0a4d0db82c400f7bc171c48d37ac069ab9",
+    "final_masks.csv": "d30bd9131cf12b3c74ec4be81aaaff8d0366532f66c67c095ffa9eaa171ac75e",
+    "search_qwen3_1_7b.csv": "e252c9a69b58b92abd5e455578fc3cc7b9b55885d44264abdeeb3b0641613b42",
+    "search_qwen3_4b.csv": "8ce1b5482daf49a7ca20f3fa9eef78ef61ec3f58016287e9649e312f4f84fee9"
+  },
+  "inputs": {
+    "document_nll.csv": "982e43b3f019288f5aefcafa7fb19c3881d88b24624d56f83667de8bb6724019",
+    "documents.csv": "d96ed50c1f6097963a9912d969d35a1cd3cc333fe1e1fb01fcddc9da1e376c33",
+    "groups.csv": "a76b604848fef09308ed0017297543c60b8c97c352caa2219d548f0500ce395f",
+    "permutations.csv": "8d5551680a3fc5542f8fcb266a0573cb305bebabbcfbc6b50e1cd125905e3c1c",
+    "placements.csv": "2697b7723c2fce80b5841c66ff32f0a5776f44e86c5a646eea34b28757c5edd0"
+  },
+  "methods": [
+    "dp",
+    "mean",
+    "single",
+    "greedy",
+    "direct",
+    "depth",
+    "marginal",
+    "random",
+    "late",
+    "harmful",
+    "early"
+  ],
+  "paths": "All 10 unordered pairs equiprobable when triggered. Only the nine initial observations when skipped.",
+  "seeds": "Archive 0..99, canonical -1 for N=64",
+  "sizes": [
+    8,
+    16,
+    32,
+    48,
+    64
+  ],
+  "sources": {
+    "boks_design": "ae1a534ed56867ace66d710dec7baad30afab56332af15c32e80edcc74b9a63f",
+    "dc_kv_covariance": "5cd835468627d4e7395af2315ecb52b81fce6a4efd21261f9b4714658768e845",
+    "kvcal_predict": "994bad9f37cc6ca214e9e3cedf866871977f523392d02d1c07d533700980791d",
+    "pgme_inputs": "41701652919dd61ea438673631f40e1d159a92c09571494852607b74704bfde5",
+    "pgme_report": "ff5b12ccd93d1d8920f561e686f7570dd75620c90da55b14c574ef043876a845",
+    "pgme_search": "7d3ada20dc7666a0909baadfa5fbdfe3d25ac4cc8840e7dc2b74f6b1ef6eb7ec"
+  },
+  "tie_break": "Ascending group / code; Greedy only accepts a strict improvement."
+}
