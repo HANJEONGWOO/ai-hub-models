@@ -1,0 +1,17 @@
+model,group,code,layers,depth,before,after
+qwen3_1_7b,G1,1,10 8,8,HL,LH
+qwen3_1_7b,G2,2,7 9,7,HL,LH
+qwen3_1_7b,G3,4,6 11,6,HL,LH
+qwen3_1_7b,G4,8,5 12,5,HL,LH
+qwen3_1_7b,G5,16,4 13,4,HL,LH
+qwen3_1_7b,G6,32,3 14 15,3,HLL,MMM
+qwen3_1_7b,G7,64,2 16 17,2,HLL,MMM
+qwen3_1_7b,G8,128,26 27,26,ML,LM
+qwen3_4b,G1,1,10 12,10,HM,MH
+qwen3_4b,G2,2,11 13,11,HL,LH
+qwen3_4b,G3,4,30 29,29,HL,LH
+qwen3_4b,G4,8,35 34,34,HL,LH
+qwen3_4b,G5,16,25 26,25,ML,LM
+qwen3_4b,G6,32,8 14 15,8,HLL,MMM
+qwen3_4b,G7,64,6 16 17,6,HLL,MMM
+qwen3_4b,G8,128,2 3 7,2,MMM,HLL

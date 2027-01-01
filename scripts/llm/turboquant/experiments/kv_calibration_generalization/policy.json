@@ -1,0 +1,94 @@
+{
+  "allocation": [
+    "uniform",
+    "depth",
+    "variance",
+    "hybrid"
+  ],
+  "baseline": 0,
+  "bootstrap": {
+    "draws": 20000,
+    "seed": 42,
+    "unit": "paired test documents, fixed calibration decisions; resample oracle for regret"
+  },
+  "budget": "37*N including paired baseline and pilot cells. DACS is a sequential acquisition simulation.",
+  "codes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12,
+    16,
+    17,
+    18,
+    20,
+    24,
+    32,
+    33,
+    34,
+    36,
+    40,
+    48,
+    64,
+    65,
+    66,
+    68,
+    72,
+    80,
+    96,
+    128,
+    129,
+    130,
+    132,
+    136,
+    144,
+    160,
+    192
+  ],
+  "count": 100,
+  "depth_rmse": 0.005,
+  "document_order": "PCG64, seeds 0..99, each permutation of 64. Nested prefixes. 64 once in canonical order. Historical 8 separately.",
+  "models": [
+    "qwen3_1_7b",
+    "qwen3_4b"
+  ],
+  "pilot": 2,
+  "predictors": [
+    "mean",
+    "paired_se",
+    "depth",
+    "residual_025",
+    "residual_100",
+    "dacs"
+  ],
+  "primary": "Mean NLL with pooled test PPL (exp of mean NLL). Regret in nats vs retrospective best. Also report arithmetic mean of per-seed PPL.",
+  "ranking": "Pearson, Spearman, Kendall tau-b. Top-k overlap/k, and inclusion of test best. Post-hoc oracle over 37 codes.",
+  "residual_weights": [
+    0.25,
+    1.0
+  ],
+  "score": "Minimize predicted delta from code 0. Break exact ties in ascending code order.",
+  "scripts": {
+    "boks_design": "ae1a534ed56867ace66d710dec7baad30afab56332af15c32e80edcc74b9a63f",
+    "dc_kv_covariance": "5cd835468627d4e7395af2315ecb52b81fce6a4efd21261f9b4714658768e845",
+    "kvcal_adaptive": "0f3498e3e4df3228c18b09109937ac66a7d6dbc935ee1935cb6caa7d1e696239",
+    "kvcal_depth": "a5a21581d0b4e7ae171cd2a21b1119b9757fcdf9ff50ae66fc6e3151f1547dd0",
+    "kvcal_metrics": "c1af509928668427e8537d792dc8f0c2c4a966598f53bc9c3c64a0ed8fb908d6",
+    "kvcal_policy": "48d64858bbc272e6c11e05e8892967d131e1ea6008a714e6322ca7705a92ed07",
+    "kvcal_predict": "994bad9f37cc6ca214e9e3cedf866871977f523392d02d1c07d533700980791d"
+  },
+  "sizes": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ]
+}

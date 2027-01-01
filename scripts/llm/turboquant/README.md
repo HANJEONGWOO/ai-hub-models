@@ -10,6 +10,13 @@ Developer tools for the opt-in TurboQuant KV-cache codec in
 and current results are in
 [`tutorials/llm/turboquant_design.md`](../../../tutorials/llm/turboquant_design.md).
 
+## Calibration document count and KV placement (2026-12-31)
+
+The [KV calibration study](experiments/kv_calibration_generalization/README.md)
+compares 37 fixed BOKS placements on Qwen3-1.7B and 4B. It measures how
+rank stability and held-out perplexity change with 2 to 64 calibration
+documents, and compares uniform and adaptive allocation at equal cost.
+
 ## Dual-covariance KV diagnostics (2026-12-31)
 
 The [DC-KV Phase 1 study](experiments/dc_kv_phase1/README.md) compares the

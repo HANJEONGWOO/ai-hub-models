@@ -1,0 +1,70 @@
+{
+  "identity": "20908dc933b09e0306ff1974692650764ff3b725281e21041967d8840a930e4b",
+  "records": [
+    {
+      "label": "batch000",
+      "sha256": "0b36bc9d6fef3bafa30f78a68e4fb2189b602904417d2c79ae4652f0bf2d16ee"
+    },
+    {
+      "label": "batch001",
+      "sha256": "8a044a22da7620a049a9e30eb7235bd1a1a67208b63dc075535e81dab18e2747"
+    },
+    {
+      "label": "batch002",
+      "sha256": "8568268a130f820b9c5c7d89ee3d9b8be161535bb683de4c5e2bacadf1b0a640"
+    },
+    {
+      "label": "batch003",
+      "sha256": "c909aa3623e216d7e2fa07d0b12670430f0b4bfe0e03b064903a9d1fda7eec41"
+    },
+    {
+      "label": "batch004",
+      "sha256": "cc6c7a7bd00b6ae137ce177494fbd0c6f386c4f463099ed6ecd698c1947118e9"
+    },
+    {
+      "label": "batch005",
+      "sha256": "a650cb7f7ee49e58ad3c499472b73d2b423f4ae01f6ca5d04a4c7f125a8e0f4c"
+    },
+    {
+      "label": "batch006",
+      "sha256": "2a928ed02d6f057f1a603a56c664cc0db97f7f2f9bf3303a9830d76e16ee58e6"
+    },
+    {
+      "label": "batch007",
+      "sha256": "cc0c9468199accc2a7668f47ed3462116977feb9e0e8f141bddea52952894661"
+    },
+    {
+      "label": "batch008",
+      "sha256": "7662ca663add7743f5343fc8b26f500c2b64139a7034f118260407bfe0c80fc2"
+    },
+    {
+      "label": "batch009",
+      "sha256": "62650289e375c144ff754676261a68acb44eb515b5acc1303b54bc1f5af9b4ba"
+    },
+    {
+      "label": "batch010",
+      "sha256": "a025303eaa71e2b32b7dd560fc8418f84d9815ba140ddda07be31b699e14fabb"
+    },
+    {
+      "label": "batch011",
+      "sha256": "1694eb2661b35e3f770db304e9d7bd24b49373e3725b525391229b4e9d540e1b"
+    },
+    {
+      "label": "batch012",
+      "sha256": "4a6a068fa094b7949ec9c03ead5d93aa7d26bf0c0d8c1a3076b70ad46781a041"
+    },
+    {
+      "label": "batch013",
+      "sha256": "931723a32b0fdcd2122a4daa5057173ed92da9f3e2df4498d957b9ab1f609698"
+    },
+    {
+      "label": "batch014",
+      "sha256": "c873be7c1c3277be787ee78b6fb246860bd082f719fbc3253177208fe3e581a0"
+    },
+    {
+      "label": "batch015",
+      "sha256": "a70865c001f222705a1b783bac8e3663f1647be601f5a16a29e2a8de124672d9"
+    }
+  ],
+  "test": "189a7eb2711432f00cb4f1035b057cdc71e60dc6facb828d285be294ecb92221"
+}
