@@ -1,0 +1,1077 @@
+{
+  "archive": "b9a50f5a75d2c3ad57c1f4b155ea1eae38e1e2c9e28d0873634f1da728c3486e",
+  "base": "cb04540475220134a68bd608ea98a71a06fb24fc",
+  "configurations": {
+    "A": {
+      "cache_bytes": 38928384,
+      "config_hash": "4ad74144656d2f6eea58bcd2ac62e87477eeb27d73a3908ce1e91a91fdf91640",
+      "mask": "HHMMMHHMHMHHMLLLLLMMLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "A+G2": {
+      "cache_bytes": 38928384,
+      "config_hash": "3dff1967216a389975e8464b5e0c85b684bcafdd5f2521f871bcee383fa6a246",
+      "mask": "HHMMMHHMHMHLMHLLLLMMLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "A+G4": {
+      "cache_bytes": 38928384,
+      "config_hash": "dae11009df47c0a8ea0b15afda588b3e10df6471d44c7c11a4baf2f35fba4c81",
+      "mask": "HHMMMHHMHMHHMLLLLLMMLLLLLMLLLLHLLLHL",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "A+G6": {
+      "cache_bytes": 38928384,
+      "config_hash": "039776e66c95e6c403b1221c3d300182df31be374c9ca3c009e4c05ae3d5cb5a",
+      "mask": "HHMMMHHMMMHHMLMMLLMMLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "B": {
+      "cache_bytes": 38928384,
+      "config_hash": "018e14952e0a33b2773e40b771d003d2686fdbf7be30f2c9c0eb6a34d4fbb1b1",
+      "mask": "HHMMHHHMHMMHMLLLLLLLMMLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "B+G2": {
+      "cache_bytes": 38928384,
+      "config_hash": "0478a448f39df9a0077c2e4ea2256d177d54e95ffeff64ebff30017ac846c224",
+      "mask": "HHMMHHHMHMMLMHLLLLLLMMLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "B+G4": {
+      "cache_bytes": 38928384,
+      "config_hash": "34f6ee24074a55afa544bf710a5329bd23f903bc56f7e2742d2a321e675355fb",
+      "mask": "HHMMHHHMHMMHMLLLLLLLMMLLLMLLLLHLLLHL",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "B+G6": {
+      "cache_bytes": 38928384,
+      "config_hash": "1ec9405c191460de899601522a6e0c7f627e6afcadb9d50082c642126a7b560a",
+      "mask": "HHMMHHHMMMMHMLMMLLLLMMLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "C": {
+      "cache_bytes": 38928384,
+      "config_hash": "5230df3b4c8fc0c75fbd8bf2e9e363ea886d20bd23da228d684d0b1594cb96fe",
+      "mask": "HHMMHHHMHMHHMLLLLLLLLLLLLMLLLLMMMLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "C+G2": {
+      "cache_bytes": 38928384,
+      "config_hash": "d5d15b580190647ca82ca883ad2601f3fcda529ea1fea746638401864836f9ca",
+      "mask": "HHMMHHHMHMHLMHLLLLLLLLLLLMLLLLMMMLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "C+G4": {
+      "cache_bytes": 38928384,
+      "config_hash": "660ca2d40b241b2b6a2e6fb2cacd44aad4938725742d8ac5663836c711ae9434",
+      "mask": "HHMMHHHMHMHHMLLLLLLLLLLLLMLLLLMMMLHL",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "C+G6": {
+      "cache_bytes": 38928384,
+      "config_hash": "df9390270c30c11d64f5b34b20eed6df3e74ab6d342c02c361f2e2cda0324417",
+      "mask": "HHMMHHHMMMHHMLMMLLLLLLLLLMLLLLMMMLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "DP": {
+      "cache_bytes": 38928384,
+      "config_hash": "33a5ff11d000751901abe4402da87b222ca8fcae3aebacb77a13eab242c8a72e",
+      "mask": "HHMMHHHMHMHHMLLLLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G1": {
+      "cache_bytes": 38928384,
+      "config_hash": "953be75d1f6d5f79c6012d6434e7778a02ea662f3f3b022b96590e3918fbaab5",
+      "mask": "HHMMHHHMHMMHHLLLLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G1+G2": {
+      "cache_bytes": 38928384,
+      "config_hash": "5ebe357ae35493a460c2cdff0ec9aab9a50475212ca9624a0f4bf28b427298ff",
+      "mask": "HHMMHHHMHMMLHHLLLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G1+G3": {
+      "cache_bytes": 38928384,
+      "config_hash": "d532028378fefec32b916426db589a2cf5cd833b4225e9ccf66b19533d64b996",
+      "mask": "HHMMHHHMHMMHHLLLLLLLLLLLLMLLLHLLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G1+G4": {
+      "cache_bytes": 38928384,
+      "config_hash": "c8ce4df853b3621a9b6a87006e14d44eef7ab105267135b8e555403e4038593a",
+      "mask": "HHMMHHHMHMMHHLLLLLLLLLLLLMLLLLHLLLHL",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G1+G5": {
+      "cache_bytes": 38928384,
+      "config_hash": "26dc163ceec855451174acd905b5be72983667d97a16bcfd91c1932e71d14b38",
+      "mask": "HHMMHHHMHMMHHLLLLLLLLLLLLLMLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G1+G6": {
+      "cache_bytes": 38928384,
+      "config_hash": "4012506a3f6414a865bc21281d274e57e7260831892b58420a1994ea3eb51eca",
+      "mask": "HHMMHHHMMMMHHLMMLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G2": {
+      "cache_bytes": 38928384,
+      "config_hash": "687cd81cca2820ef9646b32e8d93e6ff33bb145505234bd7bed37f225b62874f",
+      "mask": "HHMMHHHMHMHLMHLLLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G2+G3": {
+      "cache_bytes": 38928384,
+      "config_hash": "68b5f00a2f32579720a9caa49b79e8f434412b899799994fa8c79b53bb004007",
+      "mask": "HHMMHHHMHMHLMHLLLLLLLLLLLMLLLHLLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G2+G4": {
+      "cache_bytes": 38928384,
+      "config_hash": "32bea865e389f268e45eaad9dd8b3cbdef2a651b3564f15112d1f4294ab39b9f",
+      "mask": "HHMMHHHMHMHLMHLLLLLLLLLLLMLLLLHLLLHL",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G2+G5": {
+      "cache_bytes": 38928384,
+      "config_hash": "19d674c583a7554d4e14538168d0c9aa6424e89aa375356021bf426a85b5c5d0",
+      "mask": "HHMMHHHMHMHLMHLLLLLLLLLLLLMLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G2+G6": {
+      "cache_bytes": 38928384,
+      "config_hash": "31cb79c028d2225e09083011ef20054b6326eef7786b3e790d930a35b271aa18",
+      "mask": "HHMMHHHMMMHLMHMMLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G3": {
+      "cache_bytes": 38928384,
+      "config_hash": "aff8ae9326d3e1fce15f262f49d3aa346175287e291f70255e34edec5a0d1dbd",
+      "mask": "HHMMHHHMHMHHMLLLLLLLLLLLLMLLLHLLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G3+G4": {
+      "cache_bytes": 38928384,
+      "config_hash": "82d770926cdadb68bdc198aa51752fe2e838c0a72a53bccd6c4ff9d61066041b",
+      "mask": "HHMMHHHMHMHHMLLLLLLLLLLLLMLLLHLLLLHL",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G3+G5": {
+      "cache_bytes": 38928384,
+      "config_hash": "7bb07221578633aef0b31b516fb4aeece3a6d37eb39c88bad1339371e6325ed9",
+      "mask": "HHMMHHHMHMHHMLLLLLLLLLLLLLMLLHLLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G3+G6": {
+      "cache_bytes": 38928384,
+      "config_hash": "afc4806e1c23e760c533c003bff3f946b136ee43da426f1e100bb3e3886d9aa1",
+      "mask": "HHMMHHHMMMHHMLMMLLLLLLLLLMLLLHLLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G4": {
+      "cache_bytes": 38928384,
+      "config_hash": "bb9eb8410b278b3714bcf46582c6a6546709b023678dde41ee6519f5a15e18dd",
+      "mask": "HHMMHHHMHMHHMLLLLLLLLLLLLMLLLLHLLLHL",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G4+G5": {
+      "cache_bytes": 38928384,
+      "config_hash": "c8f3b32988201a6a10724bf1e841edc4b6c3acdd164b425c6c0ebe7840f95974",
+      "mask": "HHMMHHHMHMHHMLLLLLLLLLLLLLMLLLHLLLHL",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G4+G6": {
+      "cache_bytes": 38928384,
+      "config_hash": "24f51b6262960f12b470d29fa7b893e1082f5ce69c4412dd482e37e88a36a7d0",
+      "mask": "HHMMHHHMMMHHMLMMLLLLLLLLLMLLLLHLLLHL",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G5": {
+      "cache_bytes": 38928384,
+      "config_hash": "eb5c828ad10ec8e62acbd7808e26a58a9ded41248cf1c5085c3d144ba8e34988",
+      "mask": "HHMMHHHMHMHHMLLLLLLLLLLLLLMLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G5+G6": {
+      "cache_bytes": 38928384,
+      "config_hash": "d262aa52ec6475e424be0801a55cff16c80096fa45f53fe2e8e48f5c64addd05",
+      "mask": "HHMMHHHMMMHHMLMMLLLLLLLLLLMLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G6": {
+      "cache_bytes": 38928384,
+      "config_hash": "1ea69f7b6c4ae22f990a25f1af60e3625f09340a7514f7626b52e0ae20852546",
+      "mask": "HHMMHHHMMMHHMLMMLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G7": {
+      "cache_bytes": 38928384,
+      "config_hash": "007da9bac7423edd578fc4b0c54f6d071078be687b0308aeb88fe4e0c4e0f59b",
+      "mask": "HHMMHHMMHMHHMLLLMMLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G7+G1": {
+      "cache_bytes": 38928384,
+      "config_hash": "23f287a8aa88685bca95fb21b61548dee8e530ad4b95f111b2a0a10db87313ff",
+      "mask": "HHMMHHMMHMMHHLLLMMLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G7+G2": {
+      "cache_bytes": 38928384,
+      "config_hash": "8f55da0c2004a3fefb437df8324e6b74956ca6a6c62c52ac61b613f6abe4a086",
+      "mask": "HHMMHHMMHMHLMHLLMMLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G7+G3": {
+      "cache_bytes": 38928384,
+      "config_hash": "7cddfad29e9686d660cb953a872061e3a96195cdcdfd29c730a41a072542d312",
+      "mask": "HHMMHHMMHMHHMLLLMMLLLLLLLMLLLHLLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G7+G4": {
+      "cache_bytes": 38928384,
+      "config_hash": "f49be32e665d421b2a33678701a478ff23cc45f21f21b53e84892fae987ce45e",
+      "mask": "HHMMHHMMHMHHMLLLMMLLLLLLLMLLLLHLLLHL",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G7+G5": {
+      "cache_bytes": 38928384,
+      "config_hash": "0fb4859e4ae93b1475e7a562b2383a6f7cb984aab6fd565174cd66509968592a",
+      "mask": "HHMMHHMMHMHHMLLLMMLLLLLLLLMLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G7+G6": {
+      "cache_bytes": 38928384,
+      "config_hash": "457029c6dc63ff2781d46402465a943694e96d1b117e823028078b2d23664e0f",
+      "mask": "HHMMHHMMMMHHMLMMMMLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G7+G8": {
+      "cache_bytes": 38928384,
+      "config_hash": "8102e54118d14a7717289f288efb03021b2c5f88d0d5e7618d39a442ddf85fcc",
+      "mask": "HHHLHHMLHMHHMLLLMMLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G8": {
+      "cache_bytes": 38928384,
+      "config_hash": "9895f3a4167261e3ca77e066e25339f3f964718ac1a07e2df510147163558e09",
+      "mask": "HHHLHHHLHMHHMLLLLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G8+G1": {
+      "cache_bytes": 38928384,
+      "config_hash": "f582a545468ae63f0a6010b91f4217d7dd54706b22296dd95f1f4314c248aa5b",
+      "mask": "HHHLHHHLHMMHHLLLLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G8+G2": {
+      "cache_bytes": 38928384,
+      "config_hash": "2b888a923ccd0e78351fa0e7d7ba55338ea7e75c81a8cf255470d39480f7b5e4",
+      "mask": "HHHLHHHLHMHLMHLLLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G8+G3": {
+      "cache_bytes": 38928384,
+      "config_hash": "baa8bb017d5152a2f665763482dc82f47b924e223e4802bbf6b213fd7901df67",
+      "mask": "HHHLHHHLHMHHMLLLLLLLLLLLLMLLLHLLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G8+G4": {
+      "cache_bytes": 38928384,
+      "config_hash": "5e290777c4087201e2b5fbcb39246573d18aa0e673a6621ddff7855b0fa4b6b7",
+      "mask": "HHHLHHHLHMHHMLLLLLLLLLLLLMLLLLHLLLHL",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G8+G5": {
+      "cache_bytes": 38928384,
+      "config_hash": "5ea55786296262769c1c1eb18fe6e97d889c38bb9aec1f840c0851eb9f6624ef",
+      "mask": "HHHLHHHLHMHHMLLLLLLLLLLLLLMLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "G8+G6": {
+      "cache_bytes": 38928384,
+      "config_hash": "f3a4ea446e1e8a50bae24773bf347aa9d1fdf8d8d5465512025d4b7e179a9869",
+      "mask": "HHHLHHHLMMHHMLMMLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    }
+  },
+  "documents": [
+    {
+      "document_sha256": "c71975ad41a7ef166d7da6e9b1c3cc77a63bf6091572f5ffac1b9ddabfe1971d",
+      "file": "calibration_00.bin",
+      "model": "qwen3_4b",
+      "number": "0",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Rocky Mountain Horse =",
+      "tokens_sha256": "7c678f92116bd2f2c6438ae371a1b9a318f9dfc8fa2f017cc68ca38c15424fe9"
+    },
+    {
+      "document_sha256": "922ea9fbb607e5c5408b1898c589d9b868df0d68802cfe4bcc6c854cd7179291",
+      "file": "calibration_01.bin",
+      "model": "qwen3_4b",
+      "number": "1",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= U2 concert in Sarajevo =",
+      "tokens_sha256": "d15a2428e78df63f16102e08c469851395eeb0ff011fb66cdb32a25159ed2e97"
+    },
+    {
+      "document_sha256": "687f272d13f9eab33047460b7f6231d44e833995481e42ebd008ff12b664dcd3",
+      "file": "calibration_02.bin",
+      "model": "qwen3_4b",
+      "number": "2",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Art Ross =",
+      "tokens_sha256": "3bf61d0b0a8309d886be0aabcdb599da872f0eb9e73fc3bde2a43e9869e39f84"
+    },
+    {
+      "document_sha256": "4d8f2be4d276ff70b88fd63bbb3c3ecef65b89388286669f4c7743978e8f090d",
+      "file": "calibration_03.bin",
+      "model": "qwen3_4b",
+      "number": "3",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Hoyt Wilhelm =",
+      "tokens_sha256": "033d9eea1619bf4e35d3f1a8619b7ee75b72ac36ee8999f4182edc1d2b603b65"
+    },
+    {
+      "document_sha256": "b8b418aae2ff1b494379eada8b4a4f89ec638fd7b2aa8cdbbb1427684110fc27",
+      "file": "calibration_04.bin",
+      "model": "qwen3_4b",
+      "number": "4",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Edward Creutz =",
+      "tokens_sha256": "b6f702855f52fb08e3eabba42efb806f1bb8ba035cfe8907bef783e96fc55171"
+    },
+    {
+      "document_sha256": "cceb3c1664dba99626d320f0c048ac94e70c69eab496d095482db954fccccda5",
+      "file": "calibration_05.bin",
+      "model": "qwen3_4b",
+      "number": "5",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Brandon Minor =",
+      "tokens_sha256": "29f6ac18c3ee841242890a912d150a527d3cbd0ae00cfa7bfabcf9f7c389372a"
+    },
+    {
+      "document_sha256": "c5c913f6bfeece79c6b448311f9afbe023d498d75dcb09512ddb328fed39bb09",
+      "file": "calibration_06.bin",
+      "model": "qwen3_4b",
+      "number": "6",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Boy @-@ Scoutz ' n the Hood =",
+      "tokens_sha256": "441d6fcc3c142490c2b0af87554c8f70648ab8047decff29c02baa54f76989d1"
+    },
+    {
+      "document_sha256": "e9f28d68ec65155080437d7f2c7b2de9204be9b2ff314407ef4b18b3f1e79172",
+      "file": "calibration_07.bin",
+      "model": "qwen3_4b",
+      "number": "7",
+      "offset": "50",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Residence of the United States Ambassador to the United Nations =",
+      "tokens_sha256": "bb70a2b4111defc1b6f38f602e52bbd114fcb25c08e3c98d53f9798f4ec6b974"
+    },
+    {
+      "document_sha256": "6e3f83cf4dc3c93b98ffca0232528dba76934e2a9045ae8d0644e7577a81fe9b",
+      "file": "calibration_08.bin",
+      "model": "qwen3_4b",
+      "number": "8",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Ernie Cooksey =",
+      "tokens_sha256": "3a3310ec59cca08754f31cd90649395cce9a0033fd57d57336cc9c1967fb21ea"
+    },
+    {
+      "document_sha256": "674a7c064976726914bfd04b69c559cc45675c0b2b6c27274526f844af2a4937",
+      "file": "calibration_09.bin",
+      "model": "qwen3_4b",
+      "number": "9",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Jin \u2013 Song Wars =",
+      "tokens_sha256": "a41f922ee92452a785f54c451234c6ef781cb334a9e144f0c807e9b78c4e1e79"
+    },
+    {
+      "document_sha256": "6be7eb7e55df38df3e593e07b2b903fa9a28f1964657057f34b95546f1727213",
+      "file": "calibration_10.bin",
+      "model": "qwen3_4b",
+      "number": "10",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Hoysala literature =",
+      "tokens_sha256": "e6257bd26d61e5795caa1613625314affe26cfea2b5c82d283030489471a0fba"
+    },
+    {
+      "document_sha256": "a7f92f6a95bbc61893eb6f3b3f000003cedc8f13d69fa9c2a633481a9ec2fcd0",
+      "file": "calibration_11.bin",
+      "model": "qwen3_4b",
+      "number": "11",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Midge ( Barbie ) =",
+      "tokens_sha256": "c86a4525e8570c7a2db1d7d5602f1b24ffeaf1f6addcd5b26856f3664d7dc67d"
+    },
+    {
+      "document_sha256": "06f76d627877df6bf140135a779f56f70367d03900153e5abfb1e5b905a701f5",
+      "file": "calibration_12.bin",
+      "model": "qwen3_4b",
+      "number": "12",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Arikamedu =",
+      "tokens_sha256": "981d26d9de6dc9f65d399f11b42851bba6360c877a943d0e680a7a0e0b7d1c3c"
+    },
+    {
+      "document_sha256": "0f8027dd327e3aceac3bbd1ded02c89e2e3aa8fca59c82398bc89e6665b5d994",
+      "file": "calibration_13.bin",
+      "model": "qwen3_4b",
+      "number": "13",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Arnhem Oosterbeek War Cemetery =",
+      "tokens_sha256": "ff722d4d47070d7744cf4e9eb1b0f0fb9ce1082d3145619704f62be9b61b8629"
+    },
+    {
+      "document_sha256": "09bac7193a24e1f5cb2d8abc680bfb552d688796ca35056fffd414388e2491d7",
+      "file": "calibration_14.bin",
+      "model": "qwen3_4b",
+      "number": "14",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Ode to a Nightingale =",
+      "tokens_sha256": "085f0113524a2a119e52debe0b0198ccacc233045c9578d7dd06323c0731e539"
+    },
+    {
+      "document_sha256": "ebe51717a70b495d468028de4cb107cdcfce472799594fdcdec6920307743fbb",
+      "file": "calibration_15.bin",
+      "model": "qwen3_4b",
+      "number": "15",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= LiSA ( Japanese musician , born 1987 ) =",
+      "tokens_sha256": "f63837ddf9ace3ed5279786a976a1d541b5bf1760c59918485d7d6bbb2000ef5"
+    },
+    {
+      "document_sha256": "fd66738f56a83fa26ad77defbd89a6c28a36e682ab7fc77e2ca9334ad90d1c6e",
+      "file": "calibration_16.bin",
+      "model": "qwen3_4b",
+      "number": "16",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Music of Chrono Cross =",
+      "tokens_sha256": "fe73a2964f3a96afda99b4b7221593314cab91730061058a81be6371740ab6dd"
+    },
+    {
+      "document_sha256": "2c4b8d0122fbd5786db3f84b57206a826a0285cfef6e21795ec2f43992c1cebb",
+      "file": "calibration_17.bin",
+      "model": "qwen3_4b",
+      "number": "17",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Dover Athletic F.C. =",
+      "tokens_sha256": "0e68449c72cbbac8db9b3e037f126497963bad847705aabda041fc20419273ee"
+    },
+    {
+      "document_sha256": "e84d97fc2cf6ae667f81b06349649d25dcb4c789a616c46e5ba45493540534ba",
+      "file": "calibration_18.bin",
+      "model": "qwen3_4b",
+      "number": "18",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Jenova Chen =",
+      "tokens_sha256": "4d5fe0fef7b61d9b96256b92e50f1f6bc86d374527e4328ed697f50c2ad9be8c"
+    },
+    {
+      "document_sha256": "314d62258d7628a14f8e07e7490a6231e1351001c082b39699145128150ebbe4",
+      "file": "calibration_19.bin",
+      "model": "qwen3_4b",
+      "number": "19",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= New York State Route 448 =",
+      "tokens_sha256": "f969948af105969e6bd9dc774c27a0694da804bcb2675e716787a4216d92d12f"
+    },
+    {
+      "document_sha256": "7bfb6c7efc594a5aa08f4975826afe5b4d309703be2537b0cc36cf35e7a7176a",
+      "file": "calibration_20.bin",
+      "model": "qwen3_4b",
+      "number": "20",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Politics of Croatia =",
+      "tokens_sha256": "7440db02ffb5fd09f1982ebaefb082f475337c982aa582e4c86b4e6f3910c714"
+    },
+    {
+      "document_sha256": "c940ae7045c07196411bca2c294827139b74c1055332bfd7b675f76c6c18b04b",
+      "file": "calibration_21.bin",
+      "model": "qwen3_4b",
+      "number": "21",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Loose ( Nelly Furtado album ) =",
+      "tokens_sha256": "7eaab9185ee4cc05782984c6dc6d35d7a835b346ad1593fd54af651f67428cf1"
+    },
+    {
+      "document_sha256": "0497d4bec9efaae17ca653237708cc884ae1c17c8aec508ee7dacc938293cb1c",
+      "file": "calibration_22.bin",
+      "model": "qwen3_4b",
+      "number": "22",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Sarnia =",
+      "tokens_sha256": "9515c493ba51efb171350310837a55418fb2c4a58006802c6f60aed4eb110001"
+    },
+    {
+      "document_sha256": "fef46f07e30de6903ac5fd62a1f719fcf1a6d1b13d58ea94712dd13b13de872f",
+      "file": "calibration_23.bin",
+      "model": "qwen3_4b",
+      "number": "23",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Daydream ( Mariah Carey album ) =",
+      "tokens_sha256": "20811f4370c7020eb603b137da798aa44af2593c9385cf7da71fe03dcb0bcbc7"
+    },
+    {
+      "document_sha256": "d54e9c39319b10d3ea739a8405fb19abfc3edd13430c071f2861d102a401a425",
+      "file": "calibration_24.bin",
+      "model": "qwen3_4b",
+      "number": "24",
+      "offset": "141",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Jessie Stephen =",
+      "tokens_sha256": "246526c19e4a5f64bdfa1acc8b6c994c0ab81d1eacaee8bfe4c03d65baf6eefc"
+    },
+    {
+      "document_sha256": "373b4b22dad6aae5a59f927e94749fec1e839ac04be7dab54f11b4e82e098d4e",
+      "file": "calibration_25.bin",
+      "model": "qwen3_4b",
+      "number": "25",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Kaboom ( Parks and Recreation ) =",
+      "tokens_sha256": "e195f23b7c3717432aa2e5b35c41d504f73971f8870432c65c442249c61b8f6d"
+    },
+    {
+      "document_sha256": "142bfde9529b170261786a652624a4f5db67691a567d30c1438add5ced77b1a0",
+      "file": "calibration_26.bin",
+      "model": "qwen3_4b",
+      "number": "26",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Stanley Price Weir =",
+      "tokens_sha256": "cd9a930703959681da6776d0fd82cfdcde95a28c446f4e1df1e084b137a846ee"
+    },
+    {
+      "document_sha256": "f3612a7554f17738fe28a337930a3fcbb8c05d8e6663dd73fb84aa6fc734f559",
+      "file": "calibration_27.bin",
+      "model": "qwen3_4b",
+      "number": "27",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= St Peulan 's Church , Llanbeulan =",
+      "tokens_sha256": "20df9f721c2f0ecc845be553b864759dd57e1d2bb1bf552c5220a6fbc52f3b96"
+    },
+    {
+      "document_sha256": "7354f7b61cc2f68b6bcdeab1f2c802348a1caa67b07cdefcb341c13c6b99f6ca",
+      "file": "calibration_28.bin",
+      "model": "qwen3_4b",
+      "number": "28",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Chasing Vermeer =",
+      "tokens_sha256": "94c71848ebde9c307269f5fd6042b0e627bfad5719d63ab7d950651edd04bac6"
+    },
+    {
+      "document_sha256": "b11a5962a613234c682a59c31253dcdec4237e95fb9b3e4d94f39e5bc9ffebff",
+      "file": "calibration_29.bin",
+      "model": "qwen3_4b",
+      "number": "29",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Skye =",
+      "tokens_sha256": "6a98ac248f4daa1d9d6187e0628a6102b4871c367abbfd8431791e5bc6122834"
+    },
+    {
+      "document_sha256": "60b934d045b1e6c217bcdeb56ceadab3694d9e04a4e13f460932c30f9a08c92d",
+      "file": "calibration_30.bin",
+      "model": "qwen3_4b",
+      "number": "30",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Don 't You Wanna Stay =",
+      "tokens_sha256": "b178318dfa3a40333bb8c30b43a049aa56dd6327a5a7ecac707ac622f2ddc0c6"
+    },
+    {
+      "document_sha256": "7369d739a971d51da691ec7988368be578ac3a3d1fa6509974378d091f79de32",
+      "file": "calibration_31.bin",
+      "model": "qwen3_4b",
+      "number": "31",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Elephanta Caves =",
+      "tokens_sha256": "0b734cd8421c93ab284795ed1d7ccb632adc1108e357ccfac19b0dffc69ba2ef"
+    },
+    {
+      "document_sha256": "ccd6a2d040b8b7d3577176d4b4ad5396093d7bc99d32f71ccb921b2df2a62774",
+      "file": "calibration_32.bin",
+      "model": "qwen3_4b",
+      "number": "32",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Jeremi Wi\u015bniowiecki =",
+      "tokens_sha256": "eaa8055163943386e20e345c62799835f76c9821afe3d154d542b7fd17614998"
+    },
+    {
+      "document_sha256": "1ea5ce77336dbcfc0904792d81ef5da2e0e8eacb12aef90b1d0d50b736c50bc7",
+      "file": "calibration_33.bin",
+      "model": "qwen3_4b",
+      "number": "33",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Christmas 1994 nor 'easter =",
+      "tokens_sha256": "f3328cf163a7348017374be2800a663d4b8e6821e573831bd10ea20ad08a5b21"
+    },
+    {
+      "document_sha256": "f18767fc13c57484fff95d8c6874ad07f0a44f68260c96513dc447496ca9562a",
+      "file": "calibration_34.bin",
+      "model": "qwen3_4b",
+      "number": "34",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Kir 'Shara =",
+      "tokens_sha256": "fe4c8983b8ff13efc922e8227c414c5641d428a315b5d9288910fb74643fb778"
+    },
+    {
+      "document_sha256": "9a859a5fd389cc035a285570c29d7879f10c3f1d2d183c1857d9dd533ce79bfc",
+      "file": "calibration_35.bin",
+      "model": "qwen3_4b",
+      "number": "35",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Bart vs. Australia =",
+      "tokens_sha256": "7420bad73a6ec6228df56857d10ef76cfe57e6582698ea6e34fae78d7705ab8f"
+    },
+    {
+      "document_sha256": "9b4ab9652cdbc6d2d28c3a56514e21955c33fea9d0d8f5f4ec1aea24ec852002",
+      "file": "calibration_36.bin",
+      "model": "qwen3_4b",
+      "number": "36",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= If I Never See Your Face Again =",
+      "tokens_sha256": "a769938889ee05f8d76043fa75211aa1d5297baefbd42e3041a5713dcbe4b2ca"
+    },
+    {
+      "document_sha256": "14e8f2cb25781d364c4472910b7a587c99f80aa159ad8fb17cc63170e12f95de",
+      "file": "calibration_37.bin",
+      "model": "qwen3_4b",
+      "number": "37",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Trials and Tribble @-@ ations =",
+      "tokens_sha256": "59ed85288a3ca2a1283bf19714db111e08e5ad49c56428b9ff9e2f95139243cb"
+    },
+    {
+      "document_sha256": "37015e4d98b88cd40d1d90fb88c8685149131743cfaf1fa8980338736ce3dc82",
+      "file": "calibration_38.bin",
+      "model": "qwen3_4b",
+      "number": "38",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Chapter 1 ( House of Cards ) =",
+      "tokens_sha256": "ae5a127157ca733439ebe03e974c479510eb43bce64ada226ead40391040003d"
+    },
+    {
+      "document_sha256": "5078d037fdd2562f9810b07561a30fccca087af2b64acab9fc7df45405326974",
+      "file": "calibration_39.bin",
+      "model": "qwen3_4b",
+      "number": "39",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= The Moth ( Lost ) =",
+      "tokens_sha256": "8d6eeeb495aca45a6a7ec5f4ca64bb71b38798074babf6e5725ea843f8657f25"
+    },
+    {
+      "document_sha256": "afaccc1eba562a3c6a7478df4b8766c1edfdf71b473907d083656e568dba3fcc",
+      "file": "calibration_40.bin",
+      "model": "qwen3_4b",
+      "number": "40",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= The Dreamscape =",
+      "tokens_sha256": "849890d07d0b66fd4edb92bb93cc07ab819283839e559a80c78f2dda1556e8a7"
+    },
+    {
+      "document_sha256": "26a01640003fdfff03f411e6d36621529aafb36d2690192b8b5c1f2a697bca51",
+      "file": "calibration_41.bin",
+      "model": "qwen3_4b",
+      "number": "41",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Karamokho Alfa =",
+      "tokens_sha256": "c1ee6e227bd2baeea6217e85c2d58859a96c34733aaf1b26ce8c44c7cd96115f"
+    },
+    {
+      "document_sha256": "b121a11323b03b9b780e5b609eddfa23df47fc4945cb05e39f615b26315ecfab",
+      "file": "calibration_42.bin",
+      "model": "qwen3_4b",
+      "number": "42",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= The Stolen Eagle =",
+      "tokens_sha256": "9238170d9d969d909a38030911d9745f1e412b5f41be0eea7984118a0575fe5b"
+    },
+    {
+      "document_sha256": "b5aeb1f7a8039d52f16c67124642dc12e34f5a733daabb68c2b36dc641418ac0",
+      "file": "calibration_43.bin",
+      "model": "qwen3_4b",
+      "number": "43",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= The Tempest ( album ) =",
+      "tokens_sha256": "989e5a6432f16c386f8402ee5c39aa72aa13e063462c496e9a859cee56268749"
+    },
+    {
+      "document_sha256": "0c843ee1c6313c15444805917500392cc9fe0bec6af5a529e94cc9613f69cf47",
+      "file": "calibration_44.bin",
+      "model": "qwen3_4b",
+      "number": "44",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Amylostereum =",
+      "tokens_sha256": "fef1a7c8085e5c5b00e1cbb4ee355ef5515e83f63b2e2309f5563d95f8494c21"
+    },
+    {
+      "document_sha256": "5a8a02cda86bb71443d47dc751be58fe9c4f4d07f763dc4c7e589ff4fcdba20f",
+      "file": "calibration_45.bin",
+      "model": "qwen3_4b",
+      "number": "45",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Awakening ( Star Trek : Enterprise ) =",
+      "tokens_sha256": "e03f719b302454a272b68b06cf8f9bd2f982b65b4aacc3229f36c4972b8c1900"
+    },
+    {
+      "document_sha256": "50f9288621577ac5cbea7cd37f4ef5961c8f9d81df4f83e38bef438a0645bbb0",
+      "file": "calibration_46.bin",
+      "model": "qwen3_4b",
+      "number": "46",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Cougar =",
+      "tokens_sha256": "559b248f9f9b50414c70645b333a601161e8e17b6305fd4601bb41a97ac9d543"
+    },
+    {
+      "document_sha256": "06b54f42164af3a4f975bf0073991bcdfd71a4ff566a925d76658db660b5d90b",
+      "file": "calibration_47.bin",
+      "model": "qwen3_4b",
+      "number": "47",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Protein =",
+      "tokens_sha256": "d7e0e788fd18d1768e750236035a8bac5e5ea2a681b5fdc1c464516e04600719"
+    },
+    {
+      "document_sha256": "184839644b8e3bee28b686679b8e5b8be4f7d408514c4fb362be0e844bf750d9",
+      "file": "calibration_48.bin",
+      "model": "qwen3_4b",
+      "number": "48",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Perfect Dark ( 2010 video game ) =",
+      "tokens_sha256": "225ed576b0d1a41dc015cf9d2f3be1c44fb782a17772b59a084f8f55d99b7b09"
+    },
+    {
+      "document_sha256": "2d82c739879b55be5056c928f8205e97a3a3d5b62caeaafe63930d789c7dcb4b",
+      "file": "calibration_49.bin",
+      "model": "qwen3_4b",
+      "number": "49",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= 1955 Atlantic hurricane season =",
+      "tokens_sha256": "fc232ddba3c5d5dee03738fbb227e4b5648d2f53d797e726f60d42f7bc4748d7"
+    },
+    {
+      "document_sha256": "a7606b50fbfc158bd3f1ac6f833f2761b7e62a3744311c0d83ed9638a0947d29",
+      "file": "calibration_50.bin",
+      "model": "qwen3_4b",
+      "number": "50",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= USS Atlanta ( 1861 ) =",
+      "tokens_sha256": "5283c6dc8e85ae6ab4fae6ebe1e50cc94b44580731571a5e87a01010fda85097"
+    },
+    {
+      "document_sha256": "b824850dcbd385e2d1cac440ce48aee1247fbe782199419d1fcf2869ab9b2936",
+      "file": "calibration_51.bin",
+      "model": "qwen3_4b",
+      "number": "51",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Portrait of Monsieur Bertin =",
+      "tokens_sha256": "f4539dde5e59b98acbb0c2244f150861d2ec0bdcd582bcb0d80d49cea0de9927"
+    },
+    {
+      "document_sha256": "758713f538d01800a02f86357520ffd0ef2a3f0c96db5443d82d0186f3f24271",
+      "file": "calibration_52.bin",
+      "model": "qwen3_4b",
+      "number": "52",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Cater 2 U =",
+      "tokens_sha256": "59d6666126267d3a13b39605b317f1853d3d3d424b16fc539509f6ae197f0e11"
+    },
+    {
+      "document_sha256": "dfb8a7dc2b18fae7c8c69b9cb0dcf91380b2062268bab47c40ba57edbcde42fa",
+      "file": "calibration_53.bin",
+      "model": "qwen3_4b",
+      "number": "53",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= 1939 Pacific hurricane season =",
+      "tokens_sha256": "a968c00b7f0ecfcb58ae425e6331b8df09d526629674837a70b2b86add598957"
+    },
+    {
+      "document_sha256": "4330c3797b6a4641cf438cf18ac0c5eb4bf8dad1df0e3041f561259bc6e9cbd5",
+      "file": "calibration_54.bin",
+      "model": "qwen3_4b",
+      "number": "54",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= First Light ( Rebecca Stead novel ) =",
+      "tokens_sha256": "13be74a78a8333cbece02390d0ec77db257d2b38e10c0c401dd34bd719d9b768"
+    },
+    {
+      "document_sha256": "d89277996946590b74b62c260f6a907a0735819fbca1bdda96f9e811c6a2b3b9",
+      "file": "calibration_55.bin",
+      "model": "qwen3_4b",
+      "number": "55",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Patriarchal Cathedral of the Holy Ascension of God =",
+      "tokens_sha256": "be5fe54f003a2ca8eaeacae8e85869bb4bf306eaf7cde3b7ad54d745567e1621"
+    },
+    {
+      "document_sha256": "263cbfef4798f184e83eaf82e430291838c87a4e5d9794a2743a7728847c6773",
+      "file": "calibration_56.bin",
+      "model": "qwen3_4b",
+      "number": "56",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= God 's Choice =",
+      "tokens_sha256": "16e258d7c7d7c5080eb413ff2e57801e79dd858e8a8b6e684507ca163056d0e7"
+    },
+    {
+      "document_sha256": "ae5a3755c26027f1edab9178b6d79d73b5503d73eecb1e15972b1786fceb0057",
+      "file": "calibration_57.bin",
+      "model": "qwen3_4b",
+      "number": "57",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Gold dollar =",
+      "tokens_sha256": "4822cd0f80c73234965ce2057e7aeff9fb3679c19fe1f8011b893e773e6ad17b"
+    },
+    {
+      "document_sha256": "f0bff8945909e54ee43c3aee653090ac3e8a8dda70ba09b33576a6a47b9f72e0",
+      "file": "calibration_58.bin",
+      "model": "qwen3_4b",
+      "number": "58",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= A4232 road =",
+      "tokens_sha256": "02bc93f519ca68a140a0217dc93d916adc208946cd2b122c71795cc31b665d5d"
+    },
+    {
+      "document_sha256": "5770b55c48ef4cdf2ed26000d3865c4f0a8f4ca9193041b0abc00197653069f4",
+      "file": "calibration_59.bin",
+      "model": "qwen3_4b",
+      "number": "59",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Xenon =",
+      "tokens_sha256": "fbc6e53200f6192999a6fa2bbd66a91980b45f072169594e1ba467381d43efeb"
+    },
+    {
+      "document_sha256": "91f0711737832364b6e47afcd20dc68e94b1b0375aaaea4eb582d26d34a3e2ce",
+      "file": "calibration_60.bin",
+      "model": "qwen3_4b",
+      "number": "60",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= James Robert Baker =",
+      "tokens_sha256": "1fe262b20ed29512f97c040082a3cc5aa2914b2663b7c2ed773c5e18ec8570ad"
+    },
+    {
+      "document_sha256": "7a1b7b254fd521cc17136356f184d2fc9e430c4fe931eb21a39f9dbec20eec2e",
+      "file": "calibration_61.bin",
+      "model": "qwen3_4b",
+      "number": "61",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Sentence spacing =",
+      "tokens_sha256": "a656165f2bd8de4d5099cf1af4f4fc9664ad401ec3f345af362416965abe614d"
+    },
+    {
+      "document_sha256": "b8eb8e9044057f94e189a02a29ff3d540c16e0e1f630506504353b35edc500b0",
+      "file": "calibration_62.bin",
+      "model": "qwen3_4b",
+      "number": "62",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= Nina Simone =",
+      "tokens_sha256": "89f65d11834b7a61a9250a1fe1b5f861f77e1f6ede1d2086f3f25f54d976e189"
+    },
+    {
+      "document_sha256": "6fe26646fdf2b6d1079e1eab8a51a8582f0cc5dfea47574beae3f60b0d34712f",
+      "file": "calibration_63.bin",
+      "model": "qwen3_4b",
+      "number": "63",
+      "offset": "256",
+      "scored_tokens": "1023",
+      "split": "calibration",
+      "title": "= You 're Gonna Love Tomorrow =",
+      "tokens_sha256": "51c615e0919396859c5216beadc0389185256226f7859d0210f21ab19b44e20c"
+    }
+  ],
+  "geometry": {
+    "ar": 128,
+    "cl": 1024,
+    "d": 128,
+    "kv_heads": 8,
+    "targets": 1023,
+    "tile": 256
+  },
+  "identity": "b709f015f855c50d9988ca00758145ebd9ed4dd2a715b6300c746b3fb8e2920a",
+  "lock": "a824227ee25d2ba2bf673328ffb36486d565d841725fd0e276989180f44613e4",
+  "model": "qwen3_4b",
+  "phase1": "8840c85d0df1f330dcc9f224076f628cc1aae676c46a28a95bc02861f611a5d5",
+  "scripts": {
+    "allocation_offline_model": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+    "boks_inputs": "f784a3334643de21ece490801f3bea466476052705d21a88905cbd48e1585736",
+    "jkq_measure": "ad84a584ab64582caa0e6c424b235a1d274af48bb9b60681cb5f6675cbe333b4",
+    "pgme2a_design": "26fc4f339c6f924f5053d9447d5979310b905f94830ef56362b802f63aad8cbd",
+    "pgme2a_gpu": "35b0bcef505c09745bf348fbc74df186e9567d34fb64435a0a45f1f4c4478956",
+    "projection_scoring": "9e91ecf4bf0c002a47c2e7e7ce3e4ead4bc7eeceb5d10bd3c7a629f7f3d4b027",
+    "tree_replay": "7dcfa85080568edda8cc4bb03fc3af1a048d418a47296afcb3d1280092d06b29"
+  },
+  "split": "calibration"
+}

@@ -1,0 +1,33 @@
+{
+  "documents": [
+    "calibration_24.bin",
+    "calibration_25.bin",
+    "calibration_26.bin",
+    "calibration_27.bin",
+    "calibration_28.bin",
+    "calibration_29.bin",
+    "calibration_30.bin",
+    "calibration_31.bin"
+  ],
+  "identity": "da194bd3a89c8ba1a3123737af972f7bfcc0b4833fbc3be1697226e70aac6710",
+  "label": "calibration_03",
+  "peak_bytes": 4481705984,
+  "placements": [
+    "A",
+    "A+G2",
+    "A+G4",
+    "A+G6",
+    "B",
+    "B+G2",
+    "B+G4",
+    "B+G6",
+    "C",
+    "C+G2",
+    "C+G4",
+    "C+G6"
+  ],
+  "reserved_bytes": 4517265408,
+  "seconds": 132.53518586303107,
+  "sha256": "8d6a0cfbbec3e618448102230dda8b7c715e8d61be5bf6202fca0a1011250bab",
+  "split": "calibration"
+}
