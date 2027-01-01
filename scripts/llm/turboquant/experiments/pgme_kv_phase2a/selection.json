@@ -1,0 +1,135 @@
+{
+  "archive": "b9a50f5a75d2c3ad57c1f4b155ea1eae38e1e2c9e28d0873634f1da728c3486e",
+  "base": "cb04540475220134a68bd608ea98a71a06fb24fc",
+  "bootstrap": 20000,
+  "calibration": "4afe271832ccb747fead5a1f5b9f9b97679f3e950f09f9c9fbf0d93289ee89bd",
+  "candidates": [
+    "G2",
+    "G4",
+    "G6"
+  ],
+  "columns": {
+    "direct": [
+      "G2+G4",
+      "G2+G6",
+      "G4+G6"
+    ],
+    "dp": [],
+    "others": [
+      "G2",
+      "G4",
+      "G6"
+    ]
+  },
+  "costs": "Per-method observed calibration keys only. Direct needs 3 pairs. Harmful reads all 5 probes plus 6 crosses and 4 base observations.",
+  "decisions": "091dbb7103cefb609bbda67ba7c2b671f4291a21c50eebccbea4dabafe047308",
+  "documents": "0c951bd2d50efc0b9783ec58437d2b8f2f371dfe01dbddefadf5fd8978a6f737",
+  "experiment": "Phase 2-A / Qwen3-4B. Same three candidates in all trials. No early exit, refitting or second iteration.",
+  "inference": "Pooled test PPL from expected NLL; paired document bootstrap at fixed selections and independent joint calibration/test resampling with reselection. Three hidden partner cases. No multiple-comparison correction.",
+  "marginal": "Eight original backgrounds per target, restricted to the three fixed candidates. The union of required cells has 27 placements.",
+  "methods": [
+    "dp",
+    "single",
+    "direct",
+    "marginal",
+    "original",
+    "A",
+    "B",
+    "C",
+    "G7",
+    "G8",
+    "early",
+    "late",
+    "harmful",
+    "random",
+    "G7+B",
+    "G7+C",
+    "G8+A",
+    "G8+B",
+    "G8+C",
+    "A+B",
+    "A+C"
+  ],
+  "orders": "8d5551680a3fc5542f8fcb266a0573cb305bebabbcfbc6b50e1cd125905e3c1c",
+  "pairs": {
+    "A+B": [
+      "A",
+      "B"
+    ],
+    "A+C": [
+      "A",
+      "C"
+    ],
+    "G7+B": [
+      "G7",
+      "B"
+    ],
+    "G7+C": [
+      "G7",
+      "C"
+    ],
+    "G8+A": [
+      "G8",
+      "A"
+    ],
+    "G8+B": [
+      "G8",
+      "B"
+    ],
+    "G8+C": [
+      "G8",
+      "C"
+    ],
+    "early": [
+      "G7",
+      "A"
+    ],
+    "late": [
+      "B",
+      "C"
+    ],
+    "original": [
+      "G7",
+      "G8"
+    ]
+  },
+  "phase1": "8840c85d0df1f330dcc9f224076f628cc1aae676c46a28a95bc02861f611a5d5",
+  "primary": "A+B versus B+C (late), N=64 on the new Test. Compare the same fixed B with A replacing C.",
+  "probes": [
+    "G7",
+    "G8",
+    "A",
+    "B",
+    "C"
+  ],
+  "random": "Uniform mixture of all ten independently scored two-probe policies. No fitting on Test.",
+  "rule": "Stable ascending numeric group order on tied scores, DP or exactly two groups. Probe ties G7,G8,A,B,C.",
+  "scripts": {
+    "pgme2a_data": "838c7c7f73bb3369e6a9fbc3dd0d24540775d2cf50f06ea3e892ab05e66973bf",
+    "pgme2a_design": "26fc4f339c6f924f5053d9447d5979310b905f94830ef56362b802f63aad8cbd",
+    "pgme2a_diagnostics": "597bed511261b0fcbf98ecc34778a39458f0a0e8b35197479b7765e7baf7488e",
+    "pgme2a_gpu": "35b0bcef505c09745bf348fbc74df186e9567d34fb64435a0a45f1f4c4478956",
+    "pgme2a_metrics": "727a50240c5b612316f875dbc22cac11c4987da6802c6f54227b4d5274ee36f1",
+    "pgme2a_search": "68082b0fc8cd98d25eb1d7ef7dc37ccfca0995715ea6e01e5767022c6e4571a5",
+    "pgme2a_select": "4f7445117144e8783c10c773daf76fdfcb3694389c8fc5b4a84cda630f6a7573",
+    "pgme2a_transfer": "acfbb36e5de01a87f683b86ae388ad5fcce588cb81f653b13e74f3217c8551ac"
+  },
+  "secondary": "All 100 archived nested prefixes at 8/16/32/48, all 10 pairs. Old Test descriptive only.",
+  "seed": 42,
+  "sizes": [
+    8,
+    16,
+    32,
+    48,
+    64
+  ],
+  "test_masks": [
+    "DP",
+    "G2",
+    "G4",
+    "G6",
+    "G2+G4",
+    "G2+G6",
+    "G4+G6"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "documents": [
+    "test_08.bin",
+    "test_09.bin",
+    "test_10.bin",
+    "test_11.bin",
+    "test_12.bin",
+    "test_13.bin",
+    "test_14.bin",
+    "test_15.bin"
+  ],
+  "identity": "ed06a0d9006b2d27a7b50cfbad500b4c02df19d68e35a09f0c50996672b608d5",
+  "label": "test_01",
+  "peak_bytes": 4062275584,
+  "placements": [
+    "DP",
+    "G2",
+    "G4",
+    "G6",
+    "G2+G4",
+    "G2+G6",
+    "G4+G6"
+  ],
+  "reserved_bytes": 4097835008,
+  "seconds": 66.19167484086938,
+  "sha256": "b3d5717f8167fec4b57475faf3778d6f9997eec9ed349d232038a5092f51ed8e",
+  "split": "test"
+}

@@ -1,0 +1,21 @@
+{
+  "identity": "ed06a0d9006b2d27a7b50cfbad500b4c02df19d68e35a09f0c50996672b608d5",
+  "records": [
+    {
+      "label": "test_00",
+      "sha256": "d6ff9c98e7617cbf82af86ab8f0c7bcf294c5b1e7273f352e4d34d88c4111069"
+    },
+    {
+      "label": "test_01",
+      "sha256": "284cde20c1444dc796296df6b15d2d18e08a1411366853371e00fcdca62e76ca"
+    },
+    {
+      "label": "test_02",
+      "sha256": "71b7650831915b43ed5c35b2fb0172cbe34d26fe5851fc7f64677b07d0072d34"
+    },
+    {
+      "label": "test_03",
+      "sha256": "b5fa6a5fa21559b274e86da7dda2768e5742bbb3ee2306d26f02d505ae89feef"
+    }
+  ]
+}
