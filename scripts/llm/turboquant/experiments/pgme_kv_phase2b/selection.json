@@ -1,0 +1,91 @@
+{
+  "analysis": "Primary contrast LCB vs Gate, same costs per permutation. Use paired document bootstrap. No extrapolation of incomplete panels. No repeat search.",
+  "archive": "b9a50f5a75d2c3ad57c1f4b155ea1eae38e1e2c9e28d0873634f1da728c3486e",
+  "base": "a63a8b5822de595b682baa2ee66cdb8b7927b276",
+  "bootstrap": 20000,
+  "calibration_only": [
+    "gate0.5",
+    "lcb0.5",
+    "gate2",
+    "lcb2"
+  ],
+  "calibration_seed": 43,
+  "docs": "0c951bd2d50efc0b9783ec58437d2b8f2f371dfe01dbddefadf5fd8978a6f737",
+  "existing": [
+    0,
+    2,
+    8,
+    10,
+    32,
+    34,
+    40
+  ],
+  "files": {
+    "coverage.csv": "c5074b4233e43dbacd01c515ae512cd6fc9831add2a1025b2e3ce5842f4d9786",
+    "decisions.csv": "5494a9ddbaff0d5b9a8f95d8d169a8e14b0e9a14c708067623791473badb9987",
+    "reproduction.csv": "28899347d95150ec4a082eff85b851333a6c359954f8cda82e3cde6421e647f3"
+  },
+  "limit": 224,
+  "methods": [
+    "dp",
+    "early",
+    "gate",
+    "lcb",
+    "single",
+    "direct",
+    "marginal",
+    "greedy",
+    "mean"
+  ],
+  "model": "qwen3_4b",
+  "new_codes": [
+    3,
+    12,
+    18,
+    24,
+    96,
+    130,
+    160
+  ],
+  "orders": "8d5551680a3fc5542f8fcb266a0573cb305bebabbcfbc6b50e1cd125905e3c1c",
+  "phase1": "8840c85d0df1f330dcc9f224076f628cc1aae676c46a28a95bc02861f611a5d5",
+  "phase2a": "4e4552792e42515024006fa8aaf1a6d36ed6c61f8a64b38dc65f62c88d6c5847",
+  "primary": [
+    "dp",
+    "early",
+    "gate",
+    "lcb"
+  ],
+  "requested": [
+    0,
+    2,
+    3,
+    8,
+    10,
+    12,
+    18,
+    24,
+    32,
+    34,
+    40,
+    96,
+    130,
+    160
+  ],
+  "rule": "lambda=1. Trigger if >=3 negative bounds. Mean or LCB top three. Probe earliest two remaining groups. Keep min(2, count(mu<0)) by mean conditional score; ties by group ID.",
+  "scope": "Both tests retrospective. New test for four primary methods only. Joint resampling on complete old panel only.",
+  "scripts": {
+    "boks_design": "ae1a534ed56867ace66d710dec7baad30afab56332af15c32e80edcc74b9a63f",
+    "pgme2a_design": "26fc4f339c6f924f5053d9447d5979310b905f94830ef56362b802f63aad8cbd",
+    "pgme2b_search": "d2db2c4a11bb7c61ce6dc5d304cc5fe0c3dc64d03f405e11c14a2bfccdf4b6dd",
+    "pgme2b_select": "db607412af94fe47b7b1024c47dba29288d4f40788b7c639a9346eb19e92f044",
+    "pgme_inputs": "41701652919dd61ea438673631f40e1d159a92c09571494852607b74704bfde5",
+    "pgme_search": "7d3ada20dc7666a0909baadfa5fbdfe3d25ac4cc8840e7dc2b74f6b1ef6eb7ec"
+  },
+  "sizes": [
+    32,
+    48,
+    64
+  ],
+  "test_seed": 42
+}

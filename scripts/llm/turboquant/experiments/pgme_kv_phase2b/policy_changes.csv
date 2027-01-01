@@ -1,0 +1,7 @@
+n,same_probes,orders,different_candidates,different_choice
+32,True,70,45,32
+32,False,30,30,8
+48,True,91,49,22
+48,False,9,9,0
+64,True,1,0,0
+64,False,0,0,0

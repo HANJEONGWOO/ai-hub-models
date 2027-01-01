@@ -1,0 +1,769 @@
+{
+  "base": "a63a8b5822de595b682baa2ee66cdb8b7927b276",
+  "configurations": {
+    "0": {
+      "cache_bytes": 38928384,
+      "config_hash": "33a5ff11d000751901abe4402da87b222ca8fcae3aebacb77a13eab242c8a72e",
+      "mask": "HHMMHHHMHMHHMLLLLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "1": {
+      "cache_bytes": 38928384,
+      "config_hash": "953be75d1f6d5f79c6012d6434e7778a02ea662f3f3b022b96590e3918fbaab5",
+      "mask": "HHMMHHHMHMMHHLLLLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "10": {
+      "cache_bytes": 38928384,
+      "config_hash": "32bea865e389f268e45eaad9dd8b3cbdef2a651b3564f15112d1f4294ab39b9f",
+      "mask": "HHMMHHHMHMHLMHLLLLLLLLLLLMLLLLHLLLHL",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "12": {
+      "cache_bytes": 38928384,
+      "config_hash": "82d770926cdadb68bdc198aa51752fe2e838c0a72a53bccd6c4ff9d61066041b",
+      "mask": "HHMMHHHMHMHHMLLLLLLLLLLLLMLLLHLLLLHL",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "128": {
+      "cache_bytes": 38928384,
+      "config_hash": "9895f3a4167261e3ca77e066e25339f3f964718ac1a07e2df510147163558e09",
+      "mask": "HHHLHHHLHMHHMLLLLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "129": {
+      "cache_bytes": 38928384,
+      "config_hash": "f582a545468ae63f0a6010b91f4217d7dd54706b22296dd95f1f4314c248aa5b",
+      "mask": "HHHLHHHLHMMHHLLLLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "130": {
+      "cache_bytes": 38928384,
+      "config_hash": "2b888a923ccd0e78351fa0e7d7ba55338ea7e75c81a8cf255470d39480f7b5e4",
+      "mask": "HHHLHHHLHMHLMHLLLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "132": {
+      "cache_bytes": 38928384,
+      "config_hash": "baa8bb017d5152a2f665763482dc82f47b924e223e4802bbf6b213fd7901df67",
+      "mask": "HHHLHHHLHMHHMLLLLLLLLLLLLMLLLHLLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "136": {
+      "cache_bytes": 38928384,
+      "config_hash": "5e290777c4087201e2b5fbcb39246573d18aa0e673a6621ddff7855b0fa4b6b7",
+      "mask": "HHHLHHHLHMHHMLLLLLLLLLLLLMLLLLHLLLHL",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "144": {
+      "cache_bytes": 38928384,
+      "config_hash": "5ea55786296262769c1c1eb18fe6e97d889c38bb9aec1f840c0851eb9f6624ef",
+      "mask": "HHHLHHHLHMHHMLLLLLLLLLLLLLMLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "16": {
+      "cache_bytes": 38928384,
+      "config_hash": "eb5c828ad10ec8e62acbd7808e26a58a9ded41248cf1c5085c3d144ba8e34988",
+      "mask": "HHMMHHHMHMHHMLLLLLLLLLLLLLMLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "160": {
+      "cache_bytes": 38928384,
+      "config_hash": "f3a4ea446e1e8a50bae24773bf347aa9d1fdf8d8d5465512025d4b7e179a9869",
+      "mask": "HHHLHHHLMMHHMLMMLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "17": {
+      "cache_bytes": 38928384,
+      "config_hash": "26dc163ceec855451174acd905b5be72983667d97a16bcfd91c1932e71d14b38",
+      "mask": "HHMMHHHMHMMHHLLLLLLLLLLLLLMLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "18": {
+      "cache_bytes": 38928384,
+      "config_hash": "19d674c583a7554d4e14538168d0c9aa6424e89aa375356021bf426a85b5c5d0",
+      "mask": "HHMMHHHMHMHLMHLLLLLLLLLLLLMLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "192": {
+      "cache_bytes": 38928384,
+      "config_hash": "8102e54118d14a7717289f288efb03021b2c5f88d0d5e7618d39a442ddf85fcc",
+      "mask": "HHHLHHMLHMHHMLLLMMLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "2": {
+      "cache_bytes": 38928384,
+      "config_hash": "687cd81cca2820ef9646b32e8d93e6ff33bb145505234bd7bed37f225b62874f",
+      "mask": "HHMMHHHMHMHLMHLLLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "20": {
+      "cache_bytes": 38928384,
+      "config_hash": "7bb07221578633aef0b31b516fb4aeece3a6d37eb39c88bad1339371e6325ed9",
+      "mask": "HHMMHHHMHMHHMLLLLLLLLLLLLLMLLHLLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "24": {
+      "cache_bytes": 38928384,
+      "config_hash": "c8f3b32988201a6a10724bf1e841edc4b6c3acdd164b425c6c0ebe7840f95974",
+      "mask": "HHMMHHHMHMHHMLLLLLLLLLLLLLMLLLHLLLHL",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "3": {
+      "cache_bytes": 38928384,
+      "config_hash": "5ebe357ae35493a460c2cdff0ec9aab9a50475212ca9624a0f4bf28b427298ff",
+      "mask": "HHMMHHHMHMMLHHLLLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "32": {
+      "cache_bytes": 38928384,
+      "config_hash": "1ea69f7b6c4ae22f990a25f1af60e3625f09340a7514f7626b52e0ae20852546",
+      "mask": "HHMMHHHMMMHHMLMMLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "33": {
+      "cache_bytes": 38928384,
+      "config_hash": "4012506a3f6414a865bc21281d274e57e7260831892b58420a1994ea3eb51eca",
+      "mask": "HHMMHHHMMMMHHLMMLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "34": {
+      "cache_bytes": 38928384,
+      "config_hash": "31cb79c028d2225e09083011ef20054b6326eef7786b3e790d930a35b271aa18",
+      "mask": "HHMMHHHMMMHLMHMMLLLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "36": {
+      "cache_bytes": 38928384,
+      "config_hash": "afc4806e1c23e760c533c003bff3f946b136ee43da426f1e100bb3e3886d9aa1",
+      "mask": "HHMMHHHMMMHHMLMMLLLLLLLLLMLLLHLLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "4": {
+      "cache_bytes": 38928384,
+      "config_hash": "aff8ae9326d3e1fce15f262f49d3aa346175287e291f70255e34edec5a0d1dbd",
+      "mask": "HHMMHHHMHMHHMLLLLLLLLLLLLMLLLHLLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "40": {
+      "cache_bytes": 38928384,
+      "config_hash": "24f51b6262960f12b470d29fa7b893e1082f5ce69c4412dd482e37e88a36a7d0",
+      "mask": "HHMMHHHMMMHHMLMMLLLLLLLLLMLLLLHLLLHL",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "48": {
+      "cache_bytes": 38928384,
+      "config_hash": "d262aa52ec6475e424be0801a55cff16c80096fa45f53fe2e8e48f5c64addd05",
+      "mask": "HHMMHHHMMMHHMLMMLLLLLLLLLLMLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "5": {
+      "cache_bytes": 38928384,
+      "config_hash": "d532028378fefec32b916426db589a2cf5cd833b4225e9ccf66b19533d64b996",
+      "mask": "HHMMHHHMHMMHHLLLLLLLLLLLLMLLLHLLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "6": {
+      "cache_bytes": 38928384,
+      "config_hash": "68b5f00a2f32579720a9caa49b79e8f434412b899799994fa8c79b53bb004007",
+      "mask": "HHMMHHHMHMHLMHLLLLLLLLLLLMLLLHLLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "64": {
+      "cache_bytes": 38928384,
+      "config_hash": "007da9bac7423edd578fc4b0c54f6d071078be687b0308aeb88fe4e0c4e0f59b",
+      "mask": "HHMMHHMMHMHHMLLLMMLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "65": {
+      "cache_bytes": 38928384,
+      "config_hash": "23f287a8aa88685bca95fb21b61548dee8e530ad4b95f111b2a0a10db87313ff",
+      "mask": "HHMMHHMMHMMHHLLLMMLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "66": {
+      "cache_bytes": 38928384,
+      "config_hash": "8f55da0c2004a3fefb437df8324e6b74956ca6a6c62c52ac61b613f6abe4a086",
+      "mask": "HHMMHHMMHMHLMHLLMMLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "68": {
+      "cache_bytes": 38928384,
+      "config_hash": "7cddfad29e9686d660cb953a872061e3a96195cdcdfd29c730a41a072542d312",
+      "mask": "HHMMHHMMHMHHMLLLMMLLLLLLLMLLLHLLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "72": {
+      "cache_bytes": 38928384,
+      "config_hash": "f49be32e665d421b2a33678701a478ff23cc45f21f21b53e84892fae987ce45e",
+      "mask": "HHMMHHMMHMHHMLLLMMLLLLLLLMLLLLHLLLHL",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "8": {
+      "cache_bytes": 38928384,
+      "config_hash": "bb9eb8410b278b3714bcf46582c6a6546709b023678dde41ee6519f5a15e18dd",
+      "mask": "HHMMHHHMHMHHMLLLLLLLLLLLLMLLLLHLLLHL",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "80": {
+      "cache_bytes": 38928384,
+      "config_hash": "0fb4859e4ae93b1475e7a562b2383a6f7cb984aab6fd565174cd66509968592a",
+      "mask": "HHMMHHMMHMHHMLLLMMLLLLLLLLMLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "9": {
+      "cache_bytes": 38928384,
+      "config_hash": "c8ce4df853b3621a9b6a87006e14d44eef7ab105267135b8e555403e4038593a",
+      "mask": "HHMMHHHMHMMHHLLLLLLLLLLLLMLLLLHLLLHL",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    },
+    "96": {
+      "cache_bytes": 38928384,
+      "config_hash": "457029c6dc63ff2781d46402465a943694e96d1b117e823028078b2d23664e0f",
+      "mask": "HHMMHHMMMMHHMLMMMMLLLLLLLMLLLLHLLLLH",
+      "payload_bytes": 37748736,
+      "scale_bytes": 1179648
+    }
+  },
+  "documents": [
+    {
+      "canonical_title": "arbeideren ( hamar )",
+      "document_sha256": "c7db7d071c406c5cee70e71bab6234da5f877fbe63275bbf11cbec57507f99bb",
+      "document_tokens": 3191,
+      "file": "test_00.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Arbeideren ( Hamar ) =",
+      "tokens": 1024,
+      "tokens_sha256": "f9a38d4a3f8d98b1429eb5ce0b8c3d8f3a7e4e94d456c4e52faa58b5be8667c3"
+    },
+    {
+      "canonical_title": "irresistible ( the x @-@ files )",
+      "document_sha256": "6390aa4634b16c1f2f406fc958719ca30ae1790235afb45696a8dd900a01bfb5",
+      "document_tokens": 2418,
+      "file": "test_01.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Irresistible ( The X @-@ Files ) =",
+      "tokens": 1024,
+      "tokens_sha256": "88eee66ce030c07969f6da86acce71150d58029f2d63b76792e685476bca7b1a"
+    },
+    {
+      "canonical_title": "murder of tom ap rhys pryce",
+      "document_sha256": "3310b3210fc11472afa44152dc5b37404ba777a7ded22b030f7e26fec552a219",
+      "document_tokens": 2509,
+      "file": "test_02.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Murder of Tom ap Rhys Pryce =",
+      "tokens": 1024,
+      "tokens_sha256": "bb5ee020c1fa0b5ba4d9fee8e62449d5814130133b697f2c8e58203ac397602c"
+    },
+    {
+      "canonical_title": "1981 peach bowl ( january )",
+      "document_sha256": "c2e047918d5627e2fb9835492320d3adf479701bc0b4ad2e39a8d2293e3ff8c8",
+      "document_tokens": 5907,
+      "file": "test_03.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= 1981 Peach Bowl ( January ) =",
+      "tokens": 1024,
+      "tokens_sha256": "1c9b36f0623b675dc5f0a6f1d68ae7f03b2a8d5a1d3b862061fd774415b75375"
+    },
+    {
+      "canonical_title": "of human feelings",
+      "document_sha256": "7331560e53fd7d057a795b1296c01f774c3db2f808b88525bc0d8466d3a11c55",
+      "document_tokens": 3675,
+      "file": "test_04.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Of Human Feelings =",
+      "tokens": 1024,
+      "tokens_sha256": "5587758295d28f3aa385d2e2522760eff83617114cca6006e88f543feb2c145c"
+    },
+    {
+      "canonical_title": "why does it hurt so bad",
+      "document_sha256": "a7321a1e637ab634a3ac8b251f2b0fd6471506c861e47801c8c7fc649f58f145",
+      "document_tokens": 1461,
+      "file": "test_05.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Why Does It Hurt So Bad =",
+      "tokens": 1024,
+      "tokens_sha256": "4be0d4c9012f36443470fb78589616745933ecd00f58f24e95eb3af31450b54e"
+    },
+    {
+      "canonical_title": "track and field",
+      "document_sha256": "9502d3c0db32f43c08a89730f0e0e03ec2df1f4bd2bf4fb529b663103c763108",
+      "document_tokens": 14601,
+      "file": "test_06.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Track and field =",
+      "tokens": 1024,
+      "tokens_sha256": "cbcac7328f6b337fc69848fa69b22ce93678c068eae32a53c2d038a4309b8001"
+    },
+    {
+      "canonical_title": "2013 \u2013 14 york city f.c. season",
+      "document_sha256": "2fbd63734738d7f3e73417373a5892ad481a2b073c5eea54ca1a6cd6c13948b1",
+      "document_tokens": 4705,
+      "file": "test_07.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= 2013 \u2013 14 York City F.C. season =",
+      "tokens": 1024,
+      "tokens_sha256": "32299bd9dc8c34b50a3f9548d6f50aed0fcab617d64cbe8f1565a2d575ba07cf"
+    },
+    {
+      "canonical_title": "carre 's grammar school",
+      "document_sha256": "e06e061f6b466f14bdc549893726329cc198c43f89eee0f69e7a5135f602ef7e",
+      "document_tokens": 7175,
+      "file": "test_08.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Carre 's Grammar School =",
+      "tokens": 1024,
+      "tokens_sha256": "eb345d48fe8097bcc17070f77d7c89447dd2f625fba5a8347d2b59d475e08668"
+    },
+    {
+      "canonical_title": "adams river ( british columbia )",
+      "document_sha256": "99620e19e42f37175c0a603bfe712911fc0ea63073e3137fd887c07ccba4a77c",
+      "document_tokens": 2237,
+      "file": "test_09.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Adams River ( British Columbia ) =",
+      "tokens": 1024,
+      "tokens_sha256": "6d0efd22995c0aaba7df4a972062b48098696da4f63dd54433adce0dcdd16ebb"
+    },
+    {
+      "canonical_title": "kakapo",
+      "document_sha256": "da342c72c9695e88a4cca6397f16bda70083e4136f80eaad043ffa14bee1ad1c",
+      "document_tokens": 9081,
+      "file": "test_10.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Kakapo =",
+      "tokens": 1024,
+      "tokens_sha256": "32a7d58492d0bd087930ab6d46b9795f17dabadf125913d6dcf8360853b792d5"
+    },
+    {
+      "canonical_title": "ireland",
+      "document_sha256": "669ed102dc6dcdfddf5f930d3b2835a9a27343ddb7334ead50735f286b5ea083",
+      "document_tokens": 18634,
+      "file": "test_11.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Ireland =",
+      "tokens": 1024,
+      "tokens_sha256": "09ab62d6208ba76f04b1e313bb36ba447b873b93764d6da550c7689a8173edb7"
+    },
+    {
+      "canonical_title": "odaenathus",
+      "document_sha256": "b91de5e5ba1426164118cdb2ffd1c127f099d8229d975895b55a882a25b5d362",
+      "document_tokens": 8247,
+      "file": "test_12.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Odaenathus =",
+      "tokens": 1024,
+      "tokens_sha256": "8cf0740c701af29d79b99c5a4163448022723162e3fcd096cb5c6fb4535176e8"
+    },
+    {
+      "canonical_title": "pattycake ( gorilla )",
+      "document_sha256": "a3266238dc5e6f99ec5a906fc15e43b83618d206265dfad606213b7ee00d4a1d",
+      "document_tokens": 2908,
+      "file": "test_13.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Pattycake ( gorilla ) =",
+      "tokens": 1024,
+      "tokens_sha256": "fb9f1d6fc09d7128a47bcb959783e44882ca2eaf49666622761c2e474227345c"
+    },
+    {
+      "canonical_title": "project chanology",
+      "document_sha256": "37f6918df0b3ca55bbc9c53844b5cd0f1f426f9d191d515f57c7743efbe6c590",
+      "document_tokens": 11801,
+      "file": "test_14.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Project Chanology =",
+      "tokens": 1024,
+      "tokens_sha256": "59d9fb1b3a5920240420304fc192ce1aec9ec03fc71b4ca6a3e8726c5c2b83df"
+    },
+    {
+      "canonical_title": "liu kang",
+      "document_sha256": "77da3753fc382ad1afff02adf64fa9a258c27d29c16f3037fb87f1ef99cb06b5",
+      "document_tokens": 5247,
+      "file": "test_15.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Liu Kang =",
+      "tokens": 1024,
+      "tokens_sha256": "bf894db3d376deed128a9217f085e271eb498ed708d09fedc970dd7f5fc38143"
+    },
+    {
+      "canonical_title": "tessa no\u00ebl",
+      "document_sha256": "bc35a3ef15ff124c6a50975fbf5b371927cf2f487488f1bdd553050c032787df",
+      "document_tokens": 7011,
+      "file": "test_16.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Tessa No\u00ebl =",
+      "tokens": 1024,
+      "tokens_sha256": "da94147fce60955dad71e5c636e09e0911f7e6423419fd1de1710349f772c025"
+    },
+    {
+      "canonical_title": "landing at anzac cove",
+      "document_sha256": "db10bcbc93060710635ba0248752dd0242112ebf0d433d5e971310fdd72c70f7",
+      "document_tokens": 11653,
+      "file": "test_17.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Landing at Anzac Cove =",
+      "tokens": 1024,
+      "tokens_sha256": "ba6cba82a529f1074869ff9812ea0bc29bacf8f1f15b752f1938f77e8508261c"
+    },
+    {
+      "canonical_title": "the remix ( lady gaga album )",
+      "document_sha256": "eefa2a78ff805bd9ff7689ab8de776d9a7fc1ee6e43fc26fbe8bc315766e8510",
+      "document_tokens": 2195,
+      "file": "test_18.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= The Remix ( Lady Gaga album ) =",
+      "tokens": 1024,
+      "tokens_sha256": "65a8684f069fca3dc0d03e687adccc70afdaaddee68bb9228dd3804e4b75834b"
+    },
+    {
+      "canonical_title": "ail storm",
+      "document_sha256": "4d86fb9d07abe8160ff9051134e84d4a3f79152b2bc6a4e23297b912e61cb940",
+      "document_tokens": 2379,
+      "file": "test_19.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= AIL Storm =",
+      "tokens": 1024,
+      "tokens_sha256": "15d6e0211e35f2e5b74bf3abfc811c9c83a9ea9af7600791c3026d54aa250251"
+    },
+    {
+      "canonical_title": "roger federer",
+      "document_sha256": "2e487753e35c22d1d0338636b21e0c538884e9ef3b3c92f7bba4ae5d9eb7c023",
+      "document_tokens": 14883,
+      "file": "test_20.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Roger Federer =",
+      "tokens": 1024,
+      "tokens_sha256": "5983730d91ae2005e16f3dac361d7c55dad23a3108f61fe5601b492b6665ea76"
+    },
+    {
+      "canonical_title": "st nazaire raid",
+      "document_sha256": "cdfe9d474be0c92349bf6a3597d69908cdd1cbd0fe61cb2fa6b2c51400ba6100",
+      "document_tokens": 8538,
+      "file": "test_21.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= St Nazaire Raid =",
+      "tokens": 1024,
+      "tokens_sha256": "a0729ff96e38078ad15dbeef885c74a34a9278f4fc7f9dd8de12cf913d7ad5eb"
+    },
+    {
+      "canonical_title": "chagas disease",
+      "document_sha256": "4df1798534574daa4d26eb7eb0dbb340ec53e0b03ec9b143eec735a05fa22b02",
+      "document_tokens": 5168,
+      "file": "test_22.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Chagas disease =",
+      "tokens": 1024,
+      "tokens_sha256": "5f55bd250b23c04273def9eaf612004a137849c37bae8d3bd400066e4de87e1c"
+    },
+    {
+      "canonical_title": "white dog ( gary novel )",
+      "document_sha256": "4ebe5c6cf2fe6ab7cc72b0e4fe98c40a93455f496070eac0c75ae4c9566a0623",
+      "document_tokens": 1769,
+      "file": "test_23.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= White Dog ( Gary novel ) =",
+      "tokens": 1024,
+      "tokens_sha256": "f4ce3fe61c7cdaf4b2c69ed2f98e6d498da1b99dc0f7bc501656a65b6e1af1e9"
+    },
+    {
+      "canonical_title": "tommy lawton",
+      "document_sha256": "70b966eae49186fe5c418bd4e98771e7f5ae776a89aa1e498b2f586ef8d5f727",
+      "document_tokens": 6788,
+      "file": "test_24.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Tommy Lawton =",
+      "tokens": 1024,
+      "tokens_sha256": "1b10c8f12e8274f0b8cf9bece5ff823d059ccafd8cde8b776488b8379b38b5d0"
+    },
+    {
+      "canonical_title": "battle of hubbardton",
+      "document_sha256": "676225bce16252f08883af5d246f00b7775045e9f3112407a21fc9ba254ae16f",
+      "document_tokens": 2242,
+      "file": "test_25.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Battle of Hubbardton =",
+      "tokens": 1024,
+      "tokens_sha256": "a1cecd957988e8a8a023d65a18e7e524f10bef576a19c17a10f3cd39fc02c2a0"
+    },
+    {
+      "canonical_title": "weather buoy",
+      "document_sha256": "13fa2723c35ddc0c2e793f2f43007ddeda8b96a465dd42037b9b13b0f1bb6c76",
+      "document_tokens": 1991,
+      "file": "test_26.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Weather buoy =",
+      "tokens": 1024,
+      "tokens_sha256": "1dfbcdc1899bce29bba755314a5ea6b04a5a1ab380743c6d9527e73d2c4e1b25"
+    },
+    {
+      "canonical_title": "wales national rugby union team",
+      "document_sha256": "b0396b91ced520b016f4666e84cfb9832648831316494c0d8749f0a2409aef86",
+      "document_tokens": 6844,
+      "file": "test_27.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Wales national rugby union team =",
+      "tokens": 1024,
+      "tokens_sha256": "8875ec5ff260bb00c78de3727fa7c434bc65429dd572608b1f39ce45324f3d84"
+    },
+    {
+      "canonical_title": "djedkare isesi",
+      "document_sha256": "0bdd83efc93ee612624b933a87192ab5c6da9b6a7a5ffcc03b7838af68a3b73b",
+      "document_tokens": 7310,
+      "file": "test_28.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Djedkare Isesi =",
+      "tokens": 1024,
+      "tokens_sha256": "fcd2c29cc12a269a0d147e53d204d85ae0ce0834fecc6648cf6e3031314b757f"
+    },
+    {
+      "canonical_title": "le souper de beaucaire",
+      "document_sha256": "f478c85f459f7a0c7e161cb57baa67987c7dca546303a617234bbf04efb6e66c",
+      "document_tokens": 1183,
+      "file": "test_29.bin",
+      "offset": 159,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Le souper de Beaucaire =",
+      "tokens": 1024,
+      "tokens_sha256": "b2031076c87311418751d4d1431cd906f22e18a7f8583c010f890a9bce6cc288"
+    },
+    {
+      "canonical_title": "underneath ( the x @-@ files )",
+      "document_sha256": "ca63ab994ef9003e6236445d8bc02e3f2c65f4ef1d9ad9bfc18d9fe0aa6157c9",
+      "document_tokens": 1947,
+      "file": "test_30.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Underneath ( The X @-@ Files ) =",
+      "tokens": 1024,
+      "tokens_sha256": "db4fd0dffddcb04c6358e693edc2c7c8415d95c2c61fa6dcc622e4dd2ceb3e06"
+    },
+    {
+      "canonical_title": "hannah primrose , countess of rosebery",
+      "document_sha256": "ba26ead9f273bfc0ae9b81842f161f83a8cb4e969763701f50d0b3a8b47a1dbd",
+      "document_tokens": 9641,
+      "file": "test_31.bin",
+      "offset": 256,
+      "scored_tokens": 1023,
+      "split": "test",
+      "title": "= Hannah Primrose , Countess of Rosebery =",
+      "tokens": 1024,
+      "tokens_sha256": "3a40e630f129ae6257e19c32f6b88d5d225a7b490862acdd531301c40b262522"
+    }
+  ],
+  "geometry": {
+    "ar": 128,
+    "cl": 1024,
+    "d": 128,
+    "kv_heads": 8,
+    "targets": 1023,
+    "tile": 256
+  },
+  "identity": "b709f015f855c50d9988ca00758145ebd9ed4dd2a715b6300c746b3fb8e2920a",
+  "jobs": [
+    {
+      "documents": [
+        "test_00.bin",
+        "test_01.bin",
+        "test_02.bin",
+        "test_03.bin",
+        "test_04.bin",
+        "test_05.bin",
+        "test_06.bin",
+        "test_07.bin"
+      ],
+      "label": "test_00",
+      "placements": [
+        3,
+        12,
+        18,
+        24,
+        96,
+        130,
+        160
+      ],
+      "split": "test"
+    },
+    {
+      "documents": [
+        "test_08.bin",
+        "test_09.bin",
+        "test_10.bin",
+        "test_11.bin",
+        "test_12.bin",
+        "test_13.bin",
+        "test_14.bin",
+        "test_15.bin"
+      ],
+      "label": "test_01",
+      "placements": [
+        3,
+        12,
+        18,
+        24,
+        96,
+        130,
+        160
+      ],
+      "split": "test"
+    },
+    {
+      "documents": [
+        "test_16.bin",
+        "test_17.bin",
+        "test_18.bin",
+        "test_19.bin",
+        "test_20.bin",
+        "test_21.bin",
+        "test_22.bin",
+        "test_23.bin"
+      ],
+      "label": "test_02",
+      "placements": [
+        3,
+        12,
+        18,
+        24,
+        96,
+        130,
+        160
+      ],
+      "split": "test"
+    },
+    {
+      "documents": [
+        "test_24.bin",
+        "test_25.bin",
+        "test_26.bin",
+        "test_27.bin",
+        "test_28.bin",
+        "test_29.bin",
+        "test_30.bin",
+        "test_31.bin"
+      ],
+      "label": "test_03",
+      "placements": [
+        3,
+        12,
+        18,
+        24,
+        96,
+        130,
+        160
+      ],
+      "split": "test"
+    }
+  ],
+  "lock": "073e6b59ee9f93b44371a5f250080c1b0a941cecd5acbaa5714a024c58b7dbee",
+  "manifest": "0c951bd2d50efc0b9783ec58437d2b8f2f371dfe01dbddefadf5fd8978a6f737",
+  "model": "qwen3_4b",
+  "phase2a": "4e4552792e42515024006fa8aaf1a6d36ed6c61f8a64b38dc65f62c88d6c5847",
+  "phase2a_protocol": "ed06a0d9006b2d27a7b50cfbad500b4c02df19d68e35a09f0c50996672b608d5",
+  "scripts": {
+    "allocation_offline_model": "f0b282529aa1021850c1427a507e045a46c41e1f0d2074fe3587876e3dfe3aea",
+    "boks_inputs": "f784a3334643de21ece490801f3bea466476052705d21a88905cbd48e1585736",
+    "jkq_measure": "ad84a584ab64582caa0e6c424b235a1d274af48bb9b60681cb5f6675cbe333b4",
+    "pgme2a_data": "838c7c7f73bb3369e6a9fbc3dd0d24540775d2cf50f06ea3e892ab05e66973bf",
+    "pgme2a_design": "26fc4f339c6f924f5053d9447d5979310b905f94830ef56362b802f63aad8cbd",
+    "pgme2a_gpu": "35b0bcef505c09745bf348fbc74df186e9567d34fb64435a0a45f1f4c4478956",
+    "pgme2b_gpu": "8b4ce597d3692d2c945927f4e35e4747ca411e2c3c6f5cf4af522621882d058a",
+    "projection_scoring": "9e91ecf4bf0c002a47c2e7e7ce3e4ead4bc7eeceb5d10bd3c7a629f7f3d4b027",
+    "tree_replay": "7dcfa85080568edda8cc4bb03fc3af1a048d418a47296afcb3d1280092d06b29"
+  }
+}
